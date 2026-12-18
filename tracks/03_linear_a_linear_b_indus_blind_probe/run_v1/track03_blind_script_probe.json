@@ -1,0 +1,249 @@
+{
+  "blind_target_1_linear_a": {
+    "blind_label_free_morphology": {
+      "alternating_stems_p_value": 0.004,
+      "n_permutations": 1000,
+      "null_mean_alternating_stems": 1.144,
+      "null_mean_positional_concentration": 0.5506,
+      "observed_alternating_stems": 5,
+      "observed_positional_concentration": 0.6276,
+      "positional_concentration_p_value": 0.002
+    },
+    "cross_script_spectral_l2": {
+      "linear_a_vs_cypriot": 0.0237,
+      "linear_a_vs_linear_b": 0.00885,
+      "linear_b_vs_cypriot": 0.03184
+    },
+    "n_tokens": 357,
+    "n_vocab_active": 44,
+    "n_words": 106,
+    "source_citation": "GORILA / Younger public-domain Hagia Triada (HT) & Minoan Libation Formula sign sequences",
+    "spectral_profile": [
+      0.03744798235423075,
+      0.03704269088313889,
+      0.035611349267888004,
+      0.03484366446517405,
+      0.0341863483369236,
+      0.033511833235299306,
+      0.0321041512135908,
+      0.03182411622753881,
+      0.03122838415577876,
+      0.03023367945780755,
+      0.029127388877840787,
+      0.02827808223731333
+    ],
+    "top_blind_alternating_pairs": [
+      [
+        "e",
+        "ja",
+        1
+      ],
+      [
+        "di",
+        "ra",
+        1
+      ],
+      [
+        "pa3",
+        "ta",
+        1
+      ],
+      [
+        "da",
+        "ne",
+        1
+      ],
+      [
+        "da",
+        "qe",
+        1
+      ],
+      [
+        "ne",
+        "qe",
+        1
+      ],
+      [
+        "da",
+        "ru",
+        1
+      ]
+    ],
+    "verdict": "STRUCTURAL_MORPHOLOGY_PROBE_ONLY_PHONETICS_NOT_KNOWABLE"
+  },
+  "blind_target_2_indus": {
+    "attempts": [
+      {
+        "detail": "HTTP Error 404: Not Found",
+        "error": "HTTPError",
+        "url": "https://raw.githubusercontent.com/indus-script/indus-corpus/main/corpus.csv"
+      },
+      {
+        "detail": "HTTP Error 404: Not Found",
+        "error": "HTTPError",
+        "url": "https://raw.githubusercontent.com/bharathichezhiyan/IndusScript/master/data/indus_corpus.csv"
+      }
+    ],
+    "note": "No open machine-readable Indus sign-sequence corpus succeeded at candidate URLs; zero seal sequences fabricated. Awaiting public ICIT/Mahadevan corpus upload or expert CSV contribution.",
+    "status": "FETCH_UNAVAILABLE_NOT_FABRICATED"
+  },
+  "certifies_zero_unknowns": false,
+  "created_utc": "2026-12-18T08:26:18Z",
+  "elapsed_s": 3.21,
+  "honesty_boundary": {
+    "phonetic_meaning_status": "NOT_KNOWABLE_FROM_DISTRIBUTIONAL_MANIFOLD_ALONE",
+    "statement": "Blind distributional manifold geometry can test whether an undeciphered script exhibits structured morphological alternations or syllabic grid clustering above a permutation null. It CANNOT establish phonetic readings or lexical meaning without a bilingual or proven descendant anchor."
+  },
+  "positive_control_1_linear_b": {
+    "blind_grid_recovery": {
+      "kober_alternation_pairs_total": 28,
+      "kober_alternation_same_consonant_null_mean": 0.0742,
+      "kober_alternation_same_consonant_p_value": 0.001,
+      "kober_alternation_same_consonant_rate": 0.7143,
+      "kober_alternation_same_vowel_count": 0,
+      "n_permutations": 1000,
+      "shared_consonant_p_value": 0.001,
+      "shared_consonant_sim_lift": 0.04715,
+      "shared_vowel_p_value": 0.004,
+      "shared_vowel_sim_lift": 0.01897
+    },
+    "blind_label_free_morphology": {
+      "alternating_stems_p_value": 0.001,
+      "n_permutations": 1000,
+      "null_mean_alternating_stems": 1.515,
+      "null_mean_positional_concentration": 0.5393,
+      "observed_alternating_stems": 24,
+      "observed_positional_concentration": 0.6852,
+      "positional_concentration_p_value": 0.001
+    },
+    "n_tokens": 468,
+    "n_vocab_active": 51,
+    "n_words": 141,
+    "source_citation": "Ventris & Chadwick (1956), public-domain Pylos & Knossos tablet transcriptions",
+    "spectral_profile": [
+      0.03567947120228652,
+      0.034091958161700575,
+      0.03330506470507275,
+      0.03217025671936982,
+      0.031533180346613954,
+      0.03110176959617516,
+      0.02885491417632584,
+      0.02869212124686027,
+      0.028017654287169718,
+      0.0279142829906118,
+      0.0273223255991045,
+      0.0269008113996412
+    ],
+    "top_blind_alternating_pairs": [
+      [
+        "ja",
+        "jo",
+        7
+      ],
+      [
+        "na",
+        "no",
+        5
+      ],
+      [
+        "u",
+        "we",
+        1
+      ],
+      [
+        "u",
+        "wi",
+        1
+      ],
+      [
+        "we",
+        "wi",
+        1
+      ],
+      [
+        "ra",
+        "ro",
+        1
+      ],
+      [
+        "i",
+        "jo",
+        1
+      ],
+      [
+        "te",
+        "to",
+        1
+      ]
+    ]
+  },
+  "positive_control_2_cypriot": {
+    "blind_grid_recovery": {
+      "kober_alternation_pairs_total": 35,
+      "kober_alternation_same_consonant_null_mean": 0.0,
+      "kober_alternation_same_consonant_p_value": 1.0,
+      "kober_alternation_same_consonant_rate": 0.0,
+      "kober_alternation_same_vowel_count": 17,
+      "n_permutations": 1000,
+      "shared_consonant_p_value": 0.002,
+      "shared_consonant_sim_lift": 0.06385,
+      "shared_vowel_p_value": 0.02298,
+      "shared_vowel_sim_lift": 0.02228
+    },
+    "blind_label_free_morphology": {
+      "alternating_stems_p_value": 0.001,
+      "n_permutations": 1000,
+      "null_mean_alternating_stems": 0.697,
+      "null_mean_positional_concentration": 0.6399,
+      "observed_alternating_stems": 21,
+      "observed_positional_concentration": 0.9048,
+      "positional_concentration_p_value": 0.001
+    },
+    "n_tokens": 287,
+    "n_vocab_active": 37,
+    "n_words": 63,
+    "source_citation": "Masson ICS public-domain Idalion Bronze & Paphos syllabic inscriptions",
+    "spectral_profile": [
+      0.05026971176798546,
+      0.04658579498619551,
+      0.04384070514476999,
+      0.042040737166996994,
+      0.04032988428444371,
+      0.03847612779316845,
+      0.037266027888090414,
+      0.036710136059188464,
+      0.03560379539837675,
+      0.034392211639371256,
+      0.03371521417997444,
+      0.032306869350386916
+    ],
+    "top_blind_alternating_pairs": [
+      [
+        "ne",
+        "se",
+        17
+      ],
+      [
+        "i",
+        "se",
+        10
+      ],
+      [
+        "i",
+        "ne",
+        6
+      ],
+      [
+        "ne",
+        "wi",
+        1
+      ],
+      [
+        "se",
+        "wi",
+        1
+      ]
+    ]
+  },
+  "schema_version": "ancient_script_track03_blind_probe_v1"
+}

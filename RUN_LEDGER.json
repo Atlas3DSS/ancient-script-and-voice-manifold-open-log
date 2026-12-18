@@ -1,34 +1,65 @@
 {
-  "schema": "atlas_ancient_manifold_open_ledger/v1",
   "certifies_zero_unknowns": false,
-  "policy": "Append-only verbatim log of all runs (PASS, FAIL, PARTIAL, ARTIFACT, NOT_KNOWABLE). All synthesized ancient audio strictly labeled SYNTHETIC AND PLAUSIBLE ONLY.",
   "entries": [
     {
+      "artifacts": [
+        "tracks/01_egyptian_coptic_offline_kit/README.md"
+      ],
+      "date_utc": "2026-12-18T08:08:00Z",
       "run_id": "TRACK01-EGYPTIAN-COPTIC-OFFLINE-000",
-      "date_utc": "2026-12-18T08:08:00Z",
-      "track": "01_egyptian_coptic_offline_kit",
       "status": "QUEUED_SPEC_FROZEN",
-      "verdict": "PENDING",
       "summary": "Initial specification registered for offline-copyable Ancient Egyptian -> Bohairic/Sahidic Coptic verification kit (HTML+WAV+IPA+uncertainty bounds). Zero runs executed yet.",
-      "artifacts": ["tracks/01_egyptian_coptic_offline_kit/README.md"]
+      "track": "01_egyptian_coptic_offline_kit",
+      "verdict": "PENDING"
     },
     {
+      "artifacts": [
+        "tracks/02_aramaic_sanskrit_latin_greek_akkadian/README.md"
+      ],
+      "date_utc": "2026-12-18T08:08:00Z",
       "run_id": "TRACK02-ANCIENT-LIVING-ANCHORS-000",
-      "date_utc": "2026-12-18T08:08:00Z",
-      "track": "02_aramaic_sanskrit_latin_greek_akkadian",
       "status": "QUEUED_SPEC_FROZEN",
-      "verdict": "PENDING",
       "summary": "Initial specification registered for Imperial/Biblical Aramaic, Vedic Sanskrit, Classical Latin, Ancient Greek, and Akkadian living-relative triangulation. Zero runs executed yet.",
-      "artifacts": ["tracks/02_aramaic_sanskrit_latin_greek_akkadian/README.md"]
+      "track": "02_aramaic_sanskrit_latin_greek_akkadian",
+      "verdict": "PENDING"
     },
     {
-      "run_id": "TRACK03-LINEARA-LINEARB-BLIND-000",
+      "artifacts": [
+        "tracks/03_linear_a_linear_b_indus_blind_probe/README.md"
+      ],
       "date_utc": "2026-12-18T08:08:00Z",
-      "track": "03_linear_a_linear_b_indus_blind_probe",
+      "run_id": "TRACK03-LINEARA-LINEARB-BLIND-000",
       "status": "QUEUED_SPEC_FROZEN",
-      "verdict": "PENDING",
       "summary": "Initial specification registered for blind Linear B positive-control calibration and Linear A / Cypro-Minoan / Indus structural projection with Absurd-PVF collar. Zero runs executed yet.",
-      "artifacts": ["tracks/03_linear_a_linear_b_indus_blind_probe/README.md"]
+      "track": "03_linear_a_linear_b_indus_blind_probe",
+      "verdict": "PENDING"
     }
-  ]
+  ],
+  "policy": "Append-only verbatim log of all runs (PASS, FAIL, PARTIAL, ARTIFACT, NOT_KNOWABLE). All synthesized ancient audio strictly labeled SYNTHETIC AND PLAUSIBLE ONLY.",
+  "runs": [
+    {
+      "artifact_rel": "tracks/03_linear_a_linear_b_indus_blind_probe/run_v1/track03_blind_script_probe.json",
+      "run_id": "track03_blind_script_probe_v1",
+      "status": "PARTIAL_STRUCTURAL_ONLY_PHONETICS_NOT_KNOWABLE",
+      "summary": {
+        "cypriot_positive_control_kober_c_rate": 0.0,
+        "cypriot_positive_control_vowel_lift": 0.02228,
+        "cypriot_positive_control_vowel_p": 0.02298,
+        "indus_corpus_status": "FETCH_UNAVAILABLE_NOT_FABRICATED",
+        "linear_a_blind_alt_stems": 5,
+        "linear_a_blind_alt_stems_null": 1.144,
+        "linear_a_blind_alt_stems_p": 0.004,
+        "linear_a_blind_pos_conc": 0.6276,
+        "linear_a_blind_pos_conc_p": 0.002,
+        "linear_b_positive_control_kober_c_p": 0.001,
+        "linear_b_positive_control_kober_c_rate": 0.7143,
+        "linear_b_positive_control_vowel_lift": 0.01897,
+        "linear_b_positive_control_vowel_p": 0.004,
+        "phonetic_meaning_status": "NOT_KNOWABLE_FROM_DISTRIBUTIONAL_MANIFOLD_ALONE"
+      },
+      "track": "03_linear_a_linear_b_indus_blind_probe",
+      "utc": "2026-12-18T08:26:18Z"
+    }
+  ],
+  "schema": "atlas_ancient_manifold_open_ledger/v1"
 }

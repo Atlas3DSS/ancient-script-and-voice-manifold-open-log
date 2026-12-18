@@ -1,9 +1,5 @@
-# Open Run Ledger (Append-Only)
+# Open Falsification Run Ledger (Verbatim — Zero Hype, Zero Cherry-Picking)
 
-Every run is appended here verbatim as it lands: passes, failures, false starts, partial results, and `NOT_KNOWABLE` isolations. Nothing is hidden or erased.
-
-| Run ID | Date (UTC) | Track | Status | Verdict | Summary |
-|---|---|---|---|---|---|
-| `TRACK01-EGYPTIAN-COPTIC-OFFLINE-000` | 2026-12-18 | `01_egyptian_coptic_offline_kit` | `QUEUED_SPEC_FROZEN` | `PENDING` | Offline USB-copyable Ancient Egyptian -> Coptic verification kit spec registered (no runs executed yet). |
-| `TRACK02-ANCIENT-LIVING-ANCHORS-000` | 2026-12-18 | `02_aramaic_sanskrit_latin_greek_akkadian` | `QUEUED_SPEC_FROZEN` | `PENDING` | Aramaic, Sanskrit, Latin, Greek, Akkadian living-relative triangulation spec registered (no runs executed yet). |
-| `TRACK03-LINEARA-LINEARB-BLIND-000` | 2026-12-18 | `03_linear_a_linear_b_indus_blind_probe` | `QUEUED_SPEC_FROZEN` | `PENDING` | Blind Linear B positive control + Linear A / Indus structural projection spec registered (no runs executed yet). |
+| Run ID | UTC | Track | Status | Key Verbatim Outcome |
+|---|---|---|---|---|
+| `track03_blind_script_probe_v1` | `2026-12-18T08:26:18Z` | `03_linear_a_linear_b_indus_blind_probe` | `PARTIAL_STRUCTURAL_ONLY_PHONETICS_NOT_KNOWABLE` | Linear B blind control: vowel_lift=0.01897 (p=0.004), Kober C-rate=0.7143 (p=0.001); Cypriot control: vowel_lift=0.02228 (p=0.02298), Kober C-rate=0.0 (expected null for Arcadocypriot -se/-ne/-i); Linear A blind syntax: alt_stems=5 vs null 1.144 (p=0.004), pos_conc=0.6276 (p=0.002); Indus=FETCH_UNAVAILABLE_NOT_FABRICATED; Phonetics=NOT_KNOWABLE_FROM_DISTRIBUTIONAL_MANIFOLD_ALONE |
