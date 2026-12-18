@@ -1,0 +1,224 @@
+{
+  "certifies_zero_unknowns": false,
+  "clips": [
+    {
+      "audio_qa": {
+        "clipped_fraction": 0.0,
+        "clipped_samples": 0,
+        "dc_offset": -6e-06,
+        "duration_s": 12.3,
+        "estimated_snr_db": 28.22,
+        "peak_dbfs": -3.78,
+        "peak_linear": 0.64683,
+        "rms_dbfs": -21.15
+      },
+      "duration_s": 12.3,
+      "english_gloss": "I am Darius the Great King, King of Kings, King in Persia, King of the lands, son of Hystaspes.",
+      "f0_median_hz": 140.85,
+      "f1_median_hz": 566.8,
+      "f2_median_hz": 1539.4,
+      "hypothesis": "H_A: Classical Western Iranian Barycenter (fa_ir 0.45 + tg_tj 0.30 + ckb_iq 0.15 + ps_af 0.10)",
+      "id": "ir01_behistun_darius_520bce_ha",
+      "is_historical_synthetic": true,
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "mp3": "mp3/ir01_behistun_darius_520bce_ha.mp3",
+      "mp3_sha256": "d0839b30c4d431d066df1db6af04ef4f49e4eec3acee57d57891dce78ce3f613",
+      "original_text": "Adam Darayavaush khshayathiya vazraka, khshayathiya khshayathiyanam, khshayathiya Parsaiy, khshayathiya dahyunam, Vishtaspahya pussa.",
+      "passage": "Old Persian: Behistun Stone Inscription of Darius I, Column 1 (c. 520 BCE)",
+      "spoken_text": "Adam Daarayaavaush khshaayathiya vazraka, khshaayathiya khshaayathiyaanam, khshaayathiya Paarsaiy, khshaayathiya dahyuunaam, Vishtaaspahya pussa.",
+      "uncertainty_note": "Public domain Achaemenid cuneiform rock inscription (Mount Behistun, Kermanshah, Iran, c. 520 BCE). Old Persian cuneiform syllabary under-specifies some consonant clusters and vowel lengths.",
+      "wav": "wav/ir01_behistun_darius_520bce_ha.wav",
+      "wav_sha256": "fa8a79c49daf998ddb73c27a99e30dc04c3847137dcc292fa8a5fcdc9d30f986"
+    },
+    {
+      "audio_qa": {
+        "clipped_fraction": 0.0,
+        "clipped_samples": 0,
+        "dc_offset": 1e-06,
+        "duration_s": 11.78,
+        "estimated_snr_db": 30.61,
+        "peak_dbfs": -4.42,
+        "peak_linear": 0.60083,
+        "rms_dbfs": -20.99
+      },
+      "duration_s": 11.78,
+      "english_gloss": "Competing deeper Indo-Iranian acoustic hypothesis reflecting the close 6th-century BCE kinship between Old Persian and Vedic Sanskrit.",
+      "f0_median_hz": 151.52,
+      "f1_median_hz": 517.7,
+      "f2_median_hz": 1673.1,
+      "hypothesis": "H_B: Deeper Indo-Iranian / Vedic-Sister Pull (fa_ir 0.30 + tg_tj 0.20 + ps_af 0.20 + hi_in 0.30)",
+      "id": "ir02_behistun_darius_520bce_hb_indo_iranian",
+      "is_historical_synthetic": true,
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "mp3": "mp3/ir02_behistun_darius_520bce_hb_indo_iranian.mp3",
+      "mp3_sha256": "ba03c18c6b2a32d15cc46f17c03b18a74a80c4ea7ed63605153ee5034dc3db8d",
+      "original_text": "Adam Darayavaush khshayathiya vazraka, khshayathiya khshayathiyanam, khshayathiya Parsaiy, khshayathiya dahyunam, Vishtaspahya pussa.",
+      "passage": "Old Persian: Behistun Stone Inscription of Darius I (c. 520 BCE)",
+      "spoken_text": "Adam Daarayaavaush khshaayathiya vazraka, khshaayathiya khshaayathiyaanam, khshaayathiya Paarsaiy, khshaayathiya dahyuunaam, Vishtaaspahya pussa.",
+      "uncertainty_note": "Side-by-side comparison for Iranian, Tajik, Pashto, Kurdish, and Indo-Iranian linguists.",
+      "wav": "wav/ir02_behistun_darius_520bce_hb_indo_iranian.wav",
+      "wav_sha256": "2319e19e80218663e9fc4c5e94ed0131747a5c885f5d2c315f3ed1705e916e5e"
+    },
+    {
+      "audio_qa": {
+        "clipped_fraction": 0.0,
+        "clipped_samples": 0,
+        "dc_offset": -4e-06,
+        "duration_s": 8.675,
+        "estimated_snr_db": 18.36,
+        "peak_dbfs": -3.99,
+        "peak_linear": 0.63186,
+        "rms_dbfs": -20.0
+      },
+      "duration_s": 8.675,
+      "english_gloss": "With outstretched hands in reverence I pray first for the support of the bountiful spirit of wisdom and truth in all deeds.",
+      "f0_median_hz": 169.49,
+      "f1_median_hz": 584.6,
+      "f2_median_hz": 1579.7,
+      "hypothesis": "H_A: Eastern Iranian + Vedic-Sister Barycenter (ps_af 0.35 + tg_tj 0.25 + fa_ir 0.20 + hi_in 0.20)",
+      "id": "ir03_avestan_gathas_yasna28_ha",
+      "is_historical_synthetic": true,
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "mp3": "mp3/ir03_avestan_gathas_yasna28_ha.mp3",
+      "mp3_sha256": "4b77ee072a8085a87de0bcc657dcf1d1815510a55a2d0e2f82ebfbee1737dbe8",
+      "original_text": "Ahya yasa nemangha ustanazasto rafedhrahy, mainyeush Mazda pourvim spentaahya asha vispeng shyaothana.",
+      "passage": "Old Avestan: Gathas (Yasna 28.1, c. 1000 BCE)",
+      "spoken_text": "Ahya yaasaa nemanghaa ustaanazasto rafedhrahy, mainyeush Mazdaa pourviim spentaahya ashaa vispeng shyaothanaa.",
+      "uncertainty_note": "Old Avestan is preserved in living Zoroastrian liturgical recitation; exact Bronze-Age Eastern Iranian pitch accent is not recoverable from script alone.",
+      "wav": "wav/ir03_avestan_gathas_yasna28_ha.wav",
+      "wav_sha256": "ae0baad3c61ce815f68af29fcba478af846316b877ffe710c7f621ec5190c7d0"
+    },
+    {
+      "audio_qa": {
+        "clipped_fraction": 0.0,
+        "clipped_samples": 0,
+        "dc_offset": 3.2e-05,
+        "duration_s": 4.275,
+        "estimated_snr_db": 23.96,
+        "peak_dbfs": -3.76,
+        "peak_linear": 0.64891,
+        "rms_dbfs": -21.81
+      },
+      "duration_s": 4.275,
+      "english_gloss": "I am Darius, the great king, king of kings (Modern Persian control).",
+      "f0_median_hz": 142.86,
+      "f1_median_hz": 534.4,
+      "f2_median_hz": 1492.9,
+      "hypothesis": "Living Modern Persian Baseline (fa_ir anchor, lora_scale=1.0)",
+      "id": "ir04_modern_persian_control",
+      "is_historical_synthetic": false,
+      "mandatory_label": "LIVING_MODERN_CONTROL",
+      "mp3": "mp3/ir04_modern_persian_control.mp3",
+      "mp3_sha256": "b09c4bc55ac861a085794e5c9ce3f3c2c776788008d31d5df419bc93a0c2849d",
+      "original_text": "Man Daryush, shah-e bozorg, shah-e shahan hastam.",
+      "passage": "Modern Persian / Farsi Living Control (fa_ir)",
+      "spoken_text": "Man Daryush, shah-e bozorg, shah-e shahan hastam.",
+      "uncertainty_note": "Living control.",
+      "wav": "wav/ir04_modern_persian_control.wav",
+      "wav_sha256": "fdef7746310efee0c34e7a95b09b684cb1bf7c931a6a4eb01bf583de5731c88c"
+    }
+  ],
+  "created_utc": "2026-12-18T11:06:49Z",
+  "elapsed_s": 503.41,
+  "family_lora_bank": {
+    "alpha": 8.0,
+    "base_model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+    "created_utc": "2026-12-18T11:05:43Z",
+    "emotion_profiles_file": null,
+    "language": "Auto",
+    "lora_file": "voice_lora.safetensors",
+    "lora_sha256": "599681925414c54a60dcabcedb676b10d6edc0b5647902173d2e76c09d572b5e",
+    "lora_size_mb": 2.598,
+    "lr": 0.0001,
+    "mode": "full_voice_bank",
+    "n_clips": 27,
+    "n_lora_modules": 18,
+    "notice": "Open Voice Bank is free Apache-2.0 open-source software provided AS IS without warranty of any kind. It is not a medical device and makes no clinical, diagnostic, or therapeutic promises.",
+    "ovb_version": "0.1.0",
+    "pronunciation_rules_file": null,
+    "rank": 8,
+    "reference_clip_id": "clip_0015",
+    "reference_text": "\u0648\u0693\u0627\u0646\u062f\u06d0 \u0634\u0648\u064a \u0646\u0638\u0631\u06cc\u0627\u062a \u0627\u06a9\u062b\u0631\u0627 \u062f \u0646\u0648\u0631\u0648 \u062a\u0641\u0635\u06cc\u0644\u0627\u062a\u0648 \u0645\u0639\u0644\u0648\u0645\u0627\u062a\u0648 \u067e\u0647 \u067e\u0631\u062a\u0644\u0647 \u0689\u06cc\u0631 \u0633\u0631\u0633\u0631\u064a\u060c \u0639\u0645\u0648\u0645\u064a \u0627\u0648 \u0689\u06cc\u0631 \u0633\u067e\u06a9 \u0634\u0648\u064a \u062f\u064a.",
+    "schema_version": "open_voice_bank_v1",
+    "speaker_anchor_diag": {
+      "max_kept_deg": 13.78,
+      "mean_spread_deg": 11.64,
+      "n_input": 27,
+      "n_kept": 23,
+      "trimmed_indices": [
+        2,
+        3,
+        9,
+        12
+      ]
+    },
+    "speaker_anchor_file": "speaker_anchor.npy",
+    "speaker_anchor_sha256": "00d879ecec1028edb8ca9e6f06014721293d8076acd5849dc6753ecd64e938e9",
+    "steps": 50,
+    "training_metrics": {
+      "elapsed_s": 9.35,
+      "loss_c0_end": 1.4318,
+      "loss_c0_start": 2.0031,
+      "loss_sub15_end": 10.7462,
+      "loss_sub15_start": 10.8076,
+      "loss_total_end": 6.8049,
+      "loss_total_start": 7.4069
+    },
+    "voice_name": "old_iranian_fa_tg_ps_v1"
+  },
+  "hygiene_flags": [],
+  "living_sister_calibration": {
+    "leave_one_out_tests": [
+      {
+        "barycenter_geodesic_deg": 13.3,
+        "held_out": "fa_ir",
+        "improved": true,
+        "improvement_deg": 4.496,
+        "out_family_mean_deg": 17.797
+      },
+      {
+        "barycenter_geodesic_deg": 15.566,
+        "held_out": "tg_tj",
+        "improved": true,
+        "improvement_deg": 2.365,
+        "out_family_mean_deg": 17.931
+      },
+      {
+        "barycenter_geodesic_deg": 12.869,
+        "held_out": "ps_af",
+        "improved": true,
+        "improvement_deg": 2.568,
+        "out_family_mean_deg": 15.437
+      },
+      {
+        "barycenter_geodesic_deg": 10.174,
+        "held_out": "ckb_iq",
+        "improved": true,
+        "improvement_deg": 5.848,
+        "out_family_mean_deg": 16.022
+      },
+      {
+        "barycenter_geodesic_deg": 7.541,
+        "held_out": "hi_in",
+        "improved": true,
+        "improvement_deg": 7.412,
+        "out_family_mean_deg": 14.953
+      },
+      {
+        "barycenter_geodesic_deg": 16.179,
+        "held_out": "pa_in",
+        "improved": true,
+        "improvement_deg": 1.985,
+        "out_family_mean_deg": 18.164
+      }
+    ],
+    "mean_improvement_deg": 4.112,
+    "n_improved": 6,
+    "n_total": 6
+  },
+  "model_revision": "fd4b254389122332181a7c3db7f27e918eec64e3",
+  "n_clips": 4,
+  "schema_version": "track15_old_persian_avestan_v1",
+  "title": "Track 15: Old Persian (520 BCE Behistun Inscription) & Avestan Deep Indo-Iranian Map",
+  "track_id": "track15_old_persian_avestan"
+}

@@ -1,0 +1,215 @@
+{
+  "certifies_zero_unknowns": false,
+  "clips": [
+    {
+      "audio_qa": {
+        "clipped_fraction": 0.0,
+        "clipped_samples": 0,
+        "dc_offset": 1e-06,
+        "duration_s": 6.145,
+        "estimated_snr_db": 26.25,
+        "peak_dbfs": -4.87,
+        "peak_linear": 0.57065,
+        "rms_dbfs": -21.49
+      },
+      "duration_s": 6.145,
+      "english_gloss": "When the blue sky above and the dark earth below were created, between the two the children of humanity were created.",
+      "f0_median_hz": 198.04,
+      "f1_median_hz": 409.9,
+      "f2_median_hz": 1901.3,
+      "hypothesis": "H_A: Steppe Kipchak-Siberian Archaic Cadence (kk_kz 0.35 + ky_kg 0.35 + uz_uz 0.15 + tr_tr 0.15)",
+      "id": "tk01_orkhon_kultigin_732ce_ha",
+      "is_historical_synthetic": true,
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "mp3": "mp3/tk01_orkhon_kultigin_732ce_ha.mp3",
+      "mp3_sha256": "457a0d45e6c8bda4412056aa95a219de0f0b579bab7f297392c0e431aaafaa7c",
+      "original_text": "Uze kok tengri, asra yagiz yer kilintukda, ekin ara kisi ogli kilinmis.",
+      "passage": "Old Turkic: Kul Tigin Stone Inscription, East Side Line 1 (732 CE, Orkhon Valley)",
+      "spoken_text": "Uze kook tengri, asra yagiz yer kilintukda, ekin ara kishi ogli kilinmish.",
+      "uncertainty_note": "Public domain Old Turkic Orkhon stele (732 CE, Mongolia). Exact 8th-century vowel harmony backness and intervocalic dental /d/ vs /z/ realizations remain scholarly reconstructions.",
+      "wav": "wav/tk01_orkhon_kultigin_732ce_ha.wav",
+      "wav_sha256": "470f1c72fe9020f507ffd455e88d1a1f5096829e93e8eb981e28e686fb31b270"
+    },
+    {
+      "audio_qa": {
+        "clipped_fraction": 0.0,
+        "clipped_samples": 0,
+        "dc_offset": -1e-06,
+        "duration_s": 6.45,
+        "estimated_snr_db": 34.22,
+        "peak_dbfs": -5.43,
+        "peak_linear": 0.53491,
+        "rms_dbfs": -21.41
+      },
+      "duration_s": 6.45,
+      "english_gloss": "Competing Oghuz-weighted acoustic hypothesis contrasting Anatolian/Caspian timbre against Central Asian Kipchak cadence.",
+      "f0_median_hz": 163.93,
+      "f1_median_hz": 348.3,
+      "f2_median_hz": 1650.3,
+      "hypothesis": "H_B: Western Oghuz Pull (tr_tr 0.45 + az_az 0.35 + uz_uz 0.20)",
+      "id": "tk02_orkhon_kultigin_732ce_hb_oghuz",
+      "is_historical_synthetic": true,
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "mp3": "mp3/tk02_orkhon_kultigin_732ce_hb_oghuz.mp3",
+      "mp3_sha256": "bfdcca46eeea2102755778956ee74f4d7824b0def4ffd25d386d892990c81b0e",
+      "original_text": "Uze kok tengri, asra yagiz yer kilintukda, ekin ara kisi ogli kilinmis.",
+      "passage": "Old Turkic: Kul Tigin Stone Inscription, East Side Line 1 (732 CE)",
+      "spoken_text": "Uze kook tengri, asra yagiz yer kilintukda, ekin ara kishi ogli kilinmish.",
+      "uncertainty_note": "Direct ear comparison across the Turkic world (Kazakh, Kyrgyz, Uzbek, Azeri, Turkish).",
+      "wav": "wav/tk02_orkhon_kultigin_732ce_hb_oghuz.wav",
+      "wav_sha256": "37bd5a45929a04dad66088cdff14ff84ccd95e165893249b7d6d1a8876ed1b78"
+    },
+    {
+      "audio_qa": {
+        "clipped_fraction": 0.0,
+        "clipped_samples": 0,
+        "dc_offset": 1e-06,
+        "duration_s": 11.015,
+        "estimated_snr_db": 31.03,
+        "peak_dbfs": -5.03,
+        "peak_linear": 0.56033,
+        "rms_dbfs": -20.87
+      },
+      "duration_s": 11.015,
+      "english_gloss": "Lords and people of the Turk and Oguz, hear! Unless the sky above pressed down or the earth below opened, O Turk people, who could destroy your state and your laws?",
+      "f0_median_hz": 178.57,
+      "f1_median_hz": 382.3,
+      "f2_median_hz": 1720.2,
+      "hypothesis": "H_A: Pan-Turkic Steppe Barycenter (kk_kz 0.30 + ky_kg 0.30 + uz_uz 0.20 + az_az 0.10 + tr_tr 0.10)",
+      "id": "tk03_orkhon_counsel_732ce_ha",
+      "is_historical_synthetic": true,
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "mp3": "mp3/tk03_orkhon_counsel_732ce_ha.mp3",
+      "mp3_sha256": "135b1d3ce1b741b9e87cc192bf8d22872eceb52b7e8c1449a4101a6ca0d30599",
+      "original_text": "Turk Oguz begleri, bodun, esiding! Uze tengri basmasar, asra yer telinmeser, Turk bodun, elingin torungin kim artati udaci erti.",
+      "passage": "Old Turkic: Kul Tigin South Side Counsel (732 CE)",
+      "spoken_text": "Turk Oguz begleri, bodun, eshiding! Uze tengri basmasar, asra yer telinmeser, Turk bodun, elingin torungin kim artati udachi erti.",
+      "uncertainty_note": "One of the most famous passages in Turkic epigraphy (732 CE, public domain).",
+      "wav": "wav/tk03_orkhon_counsel_732ce_ha.wav",
+      "wav_sha256": "f67bbdcf6784b08dc3591be814949010cd1863700385a19764e51bf214e7c505"
+    },
+    {
+      "audio_qa": {
+        "clipped_fraction": 0.0,
+        "clipped_samples": 0,
+        "dc_offset": -0.0,
+        "duration_s": 8.945,
+        "estimated_snr_db": 42.7,
+        "peak_dbfs": -4.05,
+        "peak_linear": 0.62762,
+        "rms_dbfs": -21.39
+      },
+      "duration_s": 8.945,
+      "english_gloss": "When the blue sky above and dark earth below were created, between them humanity was created (Modern Turkish).",
+      "f0_median_hz": 144.93,
+      "f1_median_hz": 349.8,
+      "f2_median_hz": 1565.7,
+      "hypothesis": "Living Modern Turkish Baseline (tr_tr anchor, lora_scale=1.0)",
+      "id": "tk04_modern_turkish_control",
+      "is_historical_synthetic": false,
+      "mandatory_label": "LIVING_MODERN_CONTROL",
+      "mp3": "mp3/tk04_modern_turkish_control.mp3",
+      "mp3_sha256": "55b0ad4c836329768e676fb9049b10b4d03189e0e8dfe8ccbab7a41626aa8996",
+      "original_text": "Ustte mavi gok, altta yagiz yer yaratildiginda, ikisi arasinda insanoglu yaratilmis.",
+      "passage": "Modern Turkish Living Control (tr_tr)",
+      "spoken_text": "Ustte mavi gok, altta yagiz yer yaratildiginda, ikisi arasinda insanoglu yaratilmis.",
+      "uncertainty_note": "Living control.",
+      "wav": "wav/tk04_modern_turkish_control.wav",
+      "wav_sha256": "8d176d3dc84cb922d94c76c92d3f62e15c774d8e4a7ccb8d75f4d64ec604c7a4"
+    }
+  ],
+  "created_utc": "2026-12-18T11:04:03Z",
+  "elapsed_s": 333.6,
+  "family_lora_bank": {
+    "alpha": 8.0,
+    "base_model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+    "created_utc": "2026-12-18T11:02:52Z",
+    "emotion_profiles_file": null,
+    "language": "Auto",
+    "lora_file": "voice_lora.safetensors",
+    "lora_sha256": "adaefd47cf6c55f7c0211b3dad64364051f43420790119f01d1934e2aa14610b",
+    "lora_size_mb": 2.598,
+    "lr": 0.0001,
+    "mode": "full_voice_bank",
+    "n_clips": 18,
+    "n_lora_modules": 18,
+    "notice": "Open Voice Bank is free Apache-2.0 open-source software provided AS IS without warranty of any kind. It is not a medical device and makes no clinical, diagnostic, or therapeutic promises.",
+    "ovb_version": "0.1.0",
+    "pronunciation_rules_file": null,
+    "rank": 8,
+    "reference_clip_id": "clip_0009",
+    "reference_text": "\u0410\u043d\u044b\u043d \u0448\u0442\u0430\u0442\u0442\u0430\u0440\u0434\u044b\u043d \u0430\u0440\u0430\u0441\u044b\u043d\u0434\u0430\u0433\u044b \u0441\u0430\u043b\u044b\u043a \u043c\u044b\u0439\u0437\u0430\u043c\u0434\u0430\u0440\u044b\u043d \u0436\u0430\u043d\u0430 \u0442\u0430\u0440\u0438\u0444\u0442\u0435\u0440\u0438\u043d \u0436\u043e\u043a\u043a\u043e \u0447\u044b\u0433\u0430\u0440\u0443\u0443\u0433\u0430 \u0443\u043a\u0443\u0433\u0443 \u0436\u043e\u043a \u044d\u043b\u0435.",
+    "schema_version": "open_voice_bank_v1",
+    "speaker_anchor_diag": {
+      "max_kept_deg": 15.143,
+      "mean_spread_deg": 11.945,
+      "n_input": 18,
+      "n_kept": 16,
+      "trimmed_indices": [
+        14,
+        15
+      ]
+    },
+    "speaker_anchor_file": "speaker_anchor.npy",
+    "speaker_anchor_sha256": "254da1c7d8261c9692a66b3454de8d98b50ce8027759fab3eeee885098c61335",
+    "steps": 50,
+    "training_metrics": {
+      "elapsed_s": 9.89,
+      "loss_c0_end": 2.1594,
+      "loss_c0_start": 1.6839,
+      "loss_sub15_end": 10.1479,
+      "loss_sub15_start": 11.6785,
+      "loss_total_end": 7.2333,
+      "loss_total_start": 7.5231
+    },
+    "voice_name": "old_turkic_kk_ky_tr_v1"
+  },
+  "hygiene_flags": [],
+  "living_sister_calibration": {
+    "leave_one_out_tests": [
+      {
+        "barycenter_geodesic_deg": 13.155,
+        "held_out": "tr_tr",
+        "improved": true,
+        "improvement_deg": 2.964,
+        "out_family_mean_deg": 16.119
+      },
+      {
+        "barycenter_geodesic_deg": 11.407,
+        "held_out": "az_az",
+        "improved": true,
+        "improvement_deg": 5.075,
+        "out_family_mean_deg": 16.483
+      },
+      {
+        "barycenter_geodesic_deg": 9.747,
+        "held_out": "kk_kz",
+        "improved": true,
+        "improvement_deg": 7.048,
+        "out_family_mean_deg": 16.795
+      },
+      {
+        "barycenter_geodesic_deg": 11.202,
+        "held_out": "ky_kg",
+        "improved": true,
+        "improvement_deg": 6.129,
+        "out_family_mean_deg": 17.331
+      },
+      {
+        "barycenter_geodesic_deg": 14.434,
+        "held_out": "uz_uz",
+        "improved": true,
+        "improvement_deg": 4.878,
+        "out_family_mean_deg": 19.312
+      }
+    ],
+    "mean_improvement_deg": 5.219,
+    "n_improved": 5,
+    "n_total": 5
+  },
+  "model_revision": "fd4b254389122332181a7c3db7f27e918eec64e3",
+  "n_clips": 4,
+  "schema_version": "track16_old_turkic_orkhon_v1",
+  "title": "Track 16: Old Turkic (732 CE Orkhon Runic Inscriptions of Kul Tigin) Deep Turkic Map",
+  "track_id": "track16_old_turkic_orkhon"
+}

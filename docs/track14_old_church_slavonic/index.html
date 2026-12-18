@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Track 14: Old Church Slavonic (Staroslovensky, c. 863 CE) Deep Slavic Map</title>
+<style>
+  body { font-family:system-ui,-apple-system,sans-serif; background:#0d1117; color:#e6edf3; max-width:960px; margin:0 auto; padding:24px 18px 60px; line-height:1.55; }
+  .banner { background:#2b2110; border-left:4px solid #d29922; padding:14px 16px; border-radius:6px; color:#f0d890; margin-bottom:18px; }
+  .card { background:#161b22; border:1px solid #30363d; border-radius:8px; padding:16px; margin-bottom:14px; }
+  .badge { display:inline-block; font-size:0.76rem; font-weight:700; padding:3px 8px; border-radius:4px; margin-bottom:8px; }
+  .badge.synth { background:#4a3310; color:#f5c26b; }
+  .badge.live { background:#173222; color:#56d364; }
+  table { width:100%; border-collapse:collapse; margin-bottom:18px; background:#161b22; }
+  th, td { border:1px solid #30363d; padding:8px 10px; text-align:left; font-size:0.88rem; }
+  th { background:#1f242c; }
+  .orig, .gloss { margin:6px 0; }
+  .note, .meta { font-size:0.85rem; color:#9da7b3; }
+  audio { width:100%; margin-top:8px; }
+  a { color:#58a6ff; }
+</style></head><body>
+  <p><a href="../index.html">&larr; Back to Ancient Script &amp; Voice Open Logbook</a></p>
+  <h1>Track 14: Old Church Slavonic (Staroslovensky, c. 863 CE) Deep Slavic Map</h1>
+  <div class="banner"><strong>SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)</strong><br>
+  Old Church Slavonic (Saints Cyril and Methodius, c. 863 CE: Proglas and Codex Zographensis) anchored across 8 living Slavic sisters in FLEURS (Bulgarian, Macedonian, Serbian, Croatian, Polish preserving ancient nasal vowels, Czech, Ukrainian, Russian). Synthesized via a portable 2.598 MB regularized native-family dual-stream LoRA (<code>bg_bg, pl_pl, mk_mk</code>, 16 clips, <code>language=Auto</code>, 10.9s train) for open falsification and native scholarly audit.</div>
+
+  <h2>Stage 1: Held-Out Living Sister Calibration (8/8 improved, mean +7.48 deg)</h2>
+  <table><tr><th>Held-Out Living Sister</th><th>Sister Barycenter Dist</th><th>Out-Family Dist</th><th>Improvement</th></tr><tr><td>bg_bg</td><td>7.179 deg</td><td>14.668 deg</td><td><strong>+7.49 deg</strong></td></tr><tr><td>mk_mk</td><td>9.495 deg</td><td>16.691 deg</td><td><strong>+7.20 deg</strong></td></tr><tr><td>sr_rs</td><td>10.391 deg</td><td>16.736 deg</td><td><strong>+6.34 deg</strong></td></tr><tr><td>hr_hr</td><td>10.571 deg</td><td>15.645 deg</td><td><strong>+5.07 deg</strong></td></tr><tr><td>pl_pl</td><td>5.938 deg</td><td>15.688 deg</td><td><strong>+9.75 deg</strong></td></tr><tr><td>cs_cz</td><td>8.995 deg</td><td>16.324 deg</td><td><strong>+7.33 deg</strong></td></tr><tr><td>uk_ua</td><td>10.104 deg</td><td>17.82 deg</td><td><strong>+7.72 deg</strong></td></tr><tr><td>ru_ru</td><td>5.743 deg</td><td>14.703 deg</td><td><strong>+8.96 deg</strong></td></tr></table>
+
+  <h2>Stage 2: Competing Historical Reconstructions &amp; Living Control</h2>
+  <div class="card"><div class="badge synth">SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)</div>
+  <h3>Old Church Slavonic: Proglas (Preface to the Gospels, c. 863 to 890 CE)</h3>
+  <p><strong>H_A: South-Slavic + Polish Nasal-Vowel Reconstruction (bg_bg 0.35 + mk_mk 0.25 + pl_pl 0.25 + sr_rs 0.15)</strong></p>
+  <p class="orig">Original text: <code>Slyshite nynya ot vsego uma, slyshite, slovensky narode ves, slyshite slovo, ot Boga bo pride.</code></p>
+  <p class="gloss">Gloss: <em>Hear now with all your mind, hear, all the Slavic people, hear the Word, for it came from God.</em></p>
+  <p class="note">Public domain 9th-century Moravian/Bulgarian literary monument. Combines South Slavic base (Thessaloniki dialect of Cyril and Methodius) with Polish to preserve Old Slavic nasal vowel resonance; exact yer (ultra-short vowel) realization remains debated.</p>
+  <p class="meta">Dur: 7.315s | F0: 172.41 Hz | F1/F2: 396.0/1428.1 Hz | Peak: -4.04 dBFS | Clipped: 0</p>
+  <audio controls preload="none" src="mp3/sl01_proglas_opening_863ce_ha.mp3"></audio>
+</div><div class="card"><div class="badge synth">SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)</div>
+  <h3>Old Church Slavonic: Proglas (c. 863 to 890 CE)</h3>
+  <p><strong>H_B: Pan-Slavic East+West Recension Shift (ru_ru 0.30 + uk_ua 0.25 + cs_cz 0.25 + pl_pl 0.20)</strong></p>
+  <p class="orig">Original text: <code>Slyshite nynya ot vsego uma, slyshite, slovensky narode ves, slyshite slovo, ot Boga bo pride.</code></p>
+  <p class="gloss">Gloss: <em>Competing East/West Slavic recension acoustic shift for direct side-by-side comparison.</em></p>
+  <p class="note">Contrasts 9th-century Balkan-Slavic base against later Kievan/Moravian pronunciation norms.</p>
+  <p class="meta">Dur: 8.425s | F0: 136.99 Hz | F1/F2: 406.4/1428.8 Hz | Peak: -4.2 dBFS | Clipped: 0</p>
+  <audio controls preload="none" src="mp3/sl02_proglas_opening_hb_east_west.mp3"></audio>
+</div><div class="card"><div class="badge synth">SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)</div>
+  <h3>Old Church Slavonic: Codex Zographensis (John 1:1, c. 1000 CE)</h3>
+  <p><strong>H_A: Classical South-Slavic + Nasal Retention (bg_bg 0.40 + mk_mk 0.30 + pl_pl 0.30)</strong></p>
+  <p class="orig">Original text: <code>V iskonii be slovo, i slovo be ot Boga, i Bog be slovo.</code></p>
+  <p class="gloss">Gloss: <em>In the beginning was the Word, and the Word was with God, and the Word was God.</em></p>
+  <p class="note">Public domain Glagolitic manuscript (Codex Zographensis).</p>
+  <p class="meta">Dur: 5.155s | F0: 161.29 Hz | F1/F2: 400.1/1225.9 Hz | Peak: -3.92 dBFS | Clipped: 0</p>
+  <audio controls preload="none" src="mp3/sl03_ocs_john1_nasals_ha.mp3"></audio>
+</div><div class="card"><div class="badge live">LIVING MODERN CONTROL</div>
+  <h3>Modern Bulgarian Living Control (bg_bg)</h3>
+  <p><strong>Living Modern Bulgarian Baseline (bg_bg anchor, lora_scale=1.0)</strong></p>
+  <p class="orig">Original text: <code>Chuite sega s tseliya si um, chuite slovoto.</code></p>
+  <p class="gloss">Gloss: <em>Hear now with all your mind, hear the word (living Bulgarian control).</em></p>
+  <p class="note">Living control.</p>
+  <p class="meta">Dur: 5.615s | F0: 185.19 Hz | F1/F2: 452.5/1926.6 Hz | Peak: -6.59 dBFS | Clipped: 0</p>
+  <audio controls preload="none" src="mp3/sl04_modern_bulgarian_control.mp3"></audio>
+</div>
+</body></html>
