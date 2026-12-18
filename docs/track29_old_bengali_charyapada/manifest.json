@@ -1,0 +1,224 @@
+{
+  "bank_eastern_ia": {
+    "alpha": 8.0,
+    "base_model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+    "created_utc": "2026-12-18T19:57:26Z",
+    "emotion_profiles_file": null,
+    "language": "Auto",
+    "lora_file": "voice_lora.safetensors",
+    "lora_sha256": "47868a8227fa96539767be59d82fd2079dcb1ca0920c9100c768bf35089164f5",
+    "lora_size_mb": 2.598,
+    "lr": 0.0001,
+    "mode": "full_voice_bank",
+    "n_clips": 39,
+    "n_lora_modules": 18,
+    "notice": "Open Voice Bank is free Apache-2.0 open-source software provided AS IS without warranty of any kind. It is not a medical device and makes no clinical, diagnostic, or therapeutic promises.",
+    "ovb_version": "0.1.0",
+    "pronunciation_rules_file": null,
+    "rank": 8,
+    "reference_clip_id": "clip_0029",
+    "reference_text": "\u0915\u0941\u0924\u0942\u0939\u0932 \u0917\u093e\u0901\u0935 \u092e\u0947\u0902 \u0906\u0927\u0947 \u0918\u0902\u091f\u0947 \u091f\u0939\u0932\u0928\u093e \u0938\u092e\u092f \u0915\u0940 \u0939\u093e\u0928\u093f \u0928\u0939\u0940\u0902 \u0939\u0948\u0964",
+    "schema_version": "open_voice_bank_v1",
+    "speaker_anchor_diag": {
+      "max_kept_deg": 15.31,
+      "mean_spread_deg": 13.276,
+      "n_input": 39,
+      "n_kept": 34,
+      "trimmed_indices": [
+        18,
+        24,
+        29,
+        31,
+        38
+      ]
+    },
+    "speaker_anchor_file": "speaker_anchor.npy",
+    "speaker_anchor_sha256": "9b26e1828642f06cf6813acfec3f6fb5a70e44ebe512729d907a60676d397741",
+    "steps": 48,
+    "training_metrics": {
+      "elapsed_s": 9.39,
+      "loss_c0_end": 2.6651,
+      "loss_c0_start": 2.6959,
+      "loss_sub15_end": 9.9976,
+      "loss_sub15_start": 10.8225,
+      "loss_total_end": 7.6639,
+      "loss_total_start": 8.1072
+    },
+    "voice_name": "eastern_ia_magadhi"
+  },
+  "certifies_zero_unknowns": false,
+  "clips": [
+    {
+      "audio_qa": {
+        "clipped_fraction": 0.0,
+        "clipped_samples": 0,
+        "dc_offset": -0.0,
+        "duration_s": 9.455,
+        "estimated_snr_db": 49.4,
+        "peak_dbfs": -4.73,
+        "peak_linear": 0.57983,
+        "rms_dbfs": -22.03
+      },
+      "duration_s": 9.455,
+      "english_gloss": "The body is a tree of five branches; Time enters the restless mind. Make firm the measure of great stillness; Luipa says, ask the guru and know.",
+      "f0_median_hz": 232.56,
+      "hypothesis": "H_A: Proto-Eastern Indo-Aryan Magadhi Barycenter LoRA (bn_in 40% + as_in 30% + or_in 30%)",
+      "id": "bn01_charyapada_01_luipa_eastern_ia",
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "mp3": "mp3/bn01_charyapada_01_luipa_eastern_ia.mp3",
+      "mp3_sha256": "4e66191b2c3f74f310ad3902bb63616d6e151ba49e38dfd4d36b36d91e3a3734",
+      "note": "Oldest surviving literary song in Bengali (Pala-era Bengal/Eastern India, c. 900 CE); triangulated across the three direct Magadhi Prakrit daughters (Bengali, Assamese, Odia).",
+      "original_text": "Ka'a tarubara pancha bi dala, chanchala chi'e paitha kala. Dridha karia mahasuh parimana, Lui bhanai guru puchhia jana.",
+      "passage": "Charyapada #1 (Luipa, Raga Patamanjari, c. 900 CE Old Bengali / Abahattha)",
+      "wav": "wav/bn01_charyapada_01_luipa_eastern_ia.wav",
+      "wav_sha256": "426f4f8e082711639293af4cbe1689aa4503c1a04e1dd39030c8e01ea719d218"
+    },
+    {
+      "audio_qa": {
+        "clipped_fraction": 0.0,
+        "clipped_samples": 0,
+        "dc_offset": 0.0,
+        "duration_s": 8.775,
+        "estimated_snr_db": 38.7,
+        "peak_dbfs": -5.27,
+        "peak_linear": 0.54491,
+        "rms_dbfs": -20.23
+      },
+      "duration_s": 8.775,
+      "english_gloss": "In the waters of the cosmic deluge You upheld the Vedas like a tireless vessel. O Keshava in the Fish form, Victory to the Lord of the Universe.",
+      "f0_median_hz": 172.41,
+      "hypothesis": "H_B: Classical Bengal Sanskrit-to-Bengali Bridge LoRA (bn_in 50% + or_in 25% + hi_in 25%)",
+      "id": "bn02_gita_govinda_jayadeva_sena_bengal",
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "mp3": "mp3/bn02_gita_govinda_jayadeva_sena_bengal.mp3",
+      "mp3_sha256": "95c5fe814b77221ff4d012d2b2e6c00b5c1bdc03011db1930d530c1cec8d174b",
+      "note": "Jayadeva composed Gita Govinda at Lakshmana Sena's Bengal court with explicit Raga and Tala instructions, linking priestly Sanskrit to Bengali Padavali Kirtan.",
+      "original_text": "Pralaya-payodhi-jale dhritavan asi vedam, vihita-vahitra-charitram akhedam. Keshava dhrita-mina-sharira, Jaya Jagadisha Hare!",
+      "passage": "Gita Govinda Ashtapadi 1 Dashavatara (Jayadeva, c. 1170 CE Sena Bengal)",
+      "wav": "wav/bn02_gita_govinda_jayadeva_sena_bengal.wav",
+      "wav_sha256": "798fe67eee955af58639993dc2c2bb192e1f7d6dc56a9251413dc94ead8f87aa"
+    },
+    {
+      "audio_qa": {
+        "clipped_fraction": 0.0,
+        "clipped_samples": 0,
+        "dc_offset": -0.0,
+        "duration_s": 9.56,
+        "estimated_snr_db": 54.25,
+        "peak_dbfs": -4.32,
+        "peak_linear": 0.60803,
+        "rms_dbfs": -20.85
+      },
+      "duration_s": 9.56,
+      "english_gloss": "To the Goddess who abides in all beings in the form of Power, salutations again and again; to the Goddess who abides in all beings as Mother, salutations.",
+      "f0_median_hz": 109.29,
+      "hypothesis": "H_B: Classical Bengal Priestly Recitation LoRA (bn_in 55% + hi_in 25% + or_in 20%)",
+      "id": "bn03_chandi_path_devi_mahatmya",
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "mp3": "mp3/bn03_chandi_path_devi_mahatmya.mp3",
+      "mp3_sha256": "f4f9af34e685575bbc7c1aec281874422219ad32c347cc745f4ec952724e9ca5",
+      "note": "Core Bengal priestly liturgical chant (Mahalaya / Durga Puja Chandi Path).",
+      "original_text": "Ya devi sarva-bhuteshu shakti-rupena samsthita, namastasyai namastasyai namastasyai namo namah. Ya devi sarva-bhuteshu matri-rupena samsthita, namastasyai namo namah.",
+      "passage": "Devi Mahatmya / Chandi Path 5.14-16 (Priestly Bengal Recitation Tradition)",
+      "wav": "wav/bn03_chandi_path_devi_mahatmya.wav",
+      "wav_sha256": "8db840e17fe2ca37dc69af218def7a10c28e503e9647cde63712673cd1108152"
+    },
+    {
+      "audio_qa": {
+        "clipped_fraction": 0.0,
+        "clipped_samples": 0,
+        "dc_offset": -3e-06,
+        "duration_s": 11.195,
+        "estimated_snr_db": 54.88,
+        "peak_dbfs": -4.29,
+        "peak_linear": 0.60996,
+        "rms_dbfs": -21.26
+      },
+      "duration_s": 11.195,
+      "english_gloss": "O Mind, you do not know how to farm! Such a human field lies fallow; cultivate it and it would bear gold. Fence it with the name of Kali and the harvest will never be plundered.",
+      "f0_median_hz": 178.57,
+      "hypothesis": "Living Bengali Anchor LoRA (bn_in 85% + as_in 15%)",
+      "id": "bn04_ramprasad_sen_shyama_sangeet",
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "mp3": "mp3/bn04_ramprasad_sen_shyama_sangeet.mp3",
+      "mp3_sha256": "6abf641870349c88b85e6b73c4bcfa5ab3694ac476669af81542dafeaa197598",
+      "note": "Iconic 18th-century Bengali devotional verse anchoring the living Bengali end of the 1,100-year continuum.",
+      "original_text": "Mon re krishi kaj jano na. Emon manob jomin roilo potito, abad korle folto shona. Kali namer dao re bera, fosole tochhrup hobe na.",
+      "passage": "Ramprasad Sen (c. 1760 CE Early Modern Bengali Shyama Sangeet)",
+      "wav": "wav/bn04_ramprasad_sen_shyama_sangeet.wav",
+      "wav_sha256": "efb142ae015b27044c20ede25213f6b31ec13646996a9eb2adeee247df24d9d4"
+    },
+    {
+      "audio_qa": {
+        "clipped_fraction": 0.0,
+        "clipped_samples": 0,
+        "dc_offset": -0.0,
+        "duration_s": 8.6,
+        "estimated_snr_db": 43.06,
+        "peak_dbfs": -5.81,
+        "peak_linear": 0.51228,
+        "rms_dbfs": -21.6
+      },
+      "duration_s": 8.6,
+      "english_gloss": "Modern Bengali rendering of Luipa's Charyapada #1 paired with Ramprasad's refrain for direct comparison across 1,100 years.",
+      "f0_median_hz": 243.9,
+      "hypothesis": "Living Modern Bengali Control (bn_in 100%, lora_scale=1.0)",
+      "id": "bn05_modern_bengali_living_control",
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "mp3": "mp3/bn05_modern_bengali_living_control.mp3",
+      "mp3_sha256": "b1f664957e4469861903bead0c51822f3bb46536ea59e3d70651a7f342faab37",
+      "note": "Living modern Bengali control for direct ear comparison against 900 CE Charyapada #1.",
+      "original_text": "Sharir holo panchtir dalbishishta briksho, chanchal chitte kal probesh kore. Emon manob jomin abad korle shona fole.",
+      "passage": "Modern Bengali Living Reference Control (bn_in, Charyapada Meaning)",
+      "wav": "wav/bn05_modern_bengali_living_control.wav",
+      "wav_sha256": "c17c2e68435d80da38bed245733522841e83503358e5d757cef3e5b701077a99"
+    }
+  ],
+  "created_utc": "2026-12-18T19:58:47Z",
+  "eastern_ia_calibration": {
+    "leave_one_out_tests": [
+      {
+        "barycenter_geodesic_deg": 10.907,
+        "held_out": "bn_in",
+        "improved": true,
+        "improvement_deg": 6.634,
+        "out_family_mean_deg": 17.541
+      },
+      {
+        "barycenter_geodesic_deg": 8.482,
+        "held_out": "as_in",
+        "improved": true,
+        "improvement_deg": 6.716,
+        "out_family_mean_deg": 15.198
+      },
+      {
+        "barycenter_geodesic_deg": 12.668,
+        "held_out": "or_in",
+        "improved": true,
+        "improvement_deg": 5.122,
+        "out_family_mean_deg": 17.791
+      },
+      {
+        "barycenter_geodesic_deg": 7.782,
+        "held_out": "hi_in",
+        "improved": true,
+        "improvement_deg": 6.755,
+        "out_family_mean_deg": 14.537
+      },
+      {
+        "barycenter_geodesic_deg": 14.186,
+        "held_out": "ne_np",
+        "improved": true,
+        "improvement_deg": 1.579,
+        "out_family_mean_deg": 15.765
+      }
+    ],
+    "mean_improvement_deg": 5.361,
+    "n_improved": 5,
+    "n_total": 5
+  },
+  "elapsed_s": 554.72,
+  "model_revision": "fd4b254389122332181a7c3db7f27e918eec64e3",
+  "n_clips": 5,
+  "schema_version": "track29_old_bengali_charyapada_v1"
+}
