@@ -1,0 +1,246 @@
+{
+  "certifies_zero_unknowns": false,
+  "clips": [
+    {
+      "audio_qa": {
+        "clipped_fraction": 0.0,
+        "clipped_samples": 0,
+        "dc_offset": -1.4e-05,
+        "duration_s": 10.155,
+        "estimated_snr_db": 40.55,
+        "peak_dbfs": -3.71,
+        "peak_linear": 0.65263,
+        "rms_dbfs": -21.4
+      },
+      "duration_s": 10.155,
+      "english_gloss": "With the sweetness of the new season the woods leaf out and the birds sing, each in its own tongue, following the melody of the new song.",
+      "f0_median_hz": 185.19,
+      "f1_median_hz": 417.1,
+      "f2_median_hz": 1648.8,
+      "hypothesis": "H_A: Occitano-Romance Barycenter (oc_fr 0.50 + ca_es 0.35 + it_it 0.15)",
+      "id": "rm01_william_ix_occitan_1100ce_ha",
+      "is_historical_synthetic": true,
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "mp3": "mp3/rm01_william_ix_occitan_1100ce_ha.mp3",
+      "mp3_sha256": "1913cd227d8b07dfb0a7afceab58fc1efa4a29e316e360f3a28e9dcf2604d87d",
+      "original_text": "Ab la dolchor del temps novel foillo li bosc, e li aucel chanton, chascus en lor lati, segon lo vers del novel chan.",
+      "passage": "Old Occitan: William IX of Aquitaine, Ab la dolchor del temps novel (c. 1100 CE)",
+      "spoken_text": "Ab la dolchor del temps novel folyo li bosk, e li ausel chanton, chaskus en lor lati, segon lo vers del novel chan.",
+      "uncertainty_note": "Public domain earliest surviving troubadour lyric (c. 1100 CE). Old Occitan and Old Catalan were nearly mutually identical in the 12th century.",
+      "wav": "wav/rm01_william_ix_occitan_1100ce_ha.wav",
+      "wav_sha256": "d63a58ba33e70fd6911a5ce9e76ce9ede60eb1eb88af8ea38e1ba9897c77dbec"
+    },
+    {
+      "audio_qa": {
+        "clipped_fraction": 0.0,
+        "clipped_samples": 0,
+        "dc_offset": -3e-06,
+        "duration_s": 8.63,
+        "estimated_snr_db": 32.52,
+        "peak_dbfs": -4.31,
+        "peak_linear": 0.60868,
+        "rms_dbfs": -20.69
+      },
+      "duration_s": 8.63,
+      "english_gloss": "Competing pan-Romance acoustic hypothesis.",
+      "f0_median_hz": 200.0,
+      "f1_median_hz": 427.1,
+      "f2_median_hz": 1673.1,
+      "hypothesis": "H_B: Pan-Western-Romance Bridge (oc_fr 0.30 + ca_es 0.25 + gl_es 0.20 + it_it 0.15 + fr_fr 0.10)",
+      "id": "rm02_william_ix_hb_pan_romance",
+      "is_historical_synthetic": true,
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "mp3": "mp3/rm02_william_ix_hb_pan_romance.mp3",
+      "mp3_sha256": "64843ffcf3249d1066f7d8006c7b9d0baa1cb75f1c3a11e04277706ffbc59a50",
+      "original_text": "Ab la dolchor del temps novel foillo li bosc, e li aucel chanton, chascus en lor lati, segon lo vers del novel chan.",
+      "passage": "Old Occitan: William IX of Aquitaine (c. 1100 CE)",
+      "spoken_text": "Ab la dolchor del temps novel folyo li bosk, e li ausel chanton, chaskus en lor lati, segon lo vers del novel chan.",
+      "uncertainty_note": "Direct comparison for Occitan, Catalan, Galician, Italian, and French listeners.",
+      "wav": "wav/rm02_william_ix_hb_pan_romance.wav",
+      "wav_sha256": "9e2f921094c03a70b73aa3e8903242317fcda8a6bf525bb8de7eee0b3cadcad7"
+    },
+    {
+      "audio_qa": {
+        "clipped_fraction": 0.0,
+        "clipped_samples": 0,
+        "dc_offset": -1e-06,
+        "duration_s": 9.005,
+        "estimated_snr_db": 27.49,
+        "peak_dbfs": -4.28,
+        "peak_linear": 0.61124,
+        "rms_dbfs": -21.12
+      },
+      "duration_s": 9.005,
+      "english_gloss": "For the love of God and for the Christian people and our common salvation, from this day forward, as far as God gives me knowledge and power.",
+      "f0_median_hz": 192.31,
+      "f1_median_hz": 440.8,
+      "f2_median_hz": 1592.9,
+      "hypothesis": "H_A: Early Gallo-Romance Bridge (oc_fr 0.35 + fr_fr 0.30 + it_it 0.20 + ca_es 0.15)",
+      "id": "rm03_oaths_of_strasbourg_842ce_ha",
+      "is_historical_synthetic": true,
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "mp3": "mp3/rm03_oaths_of_strasbourg_842ce_ha.mp3",
+      "mp3_sha256": "c0b184c301cce79f97421e9c45d95ef62259151e3d43553f7980be069613754e",
+      "original_text": "Pro Deo amur et pro christian poblo et nostro commun salvament, dist di in avant, in quant Deus savir et podir me dunat.",
+      "passage": "Old Gallo-Romance: Oaths of Strasbourg (842 CE, Oldest Surviving Romance Text)",
+      "spoken_text": "Pro Deo amur et pro kristian poblo et nostro komun salvament, dist di in avant, in kwant Deus savir et podir me dunat.",
+      "uncertainty_note": "Public domain 842 CE historical treaty between Louis the German and Charles the Bald.",
+      "wav": "wav/rm03_oaths_of_strasbourg_842ce_ha.wav",
+      "wav_sha256": "6f1f3f212f576c1fafeaad5f596be2356f6f5861234fcd9734d0ae6d19af7bd4"
+    },
+    {
+      "audio_qa": {
+        "clipped_fraction": 0.0,
+        "clipped_samples": 0,
+        "dc_offset": 2.3e-05,
+        "duration_s": 5.645,
+        "estimated_snr_db": 39.0,
+        "peak_dbfs": -3.52,
+        "peak_linear": 0.66715,
+        "rms_dbfs": -22.13
+      },
+      "duration_s": 5.645,
+      "english_gloss": "With the sweetness of the new season the birds sing each in its own tongue (Modern Catalan).",
+      "f0_median_hz": 200.0,
+      "f1_median_hz": 553.6,
+      "f2_median_hz": 1532.3,
+      "hypothesis": "Living Modern Catalan Baseline (ca_es anchor)",
+      "id": "rm04_modern_catalan_control",
+      "is_historical_synthetic": false,
+      "mandatory_label": "LIVING_MODERN_CONTROL",
+      "mp3": "mp3/rm04_modern_catalan_control.mp3",
+      "mp3_sha256": "d90bc9fb004ccd45e68c84ce1e347bbd6238b8dd06da4457810d372df9899074",
+      "original_text": "Amb la dolcor del temps nou, els ocells canten cadascu en la seva llengua.",
+      "passage": "Modern Catalan Living Control (ca_es)",
+      "spoken_text": "Amb la dolcor del temps nou, els ocells canten cadascu en la seva llengua.",
+      "uncertainty_note": "Living control.",
+      "wav": "wav/rm04_modern_catalan_control.wav",
+      "wav_sha256": "6df376bb3ce7b74c129437d7f2c076356869da5cb362e345d70e140220b11a25"
+    }
+  ],
+  "created_utc": "2026-12-18T11:39:19Z",
+  "elapsed_s": 719.04,
+  "family_lora_bank": {
+    "alpha": 8.0,
+    "base_model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+    "created_utc": "2026-12-18T11:38:09Z",
+    "emotion_profiles_file": null,
+    "language": "Auto",
+    "lora_file": "voice_lora.safetensors",
+    "lora_sha256": "feb3d838274d3807d21df7d420500f53eb97413225f9c56279dd40ff49c380fb",
+    "lora_size_mb": 2.598,
+    "lr": 0.0001,
+    "mode": "full_voice_bank",
+    "n_clips": 37,
+    "n_lora_modules": 18,
+    "notice": "Open Voice Bank is free Apache-2.0 open-source software provided AS IS without warranty of any kind. It is not a medical device and makes no clinical, diagnostic, or therapeutic promises.",
+    "ovb_version": "0.1.0",
+    "pronunciation_rules_file": null,
+    "rank": 8,
+    "reference_clip_id": "clip_0015",
+    "reference_text": "Non appena usciti dalla corrente, tornare a nuoto non risulter\u00e0 pi\u00f9 difficile del normale.",
+    "schema_version": "open_voice_bank_v1",
+    "speaker_anchor_diag": {
+      "max_kept_deg": 21.641,
+      "mean_spread_deg": 14.823,
+      "n_input": 37,
+      "n_kept": 32,
+      "trimmed_indices": [
+        0,
+        1,
+        2,
+        3,
+        10
+      ]
+    },
+    "speaker_anchor_file": "speaker_anchor.npy",
+    "speaker_anchor_sha256": "5e139b298aa3d907abb5124fcdd992cab52be051e651ef57bffff555bf627b2f",
+    "steps": 50,
+    "training_metrics": {
+      "elapsed_s": 9.19,
+      "loss_c0_end": 2.1152,
+      "loss_c0_start": 2.5953,
+      "loss_sub15_end": 10.8702,
+      "loss_sub15_start": 11.7726,
+      "loss_total_end": 7.5503,
+      "loss_total_start": 8.4816
+    },
+    "voice_name": "romance_oc_ca_it_v1"
+  },
+  "hygiene_flags": [],
+  "living_sister_calibration": {
+    "leave_one_out_tests": [
+      {
+        "barycenter_geodesic_deg": 14.589,
+        "held_out": "oc_fr",
+        "improved": true,
+        "improvement_deg": 2.876,
+        "out_family_mean_deg": 17.465
+      },
+      {
+        "barycenter_geodesic_deg": 13.301,
+        "held_out": "ca_es",
+        "improved": true,
+        "improvement_deg": 5.046,
+        "out_family_mean_deg": 18.347
+      },
+      {
+        "barycenter_geodesic_deg": 11.45,
+        "held_out": "gl_es",
+        "improved": true,
+        "improvement_deg": 3.683,
+        "out_family_mean_deg": 15.133
+      },
+      {
+        "barycenter_geodesic_deg": 12.103,
+        "held_out": "ast_es",
+        "improved": true,
+        "improvement_deg": 6.431,
+        "out_family_mean_deg": 18.533
+      },
+      {
+        "barycenter_geodesic_deg": 9.495,
+        "held_out": "it_it",
+        "improved": true,
+        "improvement_deg": 5.409,
+        "out_family_mean_deg": 14.904
+      },
+      {
+        "barycenter_geodesic_deg": 9.134,
+        "held_out": "es_419",
+        "improved": true,
+        "improvement_deg": 7.076,
+        "out_family_mean_deg": 16.21
+      },
+      {
+        "barycenter_geodesic_deg": 10.039,
+        "held_out": "pt_br",
+        "improved": true,
+        "improvement_deg": 6.417,
+        "out_family_mean_deg": 16.456
+      },
+      {
+        "barycenter_geodesic_deg": 11.09,
+        "held_out": "fr_fr",
+        "improved": true,
+        "improvement_deg": 5.494,
+        "out_family_mean_deg": 16.584
+      },
+      {
+        "barycenter_geodesic_deg": 19.889,
+        "held_out": "ro_ro",
+        "improved": true,
+        "improvement_deg": 2.819,
+        "out_family_mean_deg": 22.708
+      }
+    ],
+    "mean_improvement_deg": 5.028,
+    "n_improved": 9,
+    "n_total": 9
+  },
+  "model_revision": "fd4b254389122332181a7c3db7f27e918eec64e3",
+  "n_clips": 4,
+  "schema_version": "track22_old_occitan_troubadour_romance_v1",
+  "title": "Track 22: Classical Old Occitan Troubadours (c. 1100 CE) & 9-Sister Deep Romance Map",
+  "track_id": "track22_old_occitan_troubadour_romance"
+}

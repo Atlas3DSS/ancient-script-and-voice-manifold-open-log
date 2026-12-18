@@ -1,0 +1,250 @@
+{
+  "certifies_zero_unknowns": false,
+  "clips": [
+    {
+      "audio_qa": {
+        "clipped_fraction": 0.0,
+        "clipped_samples": 0,
+        "dc_offset": 0.0,
+        "duration_s": 8.275,
+        "estimated_snr_db": 40.68,
+        "peak_dbfs": -7.4,
+        "peak_linear": 0.42672,
+        "rms_dbfs": -20.47
+      },
+      "duration_s": 8.275,
+      "english_gloss": "In the name of God at the beginning, first the name of the Majestic, our Lord of truth, possessor of sovereignty and power.",
+      "f0_median_hz": 181.82,
+      "f1_median_hz": 390.2,
+      "f2_median_hz": 1724.1,
+      "hypothesis": "H_A: Coastal East-African Bantu Barycenter (sw_ke 0.45 + kam_ke 0.20 + lg_ug 0.20 + zu_za 0.15)",
+      "id": "bn01_kingozi_utendi_ha",
+      "is_historical_synthetic": true,
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "mp3": "mp3/bn01_kingozi_utendi_ha.mp3",
+      "mp3_sha256": "6c5445a754cb373ab29960763375279566b0b7aa1054519d3add993196189159",
+      "original_text": "Bisimilahi awali, kwanza jina la Jalali, Mola wetu mwenye kweli, mwenye enzi na uwezo.",
+      "passage": "Classical Swahili (Kingozi): Traditional Utendi Epic Opening (c. 1652 to 1728 CE)",
+      "spoken_text": "Bisimilahi awali, kwanza jina la Jalali, Mola wetu mwenye kweli, mwenye enzi na uwezo.",
+      "uncertainty_note": "Public domain classical East African Swahili utendi poetic meter (four 8-syllable lines per stanza). Archaic Kingozi retained older coastal Bantu morphology prior to 19th-century Zanzibar standardization.",
+      "wav": "wav/bn01_kingozi_utendi_ha.wav",
+      "wav_sha256": "351309eddec72913baa1fbfda223fda5d90173bcdbcb2da05e0932a1828b064f"
+    },
+    {
+      "audio_qa": {
+        "clipped_fraction": 0.0,
+        "clipped_samples": 0,
+        "dc_offset": -0.0,
+        "duration_s": 8.195,
+        "estimated_snr_db": 37.56,
+        "peak_dbfs": -8.01,
+        "peak_linear": 0.39773,
+        "rms_dbfs": -20.34
+      },
+      "duration_s": 8.195,
+      "english_gloss": "Competing Indian-Ocean maritime contact acoustic hypothesis.",
+      "f0_median_hz": 196.08,
+      "f1_median_hz": 403.0,
+      "f2_median_hz": 1871.1,
+      "hypothesis": "H_B: Indian-Ocean Swahili + Arabic Contact Stratum (sw_ke 0.65 + ar_eg 0.25 + kam_ke 0.10)",
+      "id": "bn02_kingozi_hb_indian_ocean",
+      "is_historical_synthetic": true,
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "mp3": "mp3/bn02_kingozi_hb_indian_ocean.mp3",
+      "mp3_sha256": "88671e92d066770d6a9f174fbf0ced0a8374a949782184a639727fc8d5a7ad71",
+      "original_text": "Bisimilahi awali, kwanza jina la Jalali, Mola wetu mwenye kweli, mwenye enzi na uwezo.",
+      "passage": "Classical Swahili (Kingozi, c. 1652 to 1728 CE)",
+      "spoken_text": "Bisimilahi awali, kwanza jina la Jalali, Mola wetu mwenye kweli, mwenye enzi na uwezo.",
+      "uncertainty_note": "Direct comparison for East African Swahili and Bantu speakers.",
+      "wav": "wav/bn02_kingozi_hb_indian_ocean.wav",
+      "wav_sha256": "64332f6c9dd2b375662aa24347f647d4e9384f16bf9d98b27eb9ec0b68cb3d79"
+    },
+    {
+      "audio_qa": {
+        "clipped_fraction": 0.0,
+        "clipped_samples": 0,
+        "dc_offset": -0.0,
+        "duration_s": 6.835,
+        "estimated_snr_db": 26.1,
+        "peak_dbfs": -4.91,
+        "peak_linear": 0.56791,
+        "rms_dbfs": -22.8
+      },
+      "duration_s": 6.835,
+      "english_gloss": "One person, many people; water of the river, fire of the house, stars of the sky, path of peace.",
+      "f0_median_hz": 103.09,
+      "f1_median_hz": 390.6,
+      "f2_median_hz": 1260.3,
+      "hypothesis": "H_A: 10-Sister Pan-Bantu Barycenter (sw_ke + zu_za + xh_za + sn_zw + lg_ug + ln_cd)",
+      "id": "bn03_proto_bantu_lexical_probe_ha",
+      "is_historical_synthetic": true,
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "mp3": "mp3/bn03_proto_bantu_lexical_probe_ha.mp3",
+      "mp3_sha256": "6c49c931190da98adf0d9fa31b9f473116ea2dfd535de893c8a952673a3d13f6",
+      "original_text": "Muntu mmoja, bantu wengi; maji ya mto, moto wa nyumba, nyota za mbingu, njia ya amani.",
+      "passage": "Pan-Bantu Comparative Noun-Class Probe (Muntu, Bantu, Maji, Moto, Nyota, Njia)",
+      "spoken_text": "Muntu mmoja, bantu wengi; maji ya mto, moto wa nyumba, nyota za mbingu, njia ya amani.",
+      "uncertainty_note": "Tests pan-Bantu harmonic vowel cadence across 10 living Bantu languages.",
+      "wav": "wav/bn03_proto_bantu_lexical_probe_ha.wav",
+      "wav_sha256": "e3175e7f5892b7ef8fcb5fe36d398eba2df604d2ec6618fefeabfa952cc26af5"
+    },
+    {
+      "audio_qa": {
+        "clipped_fraction": 0.0,
+        "clipped_samples": 0,
+        "dc_offset": -0.0,
+        "duration_s": 5.235,
+        "estimated_snr_db": 33.45,
+        "peak_dbfs": -11.9,
+        "peak_linear": 0.25398,
+        "rms_dbfs": -25.03
+      },
+      "duration_s": 5.235,
+      "english_gloss": "Modern Swahili control.",
+      "f0_median_hz": 169.49,
+      "f1_median_hz": 342.8,
+      "f2_median_hz": 1618.4,
+      "hypothesis": "Living Modern Swahili Baseline (sw_ke anchor)",
+      "id": "bn04_modern_swahili_control",
+      "is_historical_synthetic": false,
+      "mandatory_label": "LIVING_MODERN_CONTROL",
+      "mp3": "mp3/bn04_modern_swahili_control.mp3",
+      "mp3_sha256": "634ed33911902c35be86cb3befcc5bda0d7e67019e5e26e34aadfef01e05fb22",
+      "original_text": "Mtu mmoja, watu wengi, maji ya mto na njia ya amani.",
+      "passage": "Modern Swahili Living Control (sw_ke)",
+      "spoken_text": "Mtu mmoja, watu wengi, maji ya mto na njia ya amani.",
+      "uncertainty_note": "Living control.",
+      "wav": "wav/bn04_modern_swahili_control.wav",
+      "wav_sha256": "0cd2974158cd4797f205baad157990730ca2bb7d07aef2d81fa976dfc9c95f7b"
+    }
+  ],
+  "created_utc": "2026-12-18T11:32:19Z",
+  "elapsed_s": 302.91,
+  "family_lora_bank": {
+    "alpha": 8.0,
+    "base_model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+    "created_utc": "2026-12-18T11:31:06Z",
+    "emotion_profiles_file": null,
+    "language": "Auto",
+    "lora_file": "voice_lora.safetensors",
+    "lora_sha256": "57ee2ff49ebf75112f6c5bc2f49769b17989fb9ec4233d08839c7641a5c3e6bd",
+    "lora_size_mb": 2.598,
+    "lr": 0.0001,
+    "mode": "full_voice_bank",
+    "n_clips": 19,
+    "n_lora_modules": 18,
+    "notice": "Open Voice Bank is free Apache-2.0 open-source software provided AS IS without warranty of any kind. It is not a medical device and makes no clinical, diagnostic, or therapeutic promises.",
+    "ovb_version": "0.1.0",
+    "pronunciation_rules_file": null,
+    "rank": 8,
+    "reference_clip_id": "clip_0010",
+    "reference_text": "Kuna fukwe nyingi kutoka na nakukaliwa magamaga kwa",
+    "schema_version": "open_voice_bank_v1",
+    "speaker_anchor_diag": {
+      "max_kept_deg": 14.842,
+      "mean_spread_deg": 13.085,
+      "n_input": 19,
+      "n_kept": 17,
+      "trimmed_indices": [
+        9,
+        18
+      ]
+    },
+    "speaker_anchor_file": "speaker_anchor.npy",
+    "speaker_anchor_sha256": "44bedc23d8952b92e0a5b38caf64bf5f1136be9a41a84f38650d94cc36390834",
+    "steps": 50,
+    "training_metrics": {
+      "elapsed_s": 12.78,
+      "loss_c0_end": 1.5158,
+      "loss_c0_start": 1.2482,
+      "loss_sub15_end": 10.673,
+      "loss_sub15_start": 12.4443,
+      "loss_total_end": 6.8523,
+      "loss_total_start": 7.4703
+    },
+    "voice_name": "bantu_sw_zu_lg_v1"
+  },
+  "hygiene_flags": [],
+  "living_sister_calibration": {
+    "leave_one_out_tests": [
+      {
+        "barycenter_geodesic_deg": 13.11,
+        "held_out": "sw_ke",
+        "improved": true,
+        "improvement_deg": 7.181,
+        "out_family_mean_deg": 20.29
+      },
+      {
+        "barycenter_geodesic_deg": 6.845,
+        "held_out": "zu_za",
+        "improved": true,
+        "improvement_deg": 8.005,
+        "out_family_mean_deg": 14.851
+      },
+      {
+        "barycenter_geodesic_deg": 21.538,
+        "held_out": "xh_za",
+        "improved": true,
+        "improvement_deg": 5.345,
+        "out_family_mean_deg": 26.884
+      },
+      {
+        "barycenter_geodesic_deg": 11.52,
+        "held_out": "sn_zw",
+        "improved": true,
+        "improvement_deg": 6.76,
+        "out_family_mean_deg": 18.28
+      },
+      {
+        "barycenter_geodesic_deg": 12.122,
+        "held_out": "ny_mw",
+        "improved": true,
+        "improvement_deg": 3.572,
+        "out_family_mean_deg": 15.694
+      },
+      {
+        "barycenter_geodesic_deg": 10.939,
+        "held_out": "lg_ug",
+        "improved": true,
+        "improvement_deg": 5.821,
+        "out_family_mean_deg": 16.76
+      },
+      {
+        "barycenter_geodesic_deg": 11.13,
+        "held_out": "ln_cd",
+        "improved": true,
+        "improvement_deg": 4.018,
+        "out_family_mean_deg": 15.148
+      },
+      {
+        "barycenter_geodesic_deg": 16.35,
+        "held_out": "nso_za",
+        "improved": false,
+        "improvement_deg": -1.056,
+        "out_family_mean_deg": 15.294
+      },
+      {
+        "barycenter_geodesic_deg": 13.631,
+        "held_out": "kam_ke",
+        "improved": true,
+        "improvement_deg": 1.357,
+        "out_family_mean_deg": 14.989
+      },
+      {
+        "barycenter_geodesic_deg": 18.781,
+        "held_out": "umb_ao",
+        "improved": false,
+        "improvement_deg": -1.536,
+        "out_family_mean_deg": 17.245
+      }
+    ],
+    "mean_improvement_deg": 3.947,
+    "n_improved": 8,
+    "n_total": 10
+  },
+  "model_revision": "fd4b254389122332181a7c3db7f27e918eec64e3",
+  "n_clips": 4,
+  "schema_version": "track21_classical_swahili_kingozi_bantu_v1",
+  "title": "Track 21: Classical Swahili (Kingozi, c. 1652 CE) & 10-Sister Deep Bantu Map",
+  "track_id": "track21_classical_swahili_kingozi_bantu"
+}
