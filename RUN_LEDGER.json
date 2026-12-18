@@ -122,8 +122,10 @@
     {
       "artifact_rel": "tracks/06_medieval_dutch_middelnederlands/run_v1/manifest.json",
       "run_id": "track06_medieval_dutch_v1",
-      "status": "CALIBRATED_SYNTHETIC_MIDDLE_DUTCH_READY_FOR_LOCAL_AUDIT",
+      "status": "HUMAN_AUDITED_3_OF_10_GERMAN_BLEED_LOGGED_VERBATIM",
       "summary": {
+        "human_audit_finding": "Native Dutch ear caught German frontend bleed (stock Qwen3-TTS lacks native Dutch frontend); proves need for local Dutch/Flemish flat-map LoRA (v2 queued)",
+        "human_audit_score": "3/10",
         "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
         "n_clips": 6,
         "west_germanic_loo_improved": "5/5",
