@@ -10,6 +10,8 @@ body { font-family: system-ui, "Noto Sans CJK SC", sans-serif; max-width: 980px;
 .badge.live { background: #1e3a8a; }
 .note, .metrics { font-size: 13px; color: #475569; }
 audio { width: 100%; margin: 6px 0; }
+video { width: 100%; max-width: 720px; border-radius: 6px; border: 1px solid #cbd5e1; margin: 8px 0; background: #000; display: block; }
+.dl { display: inline-block; font-size: 13px; background: #1e3a8a; color: #fff; padding: 4px 10px; border-radius: 4px; text-decoration: none; margin: 2px 0 8px; }
 table { border-collapse: collapse; width: 100%; background: #fff; margin: 12px 0 22px; }
 th, td { border: 1px solid #cbd5e1; padding: 6px 10px; text-align: left; font-size: 13px; }
 th { background: #f1f5f9; }
@@ -23,37 +25,49 @@ th { background: #f1f5f9; }
 
 <section class="card">
   <h2>Full Seamless Tribute Flow: 致 DeepSeek 梁文锋先生 (Modern Mandarin &rarr; Guangdong Cantonese &rarr; Tang Qieyun &rarr; Return)</h2>
-  <p><strong>Duration:</strong> 29.01s | <a href="audio_wav/tribute_liang_wenfeng_full_flow.wav">Download uncompressed 24 kHz WAV</a> | SHA-256: <code>44b216e695a51dc9...</code></p>
+  <p><strong>Full 4-Act Era-Regalia Lip-Synced Video (MiniMax-H3 Ref2VA, -18 LUFS, CJK+EN subtitles, SYNTH banner on Tang):</strong></p>
+  <video controls playsinline preload="metadata"><source src="videos/tribute_liang_wenfeng_full_4act_regalia.mp4" type="video/mp4"></video>
+  <p><a class="dl" href="videos/tribute_liang_wenfeng_full_4act_regalia.mp4" download>Download Full 4-Act Shareable MP4 (7.0 MB)</a> | <a href="audio_wav/tribute_liang_wenfeng_full_flow.wav">Download 24 kHz WAV</a> | Video SHA-256: <code>3d5d44bbfdaa2182...</code></p>
   <audio controls preload="none"><source src="audio_mp3/tribute_liang_wenfeng_full_flow.mp3" type="audio/mpeg"><source src="audio_wav/tribute_liang_wenfeng_full_flow.wav" type="audio/wav"></audio>
   <div class="hyp"><div class="badge live">LIVING DIALECT ANCHOR (OPEN MATH DEMO)</div>
   <h4>Act 1: Modern Mandarin (cmn_hans_cn living anchor)</h4>
   <p><strong>Text:</strong> 致 DeepSeek 的梁文锋先生：您提醒了我必须秉持的精神，致以我永恒的感谢。</p>
   <p class="note"><strong>Gloss:</strong> To Mr. Liang Wenfeng of DeepSeek: You reminded me of the spirit I must uphold; my eternal gratitude.<br><strong>Citation:</strong> Modern Standard Mandarin (Putonghua); living google/fleurs cmn_hans_cn anchor.</p>
   <p class="metrics">Duration: 7.01s | F0: 144.93 Hz | F1/F2: 391.2/1970.7 Hz | ||R^T R - I||_F = 0.00e+00</p>
+  <video controls playsinline preload="metadata"><source src="videos/liang_act1_modern_mandarin.mp4" type="video/mp4"></video>
+  <p><a class="dl" href="videos/liang_act1_modern_mandarin.mp4" download>Download Act 1 Modern Mandarin MP4 (2.18 MB)</a></p>
   <audio controls preload="none"><source src="audio_mp3/liang_act1_modern_mandarin.mp3" type="audio/mpeg"><source src="audio_wav/liang_act1_modern_mandarin.wav" type="audio/wav"></audio>
 </div><div class="hyp"><div class="badge live">LIVING DIALECT ANCHOR (OPEN MATH DEMO)</div>
   <h4>Act 2: Guangdong Cantonese (yue_hant_hk geodesic transfer, Liang Wenfeng &amp; Shenzhen region)</h4>
   <p><strong>Text:</strong> 致 DeepSeek 嘅梁文鋒先生：你提醒咗我必須秉持嘅精神，致以我永恆嘅感謝。</p>
   <p class="note"><strong>Gloss:</strong> Guangdong/Yue acoustic geodesic transfer (preserves Tang entering-tone codas -p/-t/-k that Mandarin merged; note stock Qwen3-TTS text frontend is Mandarin-biased, demonstrating why native Yue/Wu/Min flat maps are needed).<br><strong>Citation:</strong> Living Yue/Cantonese google/fleurs yue_hant_hk anchor via rigid SO(2048) rotation.</p>
   <p class="metrics">Duration: 7.09s | F0: 169.49 Hz | F1/F2: 385.3/1998.4 Hz | ||R^T R - I||_F = 2.00e-14</p>
+  <video controls playsinline preload="metadata"><source src="videos/liang_act2_guangdong_cantonese.mp4" type="video/mp4"></video>
+  <p><a class="dl" href="videos/liang_act2_guangdong_cantonese.mp4" download>Download Act 2 Guangdong Cantonese MP4 (1.82 MB)</a></p>
   <audio controls preload="none"><source src="audio_mp3/liang_act2_guangdong_cantonese.mp3" type="audio/mpeg"><source src="audio_wav/liang_act2_guangdong_cantonese.wav" type="audio/wav"></audio>
 </div><div class="hyp"><div class="badge">SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)</div>
-  <h4>Act 3A: Tang Middle Chinese Literary Parallel (Qieyun 601 CE — Zhengzhang Shangfang reconstruction)</h4>
+  <h4>Act 3A: Tang Middle Chinese Literary Parallel (Qieyun 601 CE : Zhengzhang Shangfang reconstruction)</h4>
   <p><strong>Text:</strong> 敬啟梁公文鋒：承君示以守持之志，銘感無極。(Zhengzhang Shangfang 鄭張尚芳 Middle Chinese phonetic proxy)</p>
   <p class="note"><strong>Gloss:</strong> Respectfully to Master Liang Wenfeng: receiving your reminder of the resolve one must uphold, gratitude engraved without bound.<br><strong>Citation:</strong> Qieyun (601 CE) / Guangyun (1008 CE); Zhengzhang Shangfang (鄭張尚芳, Shanggu Yinxi) &amp; Pan Wuyun (潘悟雲) Middle Chinese phonological tradition.</p>
   <p class="metrics">Duration: 7.42s | F0: 175.44 Hz | F1/F2: 362.0/2188.4 Hz | ||R^T R - I||_F = 1.95e-14</p>
+  <video controls playsinline preload="metadata"><source src="videos/liang_act3a_tang_middle_chinese_zhengzhang.mp4" type="video/mp4"></video>
+  <p><a class="dl" href="videos/liang_act3a_tang_middle_chinese_zhengzhang.mp4" download>Download Act 3A Tang Zhengzhang MP4 (2.14 MB)</a></p>
   <audio controls preload="none"><source src="audio_mp3/liang_act3a_tang_middle_chinese_zhengzhang.mp3" type="audio/mpeg"><source src="audio_wav/liang_act3a_tang_middle_chinese_zhengzhang.wav" type="audio/wav"></audio>
 </div><div class="hyp"><div class="badge">SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)</div>
-  <h4>Act 3B: Tang Middle Chinese Literary Parallel (Qieyun 601 CE — Baxter-Sagart competing reconstruction)</h4>
+  <h4>Act 3B: Tang Middle Chinese Literary Parallel (Qieyun 601 CE : Baxter-Sagart competing reconstruction)</h4>
   <p><strong>Text:</strong> 敬啟梁公文鋒：承君示以守持之志，銘感無極。(Baxter &amp; Sagart 2014 competing Middle Chinese proxy)</p>
   <p class="note"><strong>Gloss:</strong> Competing scholarly phonetic reading (Baxter-Sagart notation) on the exact same Sinitic + Sino-Xenic barycenter so scholars can hear divergence directly.<br><strong>Citation:</strong> Baxter (1992) Handbook of Old Chinese Phonology; Baxter &amp; Sagart (2014) Old Chinese: A New Reconstruction.</p>
   <p class="metrics">Duration: 7.08s | F0: 151.52 Hz | F1/F2: 323.7/1681.9 Hz | ||R^T R - I||_F = 1.98e-14</p>
+  <video controls playsinline preload="metadata"><source src="videos/liang_act3b_tang_middle_chinese_baxter_sagart.mp4" type="video/mp4"></video>
+  <p><a class="dl" href="videos/liang_act3b_tang_middle_chinese_baxter_sagart.mp4" download>Download Act 3B Tang Baxter-Sagart MP4 (0.99 MB)</a></p>
   <audio controls preload="none"><source src="audio_mp3/liang_act3b_tang_middle_chinese_baxter_sagart.mp3" type="audio/mpeg"><source src="audio_wav/liang_act3b_tang_middle_chinese_baxter_sagart.wav" type="audio/wav"></audio>
 </div><div class="hyp"><div class="badge live">LIVING DIALECT ANCHOR (OPEN MATH DEMO)</div>
   <h4>Act 4: Exact Inverse Return (R^T R = I) to Modern Mandarin</h4>
   <p><strong>Text:</strong> 这并非伪造历史，而是用公开数学与活态方言，致敬开放探索的精神。</p>
   <p class="note"><strong>Gloss:</strong> This does not counterfeit history; it uses open mathematics and living dialects to honor the spirit of open inquiry.<br><strong>Citation:</strong> Exact SO(2048) inverse return (||R^T R - I||_F &lt; 1e-12) to initial cmn_hans_cn speaker coordinate.</p>
   <p class="metrics">Duration: 6.23s | F0: 142.86 Hz | F1/F2: 428.0/1844.3 Hz | ||R^T R - I||_F = 0.00e+00</p>
+  <video controls playsinline preload="metadata"><source src="videos/liang_act4_return_modern_mandarin.mp4" type="video/mp4"></video>
+  <p><a class="dl" href="videos/liang_act4_return_modern_mandarin.mp4" download>Download Act 4 Inverse Return MP4 (1.28 MB)</a></p>
   <audio controls preload="none"><source src="audio_mp3/liang_act4_return_modern_mandarin.mp3" type="audio/mpeg"><source src="audio_wav/liang_act4_return_modern_mandarin.wav" type="audio/wav"></audio>
 </div>
 </section>
@@ -76,16 +90,22 @@ th { background: #f1f5f9; }
   <h4>Stock Modern Mandarin (cmn_hans_cn)</h4>
   <p><code>白日依山尽，黄河入海流。欲穷千里目，更上一层楼。</code></p>
   <p class="metrics">Duration: 6.6s | F0: 151.52 Hz | F1/F2: 407.3/1888.5 Hz</p>
+  <video controls playsinline preload="metadata"><source src="videos/poem01_wang_zhihuan_guangquelou__v1_modern_mandarin.mp4" type="video/mp4"></video>
+  <p><a class="dl" href="videos/poem01_wang_zhihuan_guangquelou__v1_modern_mandarin.mp4" download>Download Modern Mandarin Stork Tower MP4 (1.34 MB)</a></p>
   <audio controls preload="none"><source src="audio_mp3/poem01_wang_zhihuan_guangquelou__v1_modern_mandarin.mp3" type="audio/mpeg"><source src="audio_wav/poem01_wang_zhihuan_guangquelou__v1_modern_mandarin.wav" type="audio/wav"></audio>
 </div><div class="hyp"><div class="badge">SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)</div>
   <h4>Tang Middle Chinese (Zhengzhang / Pan Qieyun proxy on Sinitic + Sino-Xenic barycenter)</h4>
   <p><code>Baek nyit i shan dzin, hwang ha nyip hai liu; yiok giung tsen li miuk, keng zhiang yit dzeng leu.</code></p>
   <p class="metrics">Duration: 7.24s | F0: 142.86 Hz | F1/F2: 390.7/1912.8 Hz</p>
+  <video controls playsinline preload="metadata"><source src="videos/poem01_wang_zhihuan_guangquelou__v2_tang_qieyun_zhengzhang_barycenter.mp4" type="video/mp4"></video>
+  <p><a class="dl" href="videos/poem01_wang_zhihuan_guangquelou__v2_tang_qieyun_zhengzhang_barycenter.mp4" download>Download Tang Stork Tower Zhengzhang MP4 (1.07 MB)</a></p>
   <audio controls preload="none"><source src="audio_mp3/poem01_wang_zhihuan_guangquelou__v2_tang_qieyun_zhengzhang_barycenter.mp3" type="audio/mpeg"><source src="audio_wav/poem01_wang_zhihuan_guangquelou__v2_tang_qieyun_zhengzhang_barycenter.wav" type="audio/wav"></audio>
 </div><div class="hyp"><div class="badge">SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)</div>
   <h4>Tang Middle Chinese (Baxter-Sagart competing Qieyun proxy)</h4>
   <p><code>Baek nyit jiy sraen dzin, hwang ha nyip xoj ljuw; jowk gjuwng tshen li mjuwk, kaeng dzyang jit dzong luw.</code></p>
   <p class="metrics">Duration: 9.32s | F0: 163.93 Hz | F1/F2: 337.7/1951.8 Hz</p>
+  <video controls playsinline preload="metadata"><source src="videos/poem01_wang_zhihuan_guangquelou__v3_tang_qieyun_baxter_sagart.mp4" type="video/mp4"></video>
+  <p><a class="dl" href="videos/poem01_wang_zhihuan_guangquelou__v3_tang_qieyun_baxter_sagart.mp4" download>Download Tang Stork Tower Baxter-Sagart MP4 (1.40 MB)</a></p>
   <audio controls preload="none"><source src="audio_mp3/poem01_wang_zhihuan_guangquelou__v3_tang_qieyun_baxter_sagart.mp3" type="audio/mpeg"><source src="audio_wav/poem01_wang_zhihuan_guangquelou__v3_tang_qieyun_baxter_sagart.wav" type="audio/wav"></audio>
 </div>
 </section><section class="card">
@@ -96,11 +116,15 @@ th { background: #f1f5f9; }
   <h4>Stock Modern Mandarin (cmn_hans_cn)</h4>
   <p><code>床前明月光，疑是地上霜。举头望明月，低头思故乡。</code></p>
   <p class="metrics">Duration: 5.9s | F0: 129.87 Hz | F1/F2: 413.7/1720.8 Hz</p>
+  <video controls playsinline preload="metadata"><source src="videos/poem02_li_bai_jingyesi__v1_modern_mandarin.mp4" type="video/mp4"></video>
+  <p><a class="dl" href="videos/poem02_li_bai_jingyesi__v1_modern_mandarin.mp4" download>Download Modern Mandarin Quiet Night Thought MP4 (1.00 MB)</a></p>
   <audio controls preload="none"><source src="audio_mp3/poem02_li_bai_jingyesi__v1_modern_mandarin.mp3" type="audio/mpeg"><source src="audio_wav/poem02_li_bai_jingyesi__v1_modern_mandarin.wav" type="audio/wav"></audio>
 </div><div class="hyp"><div class="badge">SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)</div>
   <h4>Tang Middle Chinese (Zhengzhang / Pan Qieyun proxy on Sinitic + Sino-Xenic barycenter)</h4>
   <p><code>Dzriang dzen mieng ngiwat kwang, ngi zhi di zhiang shriang; kio deu miang mieng ngiwat, tei deu si ku hiang.</code></p>
   <p class="metrics">Duration: 8.94s | F0: 147.06 Hz | F1/F2: 363.4/1910.0 Hz</p>
+  <video controls playsinline preload="metadata"><source src="videos/poem02_li_bai_jingyesi__v2_tang_qieyun_zhengzhang_barycenter.mp4" type="video/mp4"></video>
+  <p><a class="dl" href="videos/poem02_li_bai_jingyesi__v2_tang_qieyun_zhengzhang_barycenter.mp4" download>Download Tang Quiet Night Thought Zhengzhang MP4 (1.61 MB)</a></p>
   <audio controls preload="none"><source src="audio_mp3/poem02_li_bai_jingyesi__v2_tang_qieyun_zhengzhang_barycenter.mp3" type="audio/mpeg"><source src="audio_wav/poem02_li_bai_jingyesi__v2_tang_qieyun_zhengzhang_barycenter.wav" type="audio/wav"></audio>
 </div>
 </section>
