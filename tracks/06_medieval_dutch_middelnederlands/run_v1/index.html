@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Old &amp; Middle Dutch (Middelnederlands) Open Acoustic Verification Kit (SYNTHETIC AND PLAUSIBLE ONLY)</title>
+<style>
+body { font-family: system-ui, sans-serif; max-width: 980px; margin: 24px auto; padding: 0 16px; background: #faf9f6; color: #1a1a1a; line-height: 1.55; }
+.warn { background: #fff3cd; border: 2px solid #b45309; padding: 14px 18px; border-radius: 6px; margin-bottom: 18px; }
+.card { background: #fff; border: 1px solid #d4d4d4; border-radius: 8px; padding: 16px 20px; margin-bottom: 20px; }
+.hyp { background: #f8fafc; border-left: 4px solid #334155; padding: 12px 14px; margin: 12px 0; }
+.badge { display: inline-block; background: #7c2d12; color: #fff; font-size: 12px; font-weight: 700; padding: 3px 8px; border-radius: 4px; margin-bottom: 6px; }
+.badge.live { background: #1e3a8a; }
+.note, .metrics { font-size: 13px; color: #475569; }
+audio { width: 100%; margin: 6px 0; }
+table { border-collapse: collapse; width: 100%; background: #fff; margin: 12px 0 22px; }
+th, td { border: 1px solid #cbd5e1; padding: 6px 10px; text-align: left; font-size: 13px; }
+th { background: #f1f5f9; }
+</style></head><body>
+<h1>Old &amp; Middle Dutch (Middelnederlands, c. 1100&ndash;1450 CE) Open Acoustic Verification Kit</h1>
+<div class="warn"><strong>MANDATORY NOTICE: SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING).</strong><br>
+Untrained geometric manifold projections anchored on living West Germanic languages (Dutch, Afrikaans, German, Luxembourgish, English). Built specifically to invite regional Flemish, Brabantian, Limburgish, Zeelandic, and Low Saxon dialect speakers to point out where stock projections drift and why local regional dialect flat maps matter.</div>
+<h2>Stage 1: Falsifiable Held-Out West-Germanic Calibration (google/fleurs CC-BY-4.0)</h2>
+<table><thead><tr><th>Held-Out Sister</th><th>Predictors</th><th>Barycenter Error</th><th>Out-Family Baseline</th><th>Delta vs Baseline</th></tr></thead>
+<tbody><tr><td>nl_nl</td><td>af_za, de_de, lb_lu, en_us</td><td>9.837 deg (cos=0.9853)</td><td>18.09 deg</td><td><strong>+8.25 deg</strong></td></tr><tr><td>af_za</td><td>nl_nl, de_de, lb_lu, en_us</td><td>11.043 deg (cos=0.98148)</td><td>18.126 deg</td><td><strong>+7.08 deg</strong></td></tr><tr><td>de_de</td><td>nl_nl, af_za, lb_lu, en_us</td><td>10.488 deg (cos=0.98329)</td><td>16.643 deg</td><td><strong>+6.15 deg</strong></td></tr><tr><td>lb_lu</td><td>nl_nl, af_za, de_de, en_us</td><td>8.022 deg (cos=0.99022)</td><td>17.324 deg</td><td><strong>+9.30 deg</strong></td></tr><tr><td>en_us</td><td>nl_nl, af_za, de_de, lb_lu</td><td>9.567 deg (cos=0.98609)</td><td>16.625 deg</td><td><strong>+7.06 deg</strong></td></tr></tbody></table>
+<h2>Stage 2: Competing Old &amp; Middle Dutch Reconstructions</h2>
+<section class="card">
+  <h2>Hebban olla vogala (c. 1100 CE, Old West Flemish / Old Dutch Probation Pen-Trial)</h2>
+  <p><strong>Source:</strong> Oxford Bodleian MS Bodley 340 (public domain); Gysseling (1980); Van Bree (2016)<br><strong>Original:</strong> <code>Hebban olla uogala nestas hagunnan hinase hic enda thu uuat unbidan uue nu</code><br><strong>Gloss:</strong> Have all birds begun nests, except me and you; what are we waiting for now?</p>
+  <div class="hyp"><div class="badge">SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)</div>
+  <h4>H_A_old_west_flemish_coastal : Hypothesis A: Coastal Old West Flemish (h-dropping/prothesis, monophthongal /u:/, nl_nl + af_za + en_us)</h4>
+  <p><code>Heb-ban ol-la vo-ga-la nes-tas ha-gun-nan, hi-na-se hik en-da thu, wat un-bi-dan we nu?</code></p>
+  <p class="note">Famous coastal Old West Flemish h-prothesis (hagunnan/hic); exact vowel openness of &lt;o&gt; in olla and fricative voicing of &lt;v/g&gt; debated among Dutch historical linguists.</p>
+  <p class="metrics">Duration: 7.59s | F0: 113.64 Hz | F1/F2: 628.6/1207.6 Hz | Mix: nl_nl:0.50, af_za:0.30, en_us:0.20</p>
+  <audio controls preload="none"><source src="audio_mp3/d01_hebban_olla_vogala__H_A_old_west_flemish_coastal.mp3" type="audio/mpeg"><source src="audio_wav/d01_hebban_olla_vogala__H_A_old_west_flemish_coastal.wav" type="audio/wav"></audio>
+</div><div class="hyp"><div class="badge">SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)</div>
+  <h4>H_B_eastern_limburg_rhine_shift : Hypothesis B: Eastern Low Franconian / Limburgish-Meuse shifted reading (nl_nl + lb_lu + de_de)</h4>
+  <p><code>Heb-ben al-la vo-ge-la nes-tas be-gun-nan, hi-na-se ik en-de du, wat un-bi-den wi nu?</code></p>
+  <p class="note">Contrasts acoustic shift toward inland Rhine-Meuse/Limburgish phonology; invites local dialect speakers to spot coastal vs inland features.</p>
+  <p class="metrics">Duration: 7.35s | F0: 133.33 Hz | F1/F2: 363.3/1515.1 Hz | Mix: nl_nl:0.40, lb_lu:0.35, de_de:0.25</p>
+  <audio controls preload="none"><source src="audio_mp3/d01_hebban_olla_vogala__H_B_eastern_limburg_rhine_shift.mp3" type="audio/mpeg"><source src="audio_wav/d01_hebban_olla_vogala__H_B_eastern_limburg_rhine_shift.wav" type="audio/wav"></audio>
+</div>
+</section><section class="card">
+  <h2>Van den vos Reynaerde (lines 1-6, c. 1260 CE, East Flemish Middle Dutch)</h2>
+  <p><strong>Source:</strong> Willem, Van den vos Reynaerde (Comburg MS, public domain); Van Loey Middelnederlandse Spraakkunst<br><strong>Original:</strong> <code>Willem die Madocke maecte, daer hi dicken omme waecte, hem vernoyde so haerde dat die avonture van Reynaerde in Dietsche onghemaket bleven.</code><br><strong>Gloss:</strong> Willem, who made Madoc, over which he often stayed awake, was much vexed that the adventures of Reynard remained unwritten in Dutch.</p>
+  <div class="hyp"><div class="badge">SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)</div>
+  <h4>H_A_middle_dutch_flemish_monophthongs : Hypothesis A: Reconstructed Middle Dutch (pre-diphthongization /i:/ in hi/die, clear trilled /r/, nl_nl + af_za + lb_lu)</h4>
+  <p><code>Wil-lem, di Ma-dok-ke maak-te, daar hii dik-ken om-me waak-te, hem ver-noy-de so haar-de, dat di a-von-tuu-re van Rey-naar-de in Diit-sche on-ge-maa-ket blee-ven.</code></p>
+  <p class="note">Before the 16th-17th c. Brabantian-Hollandic diphthongization, Middle Dutch &lt;ij&gt; was still long [i:] (hii) and &lt;ui&gt; was long [y:] (tuu-re), still preserved in many Flemish, Zeelandic, and Limburgish local dialects today!</p>
+  <p class="metrics">Duration: 11.84s | F0: 123.46 Hz | F1/F2: 361.1/1698.3 Hz | Mix: nl_nl:0.50, af_za:0.25, lb_lu:0.25</p>
+  <audio controls preload="none"><source src="audio_mp3/d02_vos_reynaerde__H_A_middle_dutch_flemish_monophthongs.mp3" type="audio/mpeg"><source src="audio_wav/d02_vos_reynaerde__H_A_middle_dutch_flemish_monophthongs.wav" type="audio/wav"></audio>
+</div><div class="hyp"><div class="badge live">MODERN DUTCH CONTROL</div>
+  <h4>H_B_modern_dutch_control : Control B: Modern Standard Dutch acoustic anchor (nl_nl)</h4>
+  <p><code>Willem, die Madocke maakte, daar hij dikwijls om waakte, hem vernooide zo zeer dat de avonturen van Reinaert in het Diets ongemaakt bleven.</code></p>
+  <p class="note">Modern Dutch baseline for direct ear comparison against monophthongal Middle Dutch.</p>
+  <p class="metrics">Duration: 7.97s | F0: 142.86 Hz | F1/F2: 330.0/1580.7 Hz | Mix: nl_nl:1.00</p>
+  <audio controls preload="none"><source src="audio_mp3/d02_vos_reynaerde__H_B_modern_dutch_control.mp3" type="audio/mpeg"><source src="audio_wav/d02_vos_reynaerde__H_B_modern_dutch_control.wav" type="audio/wav"></audio>
+</div>
+</section><section class="card">
+  <h2>Karel ende Elegast (opening lines, c. 1250 CE, Brabantian / Limburgish Dialect Belt)</h2>
+  <p><strong>Source:</strong> Karel ende Elegast (public domain Middle Dutch chivalric romance); Duinhoven (1982)<br><strong>Original:</strong> <code>Fraeye historie ende al waer mach ic u tellen, hoort naer! Het was op enen avontstonde dat Karel slapen begonde te Ingelhem opten Rijn.</code><br><strong>Gloss:</strong> A fine story and all true may I tell you, listen close! It was at an evening hour that Charlemagne began to sleep at Ingelheim on the Rhine.</p>
+  <div class="hyp"><div class="badge">SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)</div>
+  <h4>H_A_brabantian_limburgish_middle_dutch : Hypothesis A: Brabantian/Limburgish Middle Dutch (preserved /i:/ in Rijn=[ri:n], soft g, nl_nl + lb_lu + de_de)</h4>
+  <p><code>Fraa-ye his-to-ri-e en-de al waar, mag ik uu tel-len, hoort naar! Het was op ee-nen aa-vont-ston-de, dat Kaa-rel slaa-pen be-gon-de, te In-gel-hem op-ten Riin.</code></p>
+  <p class="note">Regional Brabantian, Limburgish, and Flemish local dialects preserve archaic vowel lengths and tonal/soft-g contours absent from Standard Randstad Dutch — proving why local dialect flat maps are decisive.</p>
+  <p class="metrics">Duration: 14.14s | F0: 120.48 Hz | F1/F2: 390.0/1545.9 Hz | Mix: nl_nl:0.45, lb_lu:0.35, de_de:0.20</p>
+  <audio controls preload="none"><source src="audio_mp3/d03_karel_ende_elegast__H_A_brabantian_limburgish_middle_dutch.mp3" type="audio/mpeg"><source src="audio_wav/d03_karel_ende_elegast__H_A_brabantian_limburgish_middle_dutch.wav" type="audio/wav"></audio>
+</div><div class="hyp"><div class="badge">SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)</div>
+  <h4>H_B_coastal_flemish_shift : Hypothesis B: Coastal Flemish / Afrikaans-anchored conservative shift (nl_nl + af_za)</h4>
+  <p><code>Fraa-ye his-to-ri-e en-de al waar, mag ik uu tel-len, hoort naar! Het was op ee-nen aa-vont-ston-de, dat Kaa-rel slaa-pen be-gon-de, te In-gel-hem op-ten Riin.</code></p>
+  <p class="note">Side-by-side acoustic contrast against inland Rhine-Meuse/Limburgish anchor.</p>
+  <p class="metrics">Duration: 12.38s | F0: 105.82 Hz | F1/F2: 551.3/1298.6 Hz | Mix: nl_nl:0.55, af_za:0.45</p>
+  <audio controls preload="none"><source src="audio_mp3/d03_karel_ende_elegast__H_B_coastal_flemish_shift.mp3" type="audio/mpeg"><source src="audio_wav/d03_karel_ende_elegast__H_B_coastal_flemish_shift.wav" type="audio/wav"></audio>
+</div>
+</section>
+</body></html>

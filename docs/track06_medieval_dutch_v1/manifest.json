@@ -1,0 +1,313 @@
+{
+  "certifies_zero_unknowns": false,
+  "created_utc": "2026-12-18T08:56:35Z",
+  "cuda_cc": "SM70",
+  "elapsed_s": 137.58,
+  "gpu_name": "Tesla V100-PCIE-32GB",
+  "hygiene_flags": [],
+  "living_sister_calibration": {
+    "dataset": "google/fleurs (CC-BY-4.0)",
+    "leave_one_out_tests": [
+      {
+        "barycenter_cosine": 0.9853,
+        "barycenter_geodesic_deg": 9.837,
+        "held_out": "nl_nl",
+        "improvement_deg": 8.253,
+        "out_family_mean_deg": 18.09,
+        "predictors": [
+          "af_za",
+          "de_de",
+          "lb_lu",
+          "en_us"
+        ]
+      },
+      {
+        "barycenter_cosine": 0.98148,
+        "barycenter_geodesic_deg": 11.043,
+        "held_out": "af_za",
+        "improvement_deg": 7.083,
+        "out_family_mean_deg": 18.126,
+        "predictors": [
+          "nl_nl",
+          "de_de",
+          "lb_lu",
+          "en_us"
+        ]
+      },
+      {
+        "barycenter_cosine": 0.98329,
+        "barycenter_geodesic_deg": 10.488,
+        "held_out": "de_de",
+        "improvement_deg": 6.154,
+        "out_family_mean_deg": 16.643,
+        "predictors": [
+          "nl_nl",
+          "af_za",
+          "lb_lu",
+          "en_us"
+        ]
+      },
+      {
+        "barycenter_cosine": 0.99022,
+        "barycenter_geodesic_deg": 8.022,
+        "held_out": "lb_lu",
+        "improvement_deg": 9.302,
+        "out_family_mean_deg": 17.324,
+        "predictors": [
+          "nl_nl",
+          "af_za",
+          "de_de",
+          "en_us"
+        ]
+      },
+      {
+        "barycenter_cosine": 0.98609,
+        "barycenter_geodesic_deg": 9.567,
+        "held_out": "en_us",
+        "improvement_deg": 7.058,
+        "out_family_mean_deg": 16.625,
+        "predictors": [
+          "nl_nl",
+          "af_za",
+          "de_de",
+          "lb_lu"
+        ]
+      }
+    ],
+    "mean_improvement_deg": 7.57,
+    "n_improved_over_out_family": 5,
+    "n_loo_tests": 5
+  },
+  "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+  "model_repo_id": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+  "model_revision": "fd4b254389122332181a7c3db7f27e918eec64e3",
+  "n_clips_synthesized": 6,
+  "passages": [
+    {
+      "english_gloss": "Have all birds begun nests, except me and you; what are we waiting for now?",
+      "hypotheses": [
+        {
+          "anchor_mix": [
+            [
+              "nl_nl",
+              0.5
+            ],
+            [
+              "af_za",
+              0.3
+            ],
+            [
+              "en_us",
+              0.2
+            ]
+          ],
+          "anchor_mix_str": "nl_nl:0.50, af_za:0.30, en_us:0.20",
+          "duration_s": 7.59,
+          "f0_median_hz": 113.64,
+          "f1_median_hz": 628.6,
+          "f2_median_hz": 1207.6,
+          "id": "H_A_old_west_flemish_coastal",
+          "is_historical_synthetic": true,
+          "label": "Hypothesis A: Coastal Old West Flemish (h-dropping/prothesis, monophthongal /u:/, nl_nl + af_za + en_us)",
+          "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+          "mp3_ok": true,
+          "mp3_rel": "audio_mp3/d01_hebban_olla_vogala__H_A_old_west_flemish_coastal.mp3",
+          "mp3_sha256": "4863d614e36c0c9891cbe8dd5fffa40c7a95e889aeb67e6719166bd0d1355546",
+          "orth_frobenius_err": 1.9436836819870663e-14,
+          "peak_dbfs": -3.2,
+          "rms_dbfs": -20.72,
+          "spoken_approx": "Heb-ban ol-la vo-ga-la nes-tas ha-gun-nan, hi-na-se hik en-da thu, wat un-bi-dan we nu?",
+          "uncertainty_note": "Famous coastal Old West Flemish h-prothesis (hagunnan/hic); exact vowel openness of <o> in olla and fricative voicing of <v/g> debated among Dutch historical linguists.",
+          "wav_rel": "audio_wav/d01_hebban_olla_vogala__H_A_old_west_flemish_coastal.wav",
+          "wav_sha256": "5860ccf71673fe84e1fbf5c5fbe4a0b8cc7fe5829cbaea214418d06d2e03c18a"
+        },
+        {
+          "anchor_mix": [
+            [
+              "nl_nl",
+              0.4
+            ],
+            [
+              "lb_lu",
+              0.35
+            ],
+            [
+              "de_de",
+              0.25
+            ]
+          ],
+          "anchor_mix_str": "nl_nl:0.40, lb_lu:0.35, de_de:0.25",
+          "duration_s": 7.35,
+          "f0_median_hz": 133.33,
+          "f1_median_hz": 363.3,
+          "f2_median_hz": 1515.1,
+          "id": "H_B_eastern_limburg_rhine_shift",
+          "is_historical_synthetic": true,
+          "label": "Hypothesis B: Eastern Low Franconian / Limburgish-Meuse shifted reading (nl_nl + lb_lu + de_de)",
+          "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+          "mp3_ok": true,
+          "mp3_rel": "audio_mp3/d01_hebban_olla_vogala__H_B_eastern_limburg_rhine_shift.mp3",
+          "mp3_sha256": "cdea6289682c5ed62909cf8c55e69f73d35605a57930179cf2e8f9b66aa22bf7",
+          "orth_frobenius_err": 1.9645203063569434e-14,
+          "peak_dbfs": -3.53,
+          "rms_dbfs": -18.0,
+          "spoken_approx": "Heb-ben al-la vo-ge-la nes-tas be-gun-nan, hi-na-se ik en-de du, wat un-bi-den wi nu?",
+          "uncertainty_note": "Contrasts acoustic shift toward inland Rhine-Meuse/Limburgish phonology; invites local dialect speakers to spot coastal vs inland features.",
+          "wav_rel": "audio_wav/d01_hebban_olla_vogala__H_B_eastern_limburg_rhine_shift.wav",
+          "wav_sha256": "d6a68232be2e799dbc9af106507314101634b6391308b83e8620aacbf21a3157"
+        }
+      ],
+      "id": "d01_hebban_olla_vogala",
+      "original_text": "Hebban olla uogala nestas hagunnan hinase hic enda thu uuat unbidan uue nu",
+      "source_citation": "Oxford Bodleian MS Bodley 340 (public domain); Gysseling (1980); Van Bree (2016)",
+      "title": "Hebban olla vogala (c. 1100 CE, Old West Flemish / Old Dutch Probation Pen-Trial)"
+    },
+    {
+      "english_gloss": "Willem, who made Madoc, over which he often stayed awake, was much vexed that the adventures of Reynard remained unwritten in Dutch.",
+      "hypotheses": [
+        {
+          "anchor_mix": [
+            [
+              "nl_nl",
+              0.5
+            ],
+            [
+              "af_za",
+              0.25
+            ],
+            [
+              "lb_lu",
+              0.25
+            ]
+          ],
+          "anchor_mix_str": "nl_nl:0.50, af_za:0.25, lb_lu:0.25",
+          "duration_s": 11.84,
+          "f0_median_hz": 123.46,
+          "f1_median_hz": 361.1,
+          "f2_median_hz": 1698.3,
+          "id": "H_A_middle_dutch_flemish_monophthongs",
+          "is_historical_synthetic": true,
+          "label": "Hypothesis A: Reconstructed Middle Dutch (pre-diphthongization /i:/ in hi/die, clear trilled /r/, nl_nl + af_za + lb_lu)",
+          "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+          "mp3_ok": true,
+          "mp3_rel": "audio_mp3/d02_vos_reynaerde__H_A_middle_dutch_flemish_monophthongs.mp3",
+          "mp3_sha256": "9e74ce806217c499e883abded4c69fd78cb1082ad9b26c75aa00c8e941c8ff41",
+          "orth_frobenius_err": 2.0498040859158497e-14,
+          "peak_dbfs": -3.2,
+          "rms_dbfs": -20.02,
+          "spoken_approx": "Wil-lem, di Ma-dok-ke maak-te, daar hii dik-ken om-me waak-te, hem ver-noy-de so haar-de, dat di a-von-tuu-re van Rey-naar-de in Diit-sche on-ge-maa-ket blee-ven.",
+          "uncertainty_note": "Before the 16th-17th c. Brabantian-Hollandic diphthongization, Middle Dutch <ij> was still long [i:] (hii) and <ui> was long [y:] (tuu-re), still preserved in many Flemish, Zeelandic, and Limburgish local dialects today!",
+          "wav_rel": "audio_wav/d02_vos_reynaerde__H_A_middle_dutch_flemish_monophthongs.wav",
+          "wav_sha256": "fb2b981223d7d8a851596e0847e926975e5ab7299a644cc47b9e2c5802e172b0"
+        },
+        {
+          "anchor_mix": [
+            [
+              "nl_nl",
+              1.0
+            ]
+          ],
+          "anchor_mix_str": "nl_nl:1.00",
+          "duration_s": 7.97,
+          "f0_median_hz": 142.86,
+          "f1_median_hz": 330.0,
+          "f2_median_hz": 1580.7,
+          "id": "H_B_modern_dutch_control",
+          "is_historical_synthetic": false,
+          "label": "Control B: Modern Standard Dutch acoustic anchor (nl_nl)",
+          "mandatory_notice": "MODERN_DUTCH_CONTROL",
+          "mp3_ok": true,
+          "mp3_rel": "audio_mp3/d02_vos_reynaerde__H_B_modern_dutch_control.mp3",
+          "mp3_sha256": "8c3ace39e2e0cbd28f5b916a930a6a2c591d899b6abe090e3e7284ad280c9e8b",
+          "orth_frobenius_err": 0.0,
+          "peak_dbfs": -3.2,
+          "rms_dbfs": -20.92,
+          "spoken_approx": "Willem, die Madocke maakte, daar hij dikwijls om waakte, hem vernooide zo zeer dat de avonturen van Reinaert in het Diets ongemaakt bleven.",
+          "uncertainty_note": "Modern Dutch baseline for direct ear comparison against monophthongal Middle Dutch.",
+          "wav_rel": "audio_wav/d02_vos_reynaerde__H_B_modern_dutch_control.wav",
+          "wav_sha256": "fcffa11b6bf6a53465e41b196179361b8aab59ae1c7b702fb27065e479232424"
+        }
+      ],
+      "id": "d02_vos_reynaerde",
+      "original_text": "Willem die Madocke maecte, daer hi dicken omme waecte, hem vernoyde so haerde dat die avonture van Reynaerde in Dietsche onghemaket bleven.",
+      "source_citation": "Willem, Van den vos Reynaerde (Comburg MS, public domain); Van Loey Middelnederlandse Spraakkunst",
+      "title": "Van den vos Reynaerde (lines 1-6, c. 1260 CE, East Flemish Middle Dutch)"
+    },
+    {
+      "english_gloss": "A fine story and all true may I tell you, listen close! It was at an evening hour that Charlemagne began to sleep at Ingelheim on the Rhine.",
+      "hypotheses": [
+        {
+          "anchor_mix": [
+            [
+              "nl_nl",
+              0.45
+            ],
+            [
+              "lb_lu",
+              0.35
+            ],
+            [
+              "de_de",
+              0.2
+            ]
+          ],
+          "anchor_mix_str": "nl_nl:0.45, lb_lu:0.35, de_de:0.20",
+          "duration_s": 14.14,
+          "f0_median_hz": 120.48,
+          "f1_median_hz": 390.0,
+          "f2_median_hz": 1545.9,
+          "id": "H_A_brabantian_limburgish_middle_dutch",
+          "is_historical_synthetic": true,
+          "label": "Hypothesis A: Brabantian/Limburgish Middle Dutch (preserved /i:/ in Rijn=[ri:n], soft g, nl_nl + lb_lu + de_de)",
+          "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+          "mp3_ok": true,
+          "mp3_rel": "audio_mp3/d03_karel_ende_elegast__H_A_brabantian_limburgish_middle_dutch.mp3",
+          "mp3_sha256": "20b4746981666f1f64ed61b2d72e28bd5fff310b5a11e2a6290548ff7d32f35e",
+          "orth_frobenius_err": 1.9474339006919827e-14,
+          "peak_dbfs": -3.2,
+          "rms_dbfs": -19.11,
+          "spoken_approx": "Fraa-ye his-to-ri-e en-de al waar, mag ik uu tel-len, hoort naar! Het was op ee-nen aa-vont-ston-de, dat Kaa-rel slaa-pen be-gon-de, te In-gel-hem op-ten Riin.",
+          "uncertainty_note": "Regional Brabantian, Limburgish, and Flemish local dialects preserve archaic vowel lengths and tonal/soft-g contours absent from Standard Randstad Dutch \u2014 proving why local dialect flat maps are decisive.",
+          "wav_rel": "audio_wav/d03_karel_ende_elegast__H_A_brabantian_limburgish_middle_dutch.wav",
+          "wav_sha256": "223f7fe0c97811f8c641f870e499734826f51b411ed8dd36362bd68b8a76f44a"
+        },
+        {
+          "anchor_mix": [
+            [
+              "nl_nl",
+              0.55
+            ],
+            [
+              "af_za",
+              0.45
+            ]
+          ],
+          "anchor_mix_str": "nl_nl:0.55, af_za:0.45",
+          "duration_s": 12.38,
+          "f0_median_hz": 105.82,
+          "f1_median_hz": 551.3,
+          "f2_median_hz": 1298.6,
+          "id": "H_B_coastal_flemish_shift",
+          "is_historical_synthetic": true,
+          "label": "Hypothesis B: Coastal Flemish / Afrikaans-anchored conservative shift (nl_nl + af_za)",
+          "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+          "mp3_ok": true,
+          "mp3_rel": "audio_mp3/d03_karel_ende_elegast__H_B_coastal_flemish_shift.mp3",
+          "mp3_sha256": "e1ea28bdcbcef7bdbec7912382d557555edd28dda7452114c9ec9d7ba7971833",
+          "orth_frobenius_err": 1.9895087690868294e-14,
+          "peak_dbfs": -3.2,
+          "rms_dbfs": -23.17,
+          "spoken_approx": "Fraa-ye his-to-ri-e en-de al waar, mag ik uu tel-len, hoort naar! Het was op ee-nen aa-vont-ston-de, dat Kaa-rel slaa-pen be-gon-de, te In-gel-hem op-ten Riin.",
+          "uncertainty_note": "Side-by-side acoustic contrast against inland Rhine-Meuse/Limburgish anchor.",
+          "wav_rel": "audio_wav/d03_karel_ende_elegast__H_B_coastal_flemish_shift.wav",
+          "wav_sha256": "3b93f2f09485a32024f52f95e0beb3256146377183fff0b6575e8e09a74cff53"
+        }
+      ],
+      "id": "d03_karel_ende_elegast",
+      "original_text": "Fraeye historie ende al waer mach ic u tellen, hoort naer! Het was op enen avontstonde dat Karel slapen begonde te Ingelhem opten Rijn.",
+      "source_citation": "Karel ende Elegast (public domain Middle Dutch chivalric romance); Duinhoven (1982)",
+      "title": "Karel ende Elegast (opening lines, c. 1250 CE, Brabantian / Limburgish Dialect Belt)"
+    }
+  ],
+  "schema_version": "ancient_voice_track06_medieval_dutch_v1"
+}

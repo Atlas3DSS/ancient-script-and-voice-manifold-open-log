@@ -118,6 +118,19 @@
       },
       "track": "05_japanese_diachronic_ryu_v100_tribute",
       "utc": "2026-12-18T08:45:28Z"
+    },
+    {
+      "artifact_rel": "tracks/06_medieval_dutch_middelnederlands/run_v1/manifest.json",
+      "run_id": "track06_medieval_dutch_v1",
+      "status": "CALIBRATED_SYNTHETIC_MIDDLE_DUTCH_READY_FOR_LOCAL_AUDIT",
+      "summary": {
+        "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+        "n_clips": 6,
+        "west_germanic_loo_improved": "5/5",
+        "west_germanic_mean_delta_deg": 7.57
+      },
+      "track": "06_medieval_dutch_middelnederlands",
+      "utc": "2026-12-18T08:56:35Z"
     }
   ],
   "schema": "atlas_ancient_manifold_open_ledger/v1"
