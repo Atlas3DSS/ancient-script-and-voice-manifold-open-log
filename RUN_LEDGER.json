@@ -38,6 +38,31 @@
   "policy": "Append-only verbatim log of all runs (PASS, FAIL, PARTIAL, ARTIFACT, NOT_KNOWABLE). All synthesized ancient audio strictly labeled SYNTHETIC AND PLAUSIBLE ONLY.",
   "runs": [
     {
+      "artifact_rel": "offline_kits/egyptian_coptic_v1/manifest.json",
+      "run_id": "track01_egyptian_coptic_v1",
+      "status": "SYNTHETIC_PLAUSIBLE_HYPOTHESIS_KIT_READY_FOR_EXPERT_AUDIT",
+      "summary": {
+        "elapsed_s": 167.45,
+        "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+        "n_clips": 12
+      },
+      "track": "01_egyptian_coptic_offline_kit",
+      "utc": "2026-12-18T08:33:35Z"
+    },
+    {
+      "artifact_rel": "tracks/02_aramaic_sanskrit_latin_greek_akkadian/run_v1/manifest.json",
+      "run_id": "track02_ancient_sister_clouds_v1",
+      "status": "CALIBRATED_SYNTHETIC_HYPOTHESIS_CLOUDS_READY_FOR_AUDIT",
+      "summary": {
+        "living_sister_loo_improved": "10/11",
+        "living_sister_mean_delta_deg": 2.582,
+        "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+        "n_clips": 10
+      },
+      "track": "02_aramaic_sanskrit_latin_greek_akkadian",
+      "utc": "2026-12-18T08:34:17Z"
+    },
+    {
       "artifact_rel": "tracks/03_linear_a_linear_b_indus_blind_probe/run_v1/track03_blind_script_probe.json",
       "run_id": "track03_blind_script_probe_v1",
       "status": "PARTIAL_STRUCTURAL_ONLY_PHONETICS_NOT_KNOWABLE",
@@ -59,6 +84,20 @@
       },
       "track": "03_linear_a_linear_b_indus_blind_probe",
       "utc": "2026-12-18T08:26:18Z"
+    },
+    {
+      "artifact_rel": "tracks/05_japanese_diachronic_ryu_v100_tribute/run_v1/manifest.json",
+      "run_id": "track05_japanese_ryu_v100_v1",
+      "status": "SYNTHETIC_DIACHRONIC_FLOW_READY_FOR_PHILOLOGIST_AUDIT",
+      "summary": {
+        "dedicated_to": "Ryu (@_ryu15_, dual Tesla V100 32GB local LLM researcher)",
+        "full_flow_dur_s": 64.61,
+        "geodesic_modern_to_archaic_deg": 10.581,
+        "gpu": "Tesla V100-PCIE-32GB",
+        "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)"
+      },
+      "track": "05_japanese_diachronic_ryu_v100_tribute",
+      "utc": "2026-12-18T08:45:28Z"
     }
   ],
   "schema": "atlas_ancient_manifold_open_ledger/v1"

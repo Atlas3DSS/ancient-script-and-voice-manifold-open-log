@@ -1,0 +1,635 @@
+{
+  "certifies_zero_unknowns": false,
+  "created_utc": "2026-12-18T08:33:35Z",
+  "cuda_cc": "SM70",
+  "elapsed_s": 167.45,
+  "gpu_name": "Tesla V100-PCIE-32GB",
+  "hygiene_flags": [
+    {
+      "config": "ha_ng",
+      "duration_s": 31.42,
+      "error": "duration_out_of_bounds",
+      "file": "10541695474305773697.wav",
+      "source": "google/fleurs"
+    },
+    {
+      "config": "ha_ng",
+      "duration_s": 26.11,
+      "error": "duration_out_of_bounds",
+      "file": "1056418673832587344.wav",
+      "source": "google/fleurs"
+    }
+  ],
+  "living_anchor_calibration": {
+    "anchors": {
+      "am_et": {
+        "description": "Amharic (Afro-Asiatic / Ethio-Semitic emphatic & ejective anchor)",
+        "mean_geodesic_radius_deg": 11.372,
+        "median_f0_hz": 217.39,
+        "median_f1_hz": 556.2,
+        "median_f2_hz": 1747.9,
+        "n_clips": 6
+      },
+      "ar_eg": {
+        "description": "Egyptian Arabic (Afro-Asiatic / Semitic living Egypt substrate)",
+        "mean_geodesic_radius_deg": 9.626,
+        "median_f0_hz": 248.71,
+        "median_f1_hz": 452.1,
+        "median_f2_hz": 1911.0,
+        "n_clips": 6
+      },
+      "el_gr": {
+        "description": "Greek (Bohairic Coptic Greco-Egyptian contact substrate)",
+        "mean_geodesic_radius_deg": 5.819,
+        "median_f0_hz": 217.39,
+        "median_f1_hz": 461.1,
+        "median_f2_hz": 1955.5,
+        "n_clips": 6
+      },
+      "ha_ng": {
+        "description": "Hausa (Afro-Asiatic / Chadic anchor)",
+        "mean_geodesic_radius_deg": 10.131,
+        "median_f0_hz": 222.33,
+        "median_f1_hz": 482.6,
+        "median_f2_hz": 1574.6,
+        "n_clips": 6
+      },
+      "he_il": {
+        "description": "Hebrew (Afro-Asiatic / Northwest Semitic anchor)",
+        "mean_geodesic_radius_deg": 17.177,
+        "median_f0_hz": 115.8,
+        "median_f1_hz": 391.3,
+        "median_f2_hz": 1443.8,
+        "n_clips": 6
+      }
+    },
+    "dataset": "google/fleurs (CC-BY-4.0)",
+    "pairwise_geodesic_deg": [
+      {
+        "a": "ar_eg",
+        "b": "am_et",
+        "cosine": 0.97031,
+        "geodesic_deg": 13.997
+      },
+      {
+        "a": "ar_eg",
+        "b": "he_il",
+        "cosine": 0.96744,
+        "geodesic_deg": 14.661
+      },
+      {
+        "a": "ar_eg",
+        "b": "ha_ng",
+        "cosine": 0.98776,
+        "geodesic_deg": 8.974
+      },
+      {
+        "a": "ar_eg",
+        "b": "el_gr",
+        "cosine": 0.97103,
+        "geodesic_deg": 13.824
+      },
+      {
+        "a": "am_et",
+        "b": "he_il",
+        "cosine": 0.95714,
+        "geodesic_deg": 16.836
+      },
+      {
+        "a": "am_et",
+        "b": "ha_ng",
+        "cosine": 0.9741,
+        "geodesic_deg": 13.069
+      },
+      {
+        "a": "am_et",
+        "b": "el_gr",
+        "cosine": 0.97316,
+        "geodesic_deg": 13.304
+      },
+      {
+        "a": "he_il",
+        "b": "ha_ng",
+        "cosine": 0.96678,
+        "geodesic_deg": 14.809
+      },
+      {
+        "a": "he_il",
+        "b": "el_gr",
+        "cosine": 0.95148,
+        "geodesic_deg": 17.921
+      },
+      {
+        "a": "ha_ng",
+        "b": "el_gr",
+        "cosine": 0.9791,
+        "geodesic_deg": 11.735
+      }
+    ]
+  },
+  "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+  "model_repo_id": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+  "model_revision": "fd4b254389122332181a7c3db7f27e918eec64e3",
+  "n_clips_synthesized": 12,
+  "passages": [
+    {
+      "english_gloss": "The hereditary noble, count, royal seal-bearer, sole companion, Sinuhe says...",
+      "hypotheses": [
+        {
+          "anchor_mix": [
+            {
+              "config": "ar_eg",
+              "weight": 0.55
+            },
+            {
+              "config": "am_et",
+              "weight": 0.3
+            },
+            {
+              "config": "he_il",
+              "weight": 0.15
+            }
+          ],
+          "anchor_mix_str": "ar_eg:0.55, am_et:0.30, he_il:0.15",
+          "barycenter_radius_deg": 8.846,
+          "duration_s": 5.66,
+          "f0_median_hz": 200.0,
+          "f1_median_hz": 468.8,
+          "f2_median_hz": 1845.5,
+          "hypothesis_id": "H_A_loprieno1995",
+          "label": "Hypothesis A: Loprieno (1995) uvular/pharyngeal Middle Egyptian reconstruction",
+          "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+          "mp3_ok": true,
+          "mp3_rel": "audio_mp3/p01_sinuhe_opening__H_A_loprieno1995.mp3",
+          "mp3_sha256": "a45b186afce2c06650c090d77654e5ca918fefeba570bf43e337ac643685a8a8",
+          "orth_frobenius_err": 1.9551868259678685e-14,
+          "out_cos_ar_eg": 0.97978,
+          "out_cos_el_gr": 0.96146,
+          "out_cos_target": 0.98495,
+          "peak_dbfs": -3.2,
+          "rms_dbfs": -19.7,
+          "spoken_approx": "ir-pat ha-ti-aa si-da-wa-ti bi-ti sa-mir wa-a-ti, sa-na-hat ja-dif.",
+          "uncertainty_note": "Vowels in Middle Egyptian script are unwritten; reconstructed via Coptic & Akkadian cuneiform transcriptions (Amarna/Nuzi). High uncertainty on vowel quality.",
+          "wav_rel": "audio_wav/p01_sinuhe_opening__H_A_loprieno1995.wav",
+          "wav_sha256": "5a1aaf005c37da90b5a6b29f6139c326daabd9de67e509fca7eca3bc719b8ea0"
+        },
+        {
+          "anchor_mix": [
+            {
+              "config": "ar_eg",
+              "weight": 0.4
+            },
+            {
+              "config": "he_il",
+              "weight": 0.35
+            },
+            {
+              "config": "ha_ng",
+              "weight": 0.25
+            }
+          ],
+          "anchor_mix_str": "ar_eg:0.40, he_il:0.35, ha_ng:0.25",
+          "barycenter_radius_deg": 7.5,
+          "duration_s": 6.23,
+          "f0_median_hz": 181.82,
+          "f1_median_hz": 445.9,
+          "f2_median_hz": 1824.4,
+          "hypothesis_id": "H_B_allen2013",
+          "label": "Hypothesis B: Allen (2013/2020) alternative Middle Egyptian consonant/vowel profile",
+          "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+          "mp3_ok": true,
+          "mp3_rel": "audio_mp3/p01_sinuhe_opening__H_B_allen2013.mp3",
+          "mp3_sha256": "dd28c9bfd40d59e1dea76ec525cd0cf2412ffd686385d7bd482fc26d2daaa8df",
+          "orth_frobenius_err": 1.9072435939633045e-14,
+          "out_cos_ar_eg": 0.97618,
+          "out_cos_el_gr": 0.95746,
+          "out_cos_target": 0.97915,
+          "peak_dbfs": -3.2,
+          "rms_dbfs": -19.19,
+          "spoken_approx": "ir-pa-at ha-ti-ay sa-da-wa-ti bi-ti sa-mar wa-ti, sa-ni-hat da-dif.",
+          "uncertainty_note": "Allen treats <d> and <t> series as palatal/ejective contrasts differing from Loprieno's uvular/emphatic mapping.",
+          "wav_rel": "audio_wav/p01_sinuhe_opening__H_B_allen2013.wav",
+          "wav_sha256": "ae2c2698eb09ce5f93e854caeff8bbbfc7b0be687abe8051b4e48dc8541372f2"
+        },
+        {
+          "anchor_mix": [
+            {
+              "config": "ar_eg",
+              "weight": 0.65
+            },
+            {
+              "config": "el_gr",
+              "weight": 0.35
+            }
+          ],
+          "anchor_mix_str": "ar_eg:0.65, el_gr:0.35",
+          "barycenter_radius_deg": 6.912,
+          "duration_s": 5.06,
+          "f0_median_hz": 204.08,
+          "f1_median_hz": 508.0,
+          "f2_median_hz": 2214.1,
+          "hypothesis_id": "H_C_bohairic_coptic_anchor",
+          "label": "Hypothesis C: Coptic liturgical acoustic bridge (ar_eg + el_gr contact manifold)",
+          "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+          "mp3_ok": true,
+          "mp3_rel": "audio_mp3/p01_sinuhe_opening__H_C_bohairic_coptic_anchor.mp3",
+          "mp3_sha256": "6488ff61ca0860a80b04f57a903df5d0b32f20b6dcc5c156d5b5aaedc1423229",
+          "orth_frobenius_err": 1.937929466850193e-14,
+          "out_cos_ar_eg": 0.98349,
+          "out_cos_el_gr": 0.97283,
+          "out_cos_target": 0.98628,
+          "peak_dbfs": -3.2,
+          "rms_dbfs": -20.09,
+          "spoken_approx": "er-pat ha-ti-a si-da-wi-ti bi-ti sa-mer wa-ti, sa-ne-het je-def.",
+          "uncertainty_note": "Projects later Coptic-era vocalization cadence backward; anachronistic for 1900 BCE but directly auditable by living Bohairic cantors.",
+          "wav_rel": "audio_wav/p01_sinuhe_opening__H_C_bohairic_coptic_anchor.wav",
+          "wav_sha256": "679dd3d741fc7a633fe16ae3ff9cd5f01be4d5c364dce90eb9b21ea4eec6e408"
+        }
+      ],
+      "id": "p01_sinuhe_opening",
+      "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "source_citation": "Berlin Papyrus 3022; Gardiner (1916); Loprieno (1995); Allen (2013)",
+      "title": "Story of Sinuhe (B1-B3 opening, Middle Egyptian, c. 1900 BCE)",
+      "transliteration": "r-p\ua725t \u1e25\ua723ty-\ua725 sd\ua723wty-bity smr-w\ua725ty ... s\ua723-nht ddf"
+    },
+    {
+      "english_gloss": "O Unas, you have not departed dead; you have departed alive.",
+      "hypotheses": [
+        {
+          "anchor_mix": [
+            {
+              "config": "ar_eg",
+              "weight": 0.5
+            },
+            {
+              "config": "am_et",
+              "weight": 0.35
+            },
+            {
+              "config": "he_il",
+              "weight": 0.15
+            }
+          ],
+          "anchor_mix_str": "ar_eg:0.50, am_et:0.35, he_il:0.15",
+          "barycenter_radius_deg": 8.849,
+          "duration_s": 4.32,
+          "f0_median_hz": 217.39,
+          "f1_median_hz": 516.8,
+          "f2_median_hz": 1817.5,
+          "hypothesis_id": "H_A_loprieno1995",
+          "label": "Hypothesis A: Loprieno (1995) Old/Middle Egyptian reading",
+          "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+          "mp3_ok": true,
+          "mp3_rel": "audio_mp3/p02_pyramid_utterance_213__H_A_loprieno1995.mp3",
+          "mp3_sha256": "e8aace9f0ff9c18ce1c3aea470d9fddb3509268d33a55e69ab08e822968a4f0c",
+          "orth_frobenius_err": 1.8940034082915743e-14,
+          "out_cos_ar_eg": 0.97618,
+          "out_cos_el_gr": 0.96098,
+          "out_cos_target": 0.98433,
+          "peak_dbfs": -3.2,
+          "rms_dbfs": -18.82,
+          "spoken_approx": "ii wa-nis, in sha-min-ak is ma-ta-ti, sha-min-ak an-ha-ti.",
+          "uncertainty_note": "Old Egyptian vocalism predates Coptic by >2500 years; extremely high scholarly uncertainty.",
+          "wav_rel": "audio_wav/p02_pyramid_utterance_213__H_A_loprieno1995.wav",
+          "wav_sha256": "8b722f3a106e9045e375fb745a2040ecab52e2f6f3fb9ddb70e1237d23396add"
+        },
+        {
+          "anchor_mix": [
+            {
+              "config": "ar_eg",
+              "weight": 0.35
+            },
+            {
+              "config": "am_et",
+              "weight": 0.25
+            },
+            {
+              "config": "ha_ng",
+              "weight": 0.25
+            },
+            {
+              "config": "he_il",
+              "weight": 0.15
+            }
+          ],
+          "anchor_mix_str": "ar_eg:0.35, am_et:0.25, ha_ng:0.25, he_il:0.15",
+          "barycenter_radius_deg": 8.343,
+          "duration_s": 4.3,
+          "f0_median_hz": 208.33,
+          "f1_median_hz": 384.7,
+          "f2_median_hz": 1856.4,
+          "hypothesis_id": "H_B_allen2013",
+          "label": "Hypothesis B: Allen (2013) Old Egyptian consonant reconstruction",
+          "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+          "mp3_ok": true,
+          "mp3_rel": "audio_mp3/p02_pyramid_utterance_213__H_B_allen2013.mp3",
+          "mp3_sha256": "e0d853701eee35aa082c88c684f5f50f19213cf6f96142196f238e08722371b7",
+          "orth_frobenius_err": 2.0052441110979886e-14,
+          "out_cos_ar_eg": 0.97747,
+          "out_cos_el_gr": 0.95994,
+          "out_cos_target": 0.97974,
+          "peak_dbfs": -3.2,
+          "rms_dbfs": -19.57,
+          "spoken_approx": "ii u-ni-is, ni sa-mi-nak is ma-ti, sa-mi-nak a-ni-ha-ti.",
+          "uncertainty_note": "Reflects competing scholarly views on Old Egyptian <\ua723> (liquid/rhotic vs glottal) and <\ua725>.",
+          "wav_rel": "audio_wav/p02_pyramid_utterance_213__H_B_allen2013.wav",
+          "wav_sha256": "7ce34e5cf47cc194b6a73978f566fa97aa07a8e0f5651aaf896369c881724573"
+        },
+        {
+          "anchor_mix": [
+            {
+              "config": "ar_eg",
+              "weight": 0.45
+            },
+            {
+              "config": "am_et",
+              "weight": 0.25
+            },
+            {
+              "config": "ha_ng",
+              "weight": 0.15
+            },
+            {
+              "config": "he_il",
+              "weight": 0.15
+            }
+          ],
+          "anchor_mix_str": "ar_eg:0.45, am_et:0.25, ha_ng:0.15, he_il:0.15",
+          "barycenter_radius_deg": 8.417,
+          "duration_s": 5.48,
+          "f0_median_hz": 208.33,
+          "f1_median_hz": 526.9,
+          "f2_median_hz": 1681.0,
+          "hypothesis_id": "H_D_manifold_barycenter",
+          "label": "Hypothesis D: Pure Afro-Asiatic S^{2047} spherical barycenter (mathematical cloud)",
+          "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+          "mp3_ok": true,
+          "mp3_rel": "audio_mp3/p02_pyramid_utterance_213__H_D_manifold_barycenter.mp3",
+          "mp3_sha256": "59280638a4e65aa8a17bea10ffb506c80722973bb84d12edb82c0c61c7b99631",
+          "orth_frobenius_err": 1.9092281714375873e-14,
+          "out_cos_ar_eg": 0.97551,
+          "out_cos_el_gr": 0.95903,
+          "out_cos_target": 0.98086,
+          "peak_dbfs": -3.2,
+          "rms_dbfs": -18.52,
+          "spoken_approx": "ii wa-nis, in sa-ma-nak is ma-tat, sa-ma-nak an-hat.",
+          "uncertainty_note": "Pure geometric interpolation across 4 living Afro-Asiatic branches; NOT a claim of historical phonetic truth.",
+          "wav_rel": "audio_wav/p02_pyramid_utterance_213__H_D_manifold_barycenter.wav",
+          "wav_sha256": "adfdd8c33914f88e63ba2276cb4959cc6b0f33c02996c01f4238d2c114691d99"
+        }
+      ],
+      "id": "p02_pyramid_utterance_213",
+      "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "source_citation": "Sethe PT 134a-b; Allen (2005/2013); Loprieno (1995)",
+      "title": "Pyramid Texts Utterance 213 opening (Old Egyptian, Unas, c. 2350 BCE)",
+      "transliteration": "i wnis n sm.n.k is mt.t sm.n.k \ua725nh.t"
+    },
+    {
+      "english_gloss": "In the name of the Father, and the Son, and the Holy Spirit, one God, Amen.",
+      "hypotheses": [
+        {
+          "anchor_mix": [
+            {
+              "config": "ar_eg",
+              "weight": 0.75
+            },
+            {
+              "config": "el_gr",
+              "weight": 0.25
+            }
+          ],
+          "anchor_mix_str": "ar_eg:0.75, el_gr:0.25",
+          "barycenter_radius_deg": 6.912,
+          "duration_s": 8.98,
+          "f0_median_hz": 208.33,
+          "f1_median_hz": 445.6,
+          "f2_median_hz": 1961.1,
+          "hypothesis_id": "H_C_old_bohairic",
+          "label": "Hypothesis C1: Old Bohairic traditional rural/pre-reform pronunciation",
+          "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+          "mp3_ok": true,
+          "mp3_rel": "audio_mp3/p03_bohairic_coptic_liturgical__H_C_old_bohairic.mp3",
+          "mp3_sha256": "57f2659d8ce9129c711379c693589169822d16d2de687506eea85bf17568a550",
+          "orth_frobenius_err": 1.8938515851109116e-14,
+          "out_cos_ar_eg": 0.9845,
+          "out_cos_el_gr": 0.97353,
+          "out_cos_target": 0.98714,
+          "peak_dbfs": -3.2,
+          "rms_dbfs": -18.67,
+          "spoken_approx": "Khen ef-ran em Ef-yot nem Ep-shi-ri nem Pi-ep-nef-ma eth-o-wab, ou-nou-ti en ou-ot, A-men.",
+          "uncertainty_note": "Directly testable offline by Coptic cantors and Upper Egypt elders (pre-1850s Old Bohairic vs Greco-Bohairic reform).",
+          "wav_rel": "audio_wav/p03_bohairic_coptic_liturgical__H_C_old_bohairic.wav",
+          "wav_sha256": "3fc3e681515873b5152a211c718db4185022fdb110701d8fd6ca066b4a55f9cb"
+        },
+        {
+          "anchor_mix": [
+            {
+              "config": "ar_eg",
+              "weight": 0.5
+            },
+            {
+              "config": "el_gr",
+              "weight": 0.5
+            }
+          ],
+          "anchor_mix_str": "ar_eg:0.50, el_gr:0.50",
+          "barycenter_radius_deg": 6.912,
+          "duration_s": 6.86,
+          "f0_median_hz": 212.77,
+          "f1_median_hz": 517.8,
+          "f2_median_hz": 1803.7,
+          "hypothesis_id": "H_C_greco_bohairic",
+          "label": "Hypothesis C2: Greco-Bohairic modern liturgical pronunciation",
+          "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+          "mp3_ok": true,
+          "mp3_rel": "audio_mp3/p03_bohairic_coptic_liturgical__H_C_greco_bohairic.mp3",
+          "mp3_sha256": "791d0c413b85ba2e3e3e86f31778b0a05bfbb21cab5878e3f2d38cffa1980840",
+          "orth_frobenius_err": 1.960691981043234e-14,
+          "out_cos_ar_eg": 0.98254,
+          "out_cos_el_gr": 0.98182,
+          "out_cos_target": 0.98937,
+          "peak_dbfs": -3.2,
+          "rms_dbfs": -20.13,
+          "spoken_approx": "Khen ef-ran em Ef-yot nem Ep-shi-ri nem Pi-ep-nev-ma eth-o-vab, ou-nou-ti en ou-ot, A-min.",
+          "uncertainty_note": "Standard modern Coptic liturgical form (19th-century reform); high audibility for local verification.",
+          "wav_rel": "audio_wav/p03_bohairic_coptic_liturgical__H_C_greco_bohairic.wav",
+          "wav_sha256": "6e41c1d88cb7e8c841236da14415ca5e7b1d55e3b9368b9dfe652e3781ab0a2b"
+        }
+      ],
+      "id": "p03_bohairic_coptic_liturgical",
+      "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "source_citation": "Standard Bohairic Coptic liturgy (public domain); Worrell (1934); Peust (1999)",
+      "title": "Bohairic Coptic Liturgical Formula (Fully Vowelled Late Stage, Coptic)",
+      "transliteration": "Khen efran em-Efiot nem Epshiri nem Pi-epnevma eth-owab ou-nouti en-ou-ot, Amen."
+    },
+    {
+      "english_gloss": "Egypt, sun, water, life, god, name, bread (directly attested vowels in Sahidic Coptic).",
+      "hypotheses": [
+        {
+          "anchor_mix": [
+            {
+              "config": "ar_eg",
+              "weight": 0.65
+            },
+            {
+              "config": "am_et",
+              "weight": 0.2
+            },
+            {
+              "config": "el_gr",
+              "weight": 0.15
+            }
+          ],
+          "anchor_mix_str": "ar_eg:0.65, am_et:0.20, el_gr:0.15",
+          "barycenter_radius_deg": 8.343,
+          "duration_s": 4.17,
+          "f0_median_hz": 208.33,
+          "f1_median_hz": 512.8,
+          "f2_median_hz": 1767.2,
+          "hypothesis_id": "H_A_sahidic_reconstruction",
+          "label": "Hypothesis A: Reconstructed Sahidic Coptic (Peust 1999 / Worrell 1934)",
+          "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+          "mp3_ok": true,
+          "mp3_rel": "audio_mp3/p04_sahidic_coptic_cognates__H_A_sahidic_reconstruction.mp3",
+          "mp3_sha256": "d009d58b9b9595655e029112f6e1518332b32013f9778fd9c1339ffb3872548c",
+          "orth_frobenius_err": 2.0473523384230216e-14,
+          "out_cos_ar_eg": 0.98235,
+          "out_cos_el_gr": 0.9719,
+          "out_cos_target": 0.98637,
+          "peak_dbfs": -3.2,
+          "rms_dbfs": -19.08,
+          "spoken_approx": "Ke-me, Re, Mo-ou, Onkh, Nou-te, Ran, Oik.",
+          "uncertainty_note": "Vowels are explicitly written in Coptic script; ideal calibration anchor for local Coptic scholars.",
+          "wav_rel": "audio_wav/p04_sahidic_coptic_cognates__H_A_sahidic_reconstruction.wav",
+          "wav_sha256": "00b76c02f420789d441b9061be3e862f6d44f7326752bc92094a2d912410b650"
+        },
+        {
+          "anchor_mix": [
+            {
+              "config": "ar_eg",
+              "weight": 0.5
+            },
+            {
+              "config": "he_il",
+              "weight": 0.25
+            },
+            {
+              "config": "am_et",
+              "weight": 0.25
+            }
+          ],
+          "anchor_mix_str": "ar_eg:0.50, he_il:0.25, am_et:0.25",
+          "barycenter_radius_deg": 8.755,
+          "duration_s": 4.74,
+          "f0_median_hz": 181.82,
+          "f1_median_hz": 370.7,
+          "f2_median_hz": 1642.1,
+          "hypothesis_id": "H_B_late_egyptian_stepback",
+          "label": "Hypothesis B: Late Egyptian / Amarna cuneiform antecedent step-back",
+          "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+          "mp3_ok": true,
+          "mp3_rel": "audio_mp3/p04_sahidic_coptic_cognates__H_B_late_egyptian_stepback.mp3",
+          "mp3_sha256": "fec7782979822ca6b91835ce743f7e228718e8a47353b211ea8c0ee6b52378e6",
+          "orth_frobenius_err": 1.956265912375257e-14,
+          "out_cos_ar_eg": 0.97147,
+          "out_cos_el_gr": 0.95503,
+          "out_cos_target": 0.97851,
+          "peak_dbfs": -3.49,
+          "rms_dbfs": -18.0,
+          "spoken_approx": "Ku-ma-at, Ri-ya, Ma-wa, An-ah, Na-ti-ru, Ri-nu, A-ku.",
+          "uncertainty_note": "Cuneiform transcriptions (e.g. Ri-a, Na-te-ra, Ku-ma-t) constrain tonic vowels; unstressed vowels remain uncertain.",
+          "wav_rel": "audio_wav/p04_sahidic_coptic_cognates__H_B_late_egyptian_stepback.wav",
+          "wav_sha256": "53328030a53557bfb220581beb84e1d15998e9156c31fd501d3b6fc691bb5a31"
+        }
+      ],
+      "id": "p04_sahidic_coptic_cognates",
+      "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "source_citation": "Crum (1939) Coptic Dictionary; Peust (1999) Egyptian Phonology",
+      "title": "Sahidic Coptic Attested-Vowel Lexical Cognates (Egyptian -> Coptic Bridge)",
+      "transliteration": "keme (Egypt), re (sun), moou (water), onkh (life), noute (god), ran (name), oik (bread)"
+    },
+    {
+      "english_gloss": "Hail to you, great god, lord of the Two Truths; I have come to you, my lord.",
+      "hypotheses": [
+        {
+          "anchor_mix": [
+            {
+              "config": "ar_eg",
+              "weight": 0.55
+            },
+            {
+              "config": "am_et",
+              "weight": 0.25
+            },
+            {
+              "config": "he_il",
+              "weight": 0.2
+            }
+          ],
+          "anchor_mix_str": "ar_eg:0.55, am_et:0.25, he_il:0.20",
+          "barycenter_radius_deg": 8.791,
+          "duration_s": 6.1,
+          "f0_median_hz": 200.0,
+          "f1_median_hz": 481.9,
+          "f2_median_hz": 1892.9,
+          "hypothesis_id": "H_A_loprieno1995",
+          "label": "Hypothesis A: New Kingdom Loprieno/Peust reconstruction",
+          "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+          "mp3_ok": true,
+          "mp3_rel": "audio_mp3/p05_negative_confession_excerpt__H_A_loprieno1995.mp3",
+          "mp3_sha256": "6c1457b88c9fe6488057f6fc4324718179d6b83e1fd4dd8a855be8a9aa896ef6",
+          "orth_frobenius_err": 1.97592171976882e-14,
+          "out_cos_ar_eg": 0.97897,
+          "out_cos_el_gr": 0.95576,
+          "out_cos_target": 0.98326,
+          "peak_dbfs": -3.2,
+          "rms_dbfs": -20.34,
+          "spoken_approx": "in-aj ha-rak, na-tir a-aa, nib ma-a-ti, ii-na-i ha-rak ni-bi.",
+          "uncertainty_note": "Amarna-period New Kingdom vocalism; <m\ua723\ua725t> attested via cuneiform mu-a-a-ta / Coptic me.",
+          "wav_rel": "audio_wav/p05_negative_confession_excerpt__H_A_loprieno1995.wav",
+          "wav_sha256": "f804579f375f03e5f071e3ace708741e50026c86a4afbda030ab22348187cfe7"
+        },
+        {
+          "anchor_mix": [
+            {
+              "config": "ar_eg",
+              "weight": 0.7
+            },
+            {
+              "config": "el_gr",
+              "weight": 0.3
+            }
+          ],
+          "anchor_mix_str": "ar_eg:0.70, el_gr:0.30",
+          "barycenter_radius_deg": 6.912,
+          "duration_s": 4.93,
+          "f0_median_hz": 204.08,
+          "f1_median_hz": 503.1,
+          "f2_median_hz": 1805.6,
+          "hypothesis_id": "H_B_coptic_anchored",
+          "label": "Hypothesis B: Coptic-shifted acoustic anchor (ar_eg + el_gr)",
+          "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+          "mp3_ok": true,
+          "mp3_rel": "audio_mp3/p05_negative_confession_excerpt__H_B_coptic_anchored.mp3",
+          "mp3_sha256": "fc4847839321b3549e9f630b5879572a3650ded7ec8277c2cbf0ef885443742f",
+          "orth_frobenius_err": 1.9794247829774755e-14,
+          "out_cos_ar_eg": 0.98506,
+          "out_cos_el_gr": 0.97324,
+          "out_cos_target": 0.98754,
+          "peak_dbfs": -4.22,
+          "rms_dbfs": -18.0,
+          "spoken_approx": "in-ej ha-rak, nou-te aa, neb me-ti, i-na-i ha-rak ne-bi.",
+          "uncertainty_note": "Tests acoustic sensitivity when shifting from reconstructed New Kingdom toward later Coptic vowel inventory.",
+          "wav_rel": "audio_wav/p05_negative_confession_excerpt__H_B_coptic_anchored.wav",
+          "wav_sha256": "5d3dd84c2efce64f25474ad23af46dbd28f986561d85ebfdb984550aeb5d89ea"
+        }
+      ],
+      "id": "p05_negative_confession_excerpt",
+      "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "source_citation": "Papyrus of Ani (BM EA10470, public domain); Budge; Faulkner; Loprieno (1995)",
+      "title": "Book of the Dead Spell 125 (Negative Confession opening, New Kingdom)",
+      "transliteration": "ind-hr.k ntr \ua725\ua723 nb m\ua723\ua725ty, ii.n.i hr.k nb.i"
+    }
+  ],
+  "schema_version": "ancient_voice_track01_egyptian_coptic_v1"
+}

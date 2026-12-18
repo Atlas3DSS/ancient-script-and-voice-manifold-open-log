@@ -1,0 +1,438 @@
+{
+  "ancient_clouds": [
+    {
+      "english_gloss": "O king, live forever; peace to the house of God.",
+      "hypotheses": [
+        {
+          "anchor_mix_str": "he_il:0.55, ar_eg:0.45",
+          "barycenter_radius_deg": 7.33,
+          "duration_s": 4.82,
+          "f0_median_hz": 158.73,
+          "f1_median_hz": 391.7,
+          "f2_median_hz": 1868.9,
+          "id": "H_A_tiberian_vocalized",
+          "label": "Hypothesis A: Tiberian vocalized Biblical Aramaic (he_il + ar_eg geodesic)",
+          "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+          "mp3_ok": true,
+          "mp3_rel": "audio_mp3/a01_imperial_biblical_aramaic__H_A_tiberian_vocalized.mp3",
+          "mp3_sha256": "8a02015c0b887e7f5e2b47f3e386d07043fd2649ee9d6df52d45ec9e7ed94009",
+          "orth_frobenius_err": 1.9816354656093622e-14,
+          "out_cos_target": 0.97661,
+          "peak_dbfs": -3.2,
+          "rms_dbfs": -19.82,
+          "spoken_approx": "Mal-ka le-al-min ha-yi, she-la-ma le-be-ta de-e-la-ha.",
+          "uncertainty_note": "Tiberian vocalization reflects 1st-millennium CE reading tradition, ~1000 years after Imperial Aramaic.",
+          "wav_rel": "audio_wav/a01_imperial_biblical_aramaic__H_A_tiberian_vocalized.wav",
+          "wav_sha256": "16e02679aad53680e9f62f6dd0b0e4606e5fbb72066e3fa1d7fd02f0e2271a8a"
+        },
+        {
+          "anchor_mix_str": "ar_eg:0.50, am_et:0.25, he_il:0.25",
+          "barycenter_radius_deg": 8.755,
+          "duration_s": 4.53,
+          "f0_median_hz": 200.0,
+          "f1_median_hz": 508.1,
+          "f2_median_hz": 1664.8,
+          "id": "H_B_eastern_syriac_shift",
+          "label": "Hypothesis B: Eastern Syriac / Mesopotamian-shifted Aramaic (ar_eg + am_et + he_il)",
+          "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+          "mp3_ok": true,
+          "mp3_rel": "audio_mp3/a01_imperial_biblical_aramaic__H_B_eastern_syriac_shift.mp3",
+          "mp3_sha256": "7350f42b97491787220404dca107cb4524342634ac736f441888c744654c2e0f",
+          "orth_frobenius_err": 1.9457106509640297e-14,
+          "out_cos_target": 0.98284,
+          "peak_dbfs": -5.05,
+          "rms_dbfs": -18.0,
+          "spoken_approx": "Mal-ka l-al-min ha-ye, shla-ma l-bay-ta d-a-la-ha.",
+          "uncertainty_note": "Eastern vocalization & spirantization shifts; living Neo-Aramaic speakers can directly critique errors.",
+          "wav_rel": "audio_wav/a01_imperial_biblical_aramaic__H_B_eastern_syriac_shift.wav",
+          "wav_sha256": "16c440dfcbe7e4d6383dc4db4ecbb7ccedd56d575beca39c512619694af9462e"
+        }
+      ],
+      "id": "a01_imperial_biblical_aramaic",
+      "language_name": "Imperial / Biblical Aramaic",
+      "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "passage_title": "Daniel 2:4b / Elephantine Royal Greeting Formula (c. 5th-2nd c. BCE)",
+      "source_citation": "Biblical Aramaic (public domain) & Elephantine Papyri (Cowley 1923)",
+      "transliteration": "malka le-almin hayi; shlama le-beita d-elaha"
+    },
+    {
+      "english_gloss": "I praise Agni, the household priest, divine minister of the sacrifice, invoker, greatest bestower of treasure.",
+      "hypotheses": [
+        {
+          "anchor_mix_str": "hi_in:0.40, mr_in:0.35, ne_np:0.25",
+          "barycenter_radius_deg": 7.246,
+          "duration_s": 6.78,
+          "f0_median_hz": 161.29,
+          "f1_median_hz": 423.4,
+          "f2_median_hz": 1513.9,
+          "id": "H_A_classical_siksa_indo_aryan",
+          "label": "Hypothesis A: Classical Siksa Indo-Aryan barycenter (hi_in + mr_in + ne_np)",
+          "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+          "mp3_ok": true,
+          "mp3_rel": "audio_mp3/a02_vedic_sanskrit__H_A_classical_siksa_indo_aryan.mp3",
+          "mp3_sha256": "05f90a91e77f819f945a860cdc4d0d7d23bc5f993009e3031fd91de7e7e59c6e",
+          "orth_frobenius_err": 1.9927647405734092e-14,
+          "out_cos_target": 0.98455,
+          "peak_dbfs": -3.2,
+          "rms_dbfs": -19.84,
+          "spoken_approx": "Ag-nim i-le pu-ro-hi-tam, yaj-nas-ya de-vam rit-vi-jam, ho-ta-ram rat-na-dha-ta-mam.",
+          "uncertainty_note": "Vedic pitch accent (udatta/anudatta/svarita) is NOT explicitly controlled by stock Qwen3-TTS; rhythmic & retroflex accuracy requires Vedic reciter audit.",
+          "wav_rel": "audio_wav/a02_vedic_sanskrit__H_A_classical_siksa_indo_aryan.wav",
+          "wav_sha256": "e3aeb532f05e00919cd8e535bf7f69e7b0c8914fe81ec786a0f82102f99ade87"
+        },
+        {
+          "anchor_mix_str": "ta_in:0.45, mr_in:0.30, hi_in:0.25",
+          "barycenter_radius_deg": 6.49,
+          "duration_s": 8.07,
+          "f0_median_hz": 153.85,
+          "f1_median_hz": 404.6,
+          "f2_median_hz": 1453.1,
+          "id": "H_B_southern_preservation_cadence",
+          "label": "Hypothesis B: South-Indian preservation substrate control (ta_in + mr_in + hi_in)",
+          "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+          "mp3_ok": true,
+          "mp3_rel": "audio_mp3/a02_vedic_sanskrit__H_B_southern_preservation_cadence.mp3",
+          "mp3_sha256": "a129300c7df527359a1b27c010de2e067a7580e07d0fea7f4440ab839e3ac8cd",
+          "orth_frobenius_err": 2.0082973583616368e-14,
+          "out_cos_target": 0.98373,
+          "peak_dbfs": -3.2,
+          "rms_dbfs": -19.84,
+          "spoken_approx": "Ag-nim ii-le pu-ro-hi-tam, yag-nyas-ya de-vam ri-tvi-jam, ho-ta-ram rat-na-dha-ta-mam.",
+          "uncertainty_note": "Contrasts acoustic shift when anchored toward South Indian recitational phonology (preserved retroflex lateral <l>).",
+          "wav_rel": "audio_wav/a02_vedic_sanskrit__H_B_southern_preservation_cadence.wav",
+          "wav_sha256": "06223c58b301a8243740a6a3f0dc81545019f16e437250a866fb438519bb04c1"
+        }
+      ],
+      "id": "a02_vedic_sanskrit",
+      "language_name": "Vedic Sanskrit",
+      "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "passage_title": "Rigveda 1.1.1 (Agni Hymn opening, c. 1500-1200 BCE oral tradition)",
+      "source_citation": "Rigveda Mandala 1, Sukta 1, Rik 1 (public domain); Allen (1953) Phonetics in Ancient India",
+      "transliteration": "agnim ile purohitam yajnasya devam rtvijam, hotaram ratnadhatamam"
+    },
+    {
+      "english_gloss": "Arms and the man I sing, who first from the shores of Troy, exiled by fate, came to Italy and Lavinian shores.",
+      "hypotheses": [
+        {
+          "anchor_mix_str": "it_it:0.45, ro_ro:0.30, es_419:0.25",
+          "barycenter_radius_deg": 9.951,
+          "duration_s": 11.08,
+          "f0_median_hz": 149.25,
+          "f1_median_hz": 371.4,
+          "f2_median_hz": 1387.2,
+          "id": "H_A_vox_latina_restored",
+          "label": "Hypothesis A: Allen Vox Latina restored pronunciation (it_it + ro_ro + es_419 barycenter)",
+          "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+          "mp3_ok": true,
+          "mp3_rel": "audio_mp3/a03_classical_latin__H_A_vox_latina_restored.mp3",
+          "mp3_sha256": "1b2a626a2cebb97038e23c0d636f0e6ab89686881725a07925d830b256aef17d",
+          "orth_frobenius_err": 1.893924830147044e-14,
+          "out_cos_target": 0.98315,
+          "peak_dbfs": -3.2,
+          "rms_dbfs": -20.31,
+          "spoken_approx": "Ar-ma wi-rum-kwe ka-no, Tro-yai kwi pri-mus ab o-ris, I-ta-li-am fa-to pro-fu-gus La-wi-ni-a-kwe we-nit li-to-ra.",
+          "uncertainty_note": "Restores hard /k/ and labial-velar /w/ for <v>, but quantitative hexameter vowel lengths are only approximated by stock TTS.",
+          "wav_rel": "audio_wav/a03_classical_latin__H_A_vox_latina_restored.wav",
+          "wav_sha256": "be6ed57f9896231f3f68c167636ced5996f42513a77d471e8c178a5ce016d3f4"
+        },
+        {
+          "anchor_mix_str": "it_it:0.85, es_419:0.15",
+          "barycenter_radius_deg": 6.372,
+          "duration_s": 10.04,
+          "f0_median_hz": 196.08,
+          "f1_median_hz": 398.0,
+          "f2_median_hz": 1636.2,
+          "id": "H_B_ecclesiastical_control",
+          "label": "Hypothesis B: Ecclesiastical Italianate pronunciation control (it_it anchor)",
+          "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+          "mp3_ok": true,
+          "mp3_rel": "audio_mp3/a03_classical_latin__H_B_ecclesiastical_control.mp3",
+          "mp3_sha256": "9c72cb3e1993171ca63929f9a6735645831587f2494f1009566ac29bfe35bc3a",
+          "orth_frobenius_err": 1.9890081775153035e-14,
+          "out_cos_target": 0.98689,
+          "peak_dbfs": -3.2,
+          "rms_dbfs": -20.81,
+          "spoken_approx": "Ar-ma vi-rum-kwe ka-no, Tro-ye kwi pri-mus ab o-ris, I-ta-li-am fa-to pro-fu-gus La-vi-ni-a-kwe ve-nit li-to-ra.",
+          "uncertainty_note": "Modern liturgical control for direct ear comparison against restored Classical hypothesis.",
+          "wav_rel": "audio_wav/a03_classical_latin__H_B_ecclesiastical_control.wav",
+          "wav_sha256": "1f856d5cfd2789231bc0dcf44321cc5b0da654f2f0161e00134e6b12dbd1532b"
+        }
+      ],
+      "id": "a03_classical_latin",
+      "language_name": "Classical Latin",
+      "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "passage_title": "Virgil, Aeneid Book I lines 1-2 (1st c. BCE)",
+      "source_citation": "P. Vergilius Maro, Aeneis I.1-2 (public domain); W. Sidney Allen (1965) Vox Latina",
+      "transliteration": "Arma virumque cano, Troiae qui primus ab oris Italiam fato profugus Laviniaque venit litora."
+    },
+    {
+      "english_gloss": "Sing, goddess, the wrath of Achilles, son of Peleus, ruinous wrath.",
+      "hypotheses": [
+        {
+          "anchor_mix_str": "el_gr:0.50, hy_am:0.25, it_it:0.25",
+          "barycenter_radius_deg": 7.775,
+          "duration_s": 8.77,
+          "f0_median_hz": 200.0,
+          "f1_median_hz": 420.2,
+          "f2_median_hz": 1793.7,
+          "id": "H_A_vox_graeca_restored",
+          "label": "Hypothesis A: Allen Vox Graeca restored consonants/vowels (el_gr + hy_am + it_it)",
+          "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+          "mp3_ok": true,
+          "mp3_rel": "audio_mp3/a04_classical_attic_greek__H_A_vox_graeca_restored.mp3",
+          "mp3_sha256": "ab3304c34afe39b1916edab860360d31eee14125155609d2c14fc6d622819de4",
+          "orth_frobenius_err": 1.9498289607459495e-14,
+          "out_cos_target": 0.98181,
+          "peak_dbfs": -5.0,
+          "rms_dbfs": -18.0,
+          "spoken_approx": "Me-nin a-ei-de, the-a, Pe-le-i-a-de-o A-khi-le-os, ou-lo-me-nen.",
+          "uncertainty_note": "True Ancient Greek musical pitch accent & aspirated stops (/p_h, t_h, k_h/) are NOT faithfully realized by stock TTS; explicit limitation.",
+          "wav_rel": "audio_wav/a04_classical_attic_greek__H_A_vox_graeca_restored.wav",
+          "wav_sha256": "f1a6a769ec205282f7412a051f9142918279f10c9ad170186e5d9cb4cfb5585b"
+        },
+        {
+          "anchor_mix_str": "el_gr:0.90, it_it:0.10",
+          "barycenter_radius_deg": 7.079,
+          "duration_s": 13.63,
+          "f0_median_hz": 192.31,
+          "f1_median_hz": 413.7,
+          "f2_median_hz": 873.2,
+          "id": "H_B_modern_greek_anchor",
+          "label": "Hypothesis B: Living Modern Greek phonological reading (el_gr anchor)",
+          "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+          "mp3_ok": true,
+          "mp3_rel": "audio_mp3/a04_classical_attic_greek__H_B_modern_greek_anchor.mp3",
+          "mp3_sha256": "c1a8895fc41c08ba1e98777520312642214b548b9bfc133058b95b64010eca4a",
+          "orth_frobenius_err": 1.9387004537364933e-14,
+          "out_cos_target": 0.97471,
+          "peak_dbfs": -3.2,
+          "rms_dbfs": -20.77,
+          "spoken_approx": "Mi-nin a-i-de, the-a, Pi-li-i-a-de-o A-hi-le-os, ou-lo-me-nin.",
+          "uncertainty_note": "Reflects iotacism & fricativization of living Modern Greek; directly auditable by native Greek speakers.",
+          "wav_rel": "audio_wav/a04_classical_attic_greek__H_B_modern_greek_anchor.wav",
+          "wav_sha256": "015dc0442925c5a43330a8e244c269a721a91db656e177ffc357ba83f00b23a1"
+        }
+      ],
+      "id": "a04_classical_attic_greek",
+      "language_name": "Classical Attic / Homeric Greek",
+      "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "passage_title": "Homer, Iliad Book I lines 1-2 (archaic epic hexameter)",
+      "source_citation": "Homer, Ilias 1.1-2 (public domain); W. Sidney Allen (1968) Vox Graeca",
+      "transliteration": "Menin aeide thea Peleiadeo Akhileos oulomenen"
+    },
+    {
+      "english_gloss": "When lofty Anum, king of the Anunnaki, and Enlil, lord of heaven and earth...",
+      "hypotheses": [
+        {
+          "anchor_mix_str": "ar_eg:0.40, he_il:0.35, am_et:0.25",
+          "barycenter_radius_deg": 8.768,
+          "duration_s": 7.04,
+          "f0_median_hz": 188.68,
+          "f1_median_hz": 362.6,
+          "f2_median_hz": 1743.2,
+          "id": "H_A_east_semitic_huehnergard",
+          "label": "Hypothesis A: Standard Assyriological reading (ar_eg + he_il + am_et barycenter)",
+          "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+          "mp3_ok": true,
+          "mp3_rel": "audio_mp3/a05_old_babylonian_akkadian__H_A_east_semitic_huehnergard.mp3",
+          "mp3_sha256": "b4da77f284e7901d69fba7dde7e2bac37d888d9b5e120dda28d7154e3faac8b9",
+          "orth_frobenius_err": 1.933177720750581e-14,
+          "out_cos_target": 0.98188,
+          "peak_dbfs": -4.52,
+          "rms_dbfs": -18.0,
+          "spoken_approx": "I-nu A-num si-rum, shar A-nun-na-ki, En-lil bel sha-me u er-se-tim.",
+          "uncertainty_note": "Akkadian cuneiform writes syllables explicitly (better vowel visibility than Egyptian), but emphatic/sibilant exact values remain debated among Assyriologists.",
+          "wav_rel": "audio_wav/a05_old_babylonian_akkadian__H_A_east_semitic_huehnergard.wav",
+          "wav_sha256": "7ca906fe621cdfb00d4353eb4ab012abae1e1d2d364557fdf089c987fca76cd4"
+        },
+        {
+          "anchor_mix_str": "am_et:0.55, ar_eg:0.45",
+          "barycenter_radius_deg": 6.999,
+          "duration_s": 7.13,
+          "f0_median_hz": 217.39,
+          "f1_median_hz": 411.7,
+          "f2_median_hz": 1714.5,
+          "id": "H_B_ejective_semitic_shift",
+          "label": "Hypothesis B: Ethio-Semitic ejective-emphatic hypothesis (am_et + ar_eg)",
+          "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+          "mp3_ok": true,
+          "mp3_rel": "audio_mp3/a05_old_babylonian_akkadian__H_B_ejective_semitic_shift.mp3",
+          "mp3_sha256": "962020bedce8479c78b1f0c6e4f5f38cbf42bdcecb025fdb7acdca87a8a649dc",
+          "orth_frobenius_err": 2.000470992375561e-14,
+          "out_cos_target": 0.98622,
+          "peak_dbfs": -3.2,
+          "rms_dbfs": -20.16,
+          "spoken_approx": "I-nu A-num tsi-rum, shar A-nun-na-ki, En-lil be-el sha-me u er-tse-tim.",
+          "uncertainty_note": "Tests acoustic hypothesis that Proto-Semitic emphatics in Akkadian were glottalic/ejective (Kogan / Huehnergard discussion).",
+          "wav_rel": "audio_wav/a05_old_babylonian_akkadian__H_B_ejective_semitic_shift.wav",
+          "wav_sha256": "942d33848c64d56769c7d882ec5e095071ef918da785b84bfb058a11762ce3f4"
+        }
+      ],
+      "id": "a05_old_babylonian_akkadian",
+      "language_name": "Old Babylonian Akkadian",
+      "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "passage_title": "Code of Hammurabi Prologue opening (c. 1750 BCE, East Semitic)",
+      "source_citation": "Louvre Stele (public domain); Huehnergard (2011) A Grammar of Akkadian",
+      "transliteration": "Inu Anum sirum, shar Anunnaki, Enlil bel shame u ersetim"
+    }
+  ],
+  "certifies_zero_unknowns": false,
+  "created_utc": "2026-12-18T08:34:17Z",
+  "cuda_cc": "SM70",
+  "elapsed_s": 205.63,
+  "gpu_name": "Tesla V100-PCIE-32GB",
+  "hygiene_flags": [],
+  "living_sister_calibration": {
+    "dataset": "google/fleurs (CC-BY-4.0)",
+    "leave_one_out_tests": [
+      {
+        "barycenter_cosine": 0.97943,
+        "barycenter_geodesic_deg": 11.642,
+        "family": "semitic",
+        "held_out": "ar_eg",
+        "improvement_deg": 2.312,
+        "out_family_mean_deg": 13.954,
+        "predictors": [
+          "he_il",
+          "am_et"
+        ]
+      },
+      {
+        "barycenter_cosine": 0.96952,
+        "barycenter_geodesic_deg": 14.183,
+        "family": "semitic",
+        "held_out": "he_il",
+        "improvement_deg": 0.239,
+        "out_family_mean_deg": 14.423,
+        "predictors": [
+          "ar_eg",
+          "am_et"
+        ]
+      },
+      {
+        "barycenter_cosine": 0.97167,
+        "barycenter_geodesic_deg": 13.672,
+        "family": "semitic",
+        "held_out": "am_et",
+        "improvement_deg": 2.991,
+        "out_family_mean_deg": 16.663,
+        "predictors": [
+          "ar_eg",
+          "he_il"
+        ]
+      },
+      {
+        "barycenter_cosine": 0.98301,
+        "barycenter_geodesic_deg": 10.576,
+        "family": "indo_aryan",
+        "held_out": "hi_in",
+        "improvement_deg": 2.968,
+        "out_family_mean_deg": 13.544,
+        "predictors": [
+          "mr_in",
+          "ne_np",
+          "bn_in"
+        ]
+      },
+      {
+        "barycenter_cosine": 0.98818,
+        "barycenter_geodesic_deg": 8.817,
+        "family": "indo_aryan",
+        "held_out": "mr_in",
+        "improvement_deg": 4.886,
+        "out_family_mean_deg": 13.703,
+        "predictors": [
+          "hi_in",
+          "ne_np",
+          "bn_in"
+        ]
+      },
+      {
+        "barycenter_cosine": 0.98053,
+        "barycenter_geodesic_deg": 11.325,
+        "family": "indo_aryan",
+        "held_out": "ne_np",
+        "improvement_deg": 3.113,
+        "out_family_mean_deg": 14.438,
+        "predictors": [
+          "hi_in",
+          "mr_in",
+          "bn_in"
+        ]
+      },
+      {
+        "barycenter_cosine": 0.98136,
+        "barycenter_geodesic_deg": 11.081,
+        "family": "indo_aryan",
+        "held_out": "bn_in",
+        "improvement_deg": 4.935,
+        "out_family_mean_deg": 16.016,
+        "predictors": [
+          "hi_in",
+          "mr_in",
+          "ne_np"
+        ]
+      },
+      {
+        "barycenter_cosine": 0.97771,
+        "barycenter_geodesic_deg": 12.121,
+        "family": "romance",
+        "held_out": "it_it",
+        "improvement_deg": 0.505,
+        "out_family_mean_deg": 12.626,
+        "predictors": [
+          "es_419",
+          "fr_fr",
+          "ro_ro"
+        ]
+      },
+      {
+        "barycenter_cosine": 0.98867,
+        "barycenter_geodesic_deg": 8.634,
+        "family": "romance",
+        "held_out": "es_419",
+        "improvement_deg": 5.336,
+        "out_family_mean_deg": 13.97,
+        "predictors": [
+          "it_it",
+          "fr_fr",
+          "ro_ro"
+        ]
+      },
+      {
+        "barycenter_cosine": 0.96654,
+        "barycenter_geodesic_deg": 14.864,
+        "family": "romance",
+        "held_out": "fr_fr",
+        "improvement_deg": -0.112,
+        "out_family_mean_deg": 14.751,
+        "predictors": [
+          "it_it",
+          "es_419",
+          "ro_ro"
+        ]
+      },
+      {
+        "barycenter_cosine": 0.93655,
+        "barycenter_geodesic_deg": 20.52,
+        "family": "romance",
+        "held_out": "ro_ro",
+        "improvement_deg": 1.227,
+        "out_family_mean_deg": 21.747,
+        "predictors": [
+          "it_it",
+          "es_419",
+          "fr_fr"
+        ]
+      }
+    ],
+    "mean_improvement_deg": 2.582,
+    "n_improved_over_out_family": 10,
+    "n_loo_tests": 11
+  },
+  "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+  "model_repo_id": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+  "model_revision": "fd4b254389122332181a7c3db7f27e918eec64e3",
+  "n_clips_synthesized": 10,
+  "schema_version": "ancient_voice_track02_sister_clouds_v1"
+}

@@ -1,0 +1,13 @@
+passage_id,hypothesis_id,label_notice,wav_rel,verdict_PLAUSIBLE_PARTIAL_ARTIFACT_FALSE,vowel_feedback,consonant_feedback,prosody_cadence_feedback,reviewer_specialty_optional
+p01_sinuhe_opening,H_A_loprieno1995,SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING),audio_wav/p01_sinuhe_opening__H_A_loprieno1995.wav,,,,,
+p01_sinuhe_opening,H_B_allen2013,SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING),audio_wav/p01_sinuhe_opening__H_B_allen2013.wav,,,,,
+p01_sinuhe_opening,H_C_bohairic_coptic_anchor,SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING),audio_wav/p01_sinuhe_opening__H_C_bohairic_coptic_anchor.wav,,,,,
+p02_pyramid_utterance_213,H_A_loprieno1995,SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING),audio_wav/p02_pyramid_utterance_213__H_A_loprieno1995.wav,,,,,
+p02_pyramid_utterance_213,H_B_allen2013,SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING),audio_wav/p02_pyramid_utterance_213__H_B_allen2013.wav,,,,,
+p02_pyramid_utterance_213,H_D_manifold_barycenter,SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING),audio_wav/p02_pyramid_utterance_213__H_D_manifold_barycenter.wav,,,,,
+p03_bohairic_coptic_liturgical,H_C_old_bohairic,SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING),audio_wav/p03_bohairic_coptic_liturgical__H_C_old_bohairic.wav,,,,,
+p03_bohairic_coptic_liturgical,H_C_greco_bohairic,SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING),audio_wav/p03_bohairic_coptic_liturgical__H_C_greco_bohairic.wav,,,,,
+p04_sahidic_coptic_cognates,H_A_sahidic_reconstruction,SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING),audio_wav/p04_sahidic_coptic_cognates__H_A_sahidic_reconstruction.wav,,,,,
+p04_sahidic_coptic_cognates,H_B_late_egyptian_stepback,SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING),audio_wav/p04_sahidic_coptic_cognates__H_B_late_egyptian_stepback.wav,,,,,
+p05_negative_confession_excerpt,H_A_loprieno1995,SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING),audio_wav/p05_negative_confession_excerpt__H_A_loprieno1995.wav,,,,,
+p05_negative_confession_excerpt,H_B_coptic_anchored,SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING),audio_wav/p05_negative_confession_excerpt__H_B_coptic_anchored.wav,,,,,
