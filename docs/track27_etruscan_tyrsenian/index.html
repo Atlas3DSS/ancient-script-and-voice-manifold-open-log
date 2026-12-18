@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Track 27: Etruscan (Tyrsenian Non-Indo-European Isolate) Sublexical Text &amp; Articulatory Probe</title>
+<style>
+  body { font-family:system-ui,-apple-system,sans-serif; background:#0d1117; color:#e6edf3; max-width:960px; margin:0 auto; padding:24px 18px 64px; line-height:1.58; }
+  .banner { background:#2b2110; border-left:4px solid #d29922; padding:14px 16px; border-radius:6px; color:#f0d890; margin-bottom:18px; }
+  .card { background:#161b22; border:1px solid #30363d; border-radius:8px; padding:16px; margin-bottom:16px; }
+  .badge { display:inline-block; font-size:0.74rem; font-weight:700; padding:3px 8px; border-radius:4px; margin-bottom:8px; }
+  .syn { background:#4a3310; color:#f5c26b; }
+  .ctrl { background:#1b4721; color:#7ee787; }
+  .meta { font-size:0.86rem; color:#9da7b3; }
+  code { background:#0b0f14; padding:2px 5px; border-radius:4px; color:#dce6f2; }
+  audio { width:100%; margin-top:8px; }
+  table { width:100%; border-collapse:collapse; font-size:0.88rem; margin-top:8px; }
+  th, td { border-bottom:1px solid #30363d; padding:6px 8px; text-align:left; }
+  a { color:#58a6ff; }
+</style></head><body>
+  <p><a href="../index.html">&larr; Back to Ancient Script &amp; Voice Open Falsification Log</a></p>
+  <h1>Track 27: Etruscan (Tyrsenian Isolate, c. 600 to 100 BCE) &amp; Lemnian Cousin</h1>
+  <div class="banner"><strong>ARTICULATORY-TYPOLOGICAL RECONSTRUCTION ONLY (EXTINCT NON-INDO-EUROPEAN TYRSENIAN ISOLATE; ZERO LIVING DESCENDANTS; NOT A HISTORICAL RECORDING)</strong><br>
+  Etruscan is written in a phonetically transparent Euboean Greek alphabet (~13,000+ inscriptions, ~95% phonology known), but belongs to the completely extinct <strong>Tyrsenian</strong> family (Etruscan, Lemnian, Rhaetic) with <strong>zero living descendants</strong>. Unlike our Indo-European tracks, we make <strong>zero genetic-interpolation claim</strong> here: we pair a blind sublexical text/morpheme manifold with two competing <strong>articulatory-typological</strong> LoRA hypotheses (H_A Archaic Aspirate <code>is+fi+hy</code> vs H_B Late Spirantized Areal <code>el+hu+it</code>) plus a Stock Italian TTS negative control.</div>
+
+  
+  <div class="card" style="border-left:4px solid #3fb950;">
+    <h2>Part 1: Sublexical Text &amp; Morpheme Manifold (Zero Tags, 1,000-Seed Permutation Null)</h2>
+    <ul>
+      <li><strong>1A Blind Etruscan Morphology:</strong> 241 unique epigraphic words, 830 sublexical features. Intra-vs-inter morphological suffix cosine margin = <strong>+0.10281</strong> (Z = 9.902, <strong>p = 0.001</strong>, 22 alternating stems, <code>PASS_BLIND_MORPHOLOGY_RECOVERED</code>).</li>
+      <li><strong>1B Archaic (Pyrgi) vs Late (Liber Linteus) Vowel Syncope:</strong> Vowel ratio dropped <strong>+0.1017</strong> (p = 0.001); max consonant cluster rose <strong>+0.504</strong> (p = 0.001); Etruscan letter <code>o</code> rate = <strong>0.0 / 0.0</strong> vs Latin <code>0.08707</code>, Greek <code>0.09983</code>.</li>
+      <li><strong>1C Blind Lemnian-to-Etruscan Tyrsenian Affinity vs IE Controls:</strong> All-sublexical top-1 neighbor = <code>etruscan_archaic</code> (Etruscan mean 0.3373 vs IE mean 0.2770, margin <strong>+0.0603</strong>, p = 0.00899); final-suffix margin = <strong>+0.0012</strong> (p = 0.55445).</li>
+    </ul>
+    <table><tr><th>Lemnian Sublexical Neighbor Rank</th><th>Cosine Similarity</th></tr><tr><td><code>etruscan_archaic</code></td><td>0.3508</td></tr><tr><td><code>greek_archaic</code></td><td>0.3482</td></tr><tr><td><code>etruscan_late</code></td><td>0.3239</td></tr><tr><td><code>latin_archaic</code></td><td>0.2679</td></tr><tr><td><code>umbrian</code></td><td>0.2150</td></tr></table>
+  </div>
+
+  <div class="card">
+    <h2>Part 2 Calibration: Typological Acoustic Cluster Geometry (10/10 Closer to Own Cluster than Out-Controls, Mean +4.749 deg)</h2>
+    <table>
+      <tr><th>Held-Out Anchor</th><th>Articulatory Cluster</th><th>Own Cluster</th><th>Out-Controls</th><th>Margin</th><th>Status</th></tr>
+      <tr><td><code>is_is</code></td><td>H_A_aspirate_initial_stress</td><td>13.88 deg</td><td>19.74 deg</td><td><strong>+5.860 deg</strong></td><td>PASS</td></tr><tr><td><code>fi_fi</code></td><td>H_A_aspirate_initial_stress</td><td>9.849 deg</td><td>14.77 deg</td><td><strong>+4.921 deg</strong></td><td>PASS</td></tr><tr><td><code>hy_am</code></td><td>H_A_aspirate_initial_stress</td><td>11.002 deg</td><td>15.526 deg</td><td><strong>+4.524 deg</strong></td><td>PASS</td></tr><tr><td><code>hu_hu</code></td><td>H_A_aspirate_initial_stress</td><td>11.348 deg</td><td>16.036 deg</td><td><strong>+4.688 deg</strong></td><td>PASS</td></tr><tr><td><code>ko_kr</code></td><td>H_A_aspirate_initial_stress</td><td>9.143 deg</td><td>15.782 deg</td><td><strong>+6.639 deg</strong></td><td>PASS</td></tr><tr><td><code>cmn_hans_cn</code></td><td>H_A_aspirate_initial_stress</td><td>11.643 deg</td><td>16.884 deg</td><td><strong>+5.241 deg</strong></td><td>PASS</td></tr><tr><td><code>el_gr</code></td><td>H_B_mediterranean_areal</td><td>10.869 deg</td><td>15.06 deg</td><td><strong>+4.191 deg</strong></td><td>PASS</td></tr><tr><td><code>it_it</code></td><td>H_B_mediterranean_areal</td><td>9.781 deg</td><td>14.782 deg</td><td><strong>+5.002 deg</strong></td><td>PASS</td></tr><tr><td><code>ca_es</code></td><td>H_B_mediterranean_areal</td><td>14.488 deg</td><td>18.517 deg</td><td><strong>+4.029 deg</strong></td><td>PASS</td></tr><tr><td><code>oc_fr</code></td><td>H_B_mediterranean_areal</td><td>14.894 deg</td><td>17.293 deg</td><td><strong>+2.400 deg</strong></td><td>PASS</td></tr>
+    </table>
+  </div>
+
+  <div class="card" style="border-left:4px solid #58a6ff;">
+    <h2>Part 3 Companion: Liber Linteus Etruscan Ritual Temple Chant (YuE2-3B, CC BY-NC 4.0)</h2>
+    <p class="meta">Hosted in the license-isolated <a href="https://atlas3dss.github.io/ancient-fable-songs-and-yue2-ledger-rft/">Ancient Fable Songs &amp; YuE2-3B Showcase</a> (CC BY-NC 4.0 attributing <code>m-a-p/YuE2-3B</code>; strictly synthetic liturgical collage, zero surviving Etruscan musical notation).</p>
+  </div>
+
+  <div class="card">
+  <div class="badge syn">ARTICULATORY-TYPOLOGICAL RECONSTRUCTION ONLY (EXTINCT NON-INDO-EUROPEAN TYRSENIAN ISOLATE; ZERO LIVING DESCENDANTS; NOT A HISTORICAL RECORDING)</div>
+  <h3>H_A: Archaic Aspirate &amp; Initial-Stress Articulatory LoRA (is_is 40% + fi_fi 35% + hy_am 25%)</h3>
+  <p class="meta"><strong>Inscription:</strong> Pyrgi Gold Tablet A (CIE 6314, c. 500 BCE — Archaic Etruscan) | <strong>Length:</strong> 15.395s | <strong>F0:</strong> 151.52 Hz | <strong>Peak:</strong> -4.28 dBFS | <strong>Clipped:</strong> 0</p>
+  <p><strong>Epigraphic Transliteration:</strong> <code>Ita tmia icac heramasva vatieche Unial-Astres themiasa mech thuta. Thefariei Velianas sal cluvenias turuce. Nac ci avil churvar, tesiameitale, ilacve alsase. Itanim heramve, avil eniaca pulumchva.</code></p>
+  <p class="meta"><strong>English Gloss &amp; Context:</strong> This temple and these sacred places have been dedicated to Uni-Astarte, built by the people. Thefarie Velianas gave them as a votive offering of the sanctuary. After three years... in the sacred festival month... And thus within the sanctuary, may the years be as many as the stars. (Pyrgi Gold Tablet A, c. 500 BCE)</p>
+  <p class="meta"><strong>Articulatory Note:</strong> Typological (NOT genetic) target for Archaic Etruscan ~500 BCE: voiceless unaspirated vs aspirated stops (/p,t,k/ vs /ph,th,kh/), strict word-initial stress, 4 vowels /a,e,i,u/, zero Romance voicing.</p>
+  <audio controls preload="none" src="mp3/etr01_pyrgi_ha_archaic_aspirate.mp3"></audio>
+</div><div class="card">
+  <div class="badge syn">ARTICULATORY-TYPOLOGICAL RECONSTRUCTION ONLY (EXTINCT NON-INDO-EUROPEAN TYRSENIAN ISOLATE; ZERO LIVING DESCENDANTS; NOT A HISTORICAL RECORDING)</div>
+  <h3>H_B: Late Spirantized &amp; Italic Areal Contact LoRA (el_gr 40% + hu_hu 30% + it_it 30%)</h3>
+  <p class="meta"><strong>Inscription:</strong> Pyrgi Gold Tablet A (CIE 6314, c. 500 BCE — A/B Contrast) | <strong>Length:</strong> 16.22s | <strong>F0:</strong> 175.44 Hz | <strong>Peak:</strong> -3.52 dBFS | <strong>Clipped:</strong> 0</p>
+  <p><strong>Epigraphic Transliteration:</strong> <code>Ita tmia icac heramasva vatieche Unial-Astres themiasa mech thuta. Thefariei Velianas sal cluvenias turuce. Nac ci avil churvar, tesiameitale, ilacve alsase. Itanim heramve, avil eniaca pulumchva.</code></p>
+  <p class="meta"><strong>English Gloss &amp; Context:</strong> This temple and these sacred places have been dedicated to Uni-Astarte, built by the people. Thefarie Velianas gave them as a votive offering of the sanctuary. After three years... in the sacred festival month... And thus within the sanctuary, may the years be as many as the stars. (Pyrgi Gold Tablet A, c. 500 BCE)</p>
+  <p class="meta"><strong>Articulatory Note:</strong> Direct A/B contrast testing spirantized aspirates (/f, th, x/) and Mediterranean/Italic areal cadence while preserving initial-stress agglutinative phrasing via Hungarian.</p>
+  <audio controls preload="none" src="mp3/etr02_pyrgi_hb_late_areal.mp3"></audio>
+</div><div class="card">
+  <div class="badge syn">ARTICULATORY-TYPOLOGICAL RECONSTRUCTION ONLY (EXTINCT NON-INDO-EUROPEAN TYRSENIAN ISOLATE; ZERO LIVING DESCENDANTS; NOT A HISTORICAL RECORDING)</div>
+  <h3>H_A: Archaic Aspirate &amp; Initial-Stress Articulatory LoRA (is_is 40% + fi_fi 35% + hy_am 25%)</h3>
+  <p class="meta"><strong>Inscription:</strong> Liber Linteus Zagrabiensis (Cols. IV/V/VII/IX, c. 250-100 BCE — Ritual Liturgy) | <strong>Length:</strong> 19.235s | <strong>F0:</strong> 114.94 Hz | <strong>Peak:</strong> -4.98 dBFS | <strong>Clipped:</strong> 0</p>
+  <p><strong>Epigraphic Transliteration:</strong> <code>Etnam ix matam, cnticnth ceia hia, etnam ciz vacl trin velethre, cana, clevsinsl, thucte, vacl tnam in crapsti. Eiser sic seuc, unum mlach, nunthen, theta, vinum trau prucuna. Cisum pute tul thansur, hathrthi repinthic, sacnicleri cilthl spureri methlumeric enas.</code></p>
+  <p class="meta"><strong>English Gloss &amp; Context:</strong> Likewise as before, recite the sacred hymn; thrice offer the libation for the deity in Crapsti. Gods of light and darkness, receive the pleasing wine offering and libation vessel. Thrice pour the sacred drink in peace and goodwill, for the priesthood, the citadel, the city-state, and our league. (Liber Linteus Zagrabiensis, c. 250-100 BCE)</p>
+  <p class="meta"><strong>Articulatory Note:</strong> Dense Late Neo-Etruscan syncopated clusters (sacnicleri, methlumeric, vacl) rendered with non-Romance aspirated initial stress.</p>
+  <audio controls preload="none" src="mp3/etr03_liber_linteus_ha_archaic_aspirate.mp3"></audio>
+</div><div class="card">
+  <div class="badge syn">ARTICULATORY-TYPOLOGICAL RECONSTRUCTION ONLY (EXTINCT NON-INDO-EUROPEAN TYRSENIAN ISOLATE; ZERO LIVING DESCENDANTS; NOT A HISTORICAL RECORDING)</div>
+  <h3>H_B: Late Spirantized &amp; Italic Areal Contact LoRA (el_gr 40% + hu_hu 30% + it_it 30%)</h3>
+  <p class="meta"><strong>Inscription:</strong> Liber Linteus Zagrabiensis (Cols. IV/V/VII/IX, c. 250-100 BCE — Ritual Liturgy) | <strong>Length:</strong> 21.42s | <strong>F0:</strong> 126.58 Hz | <strong>Peak:</strong> -3.65 dBFS | <strong>Clipped:</strong> 0</p>
+  <p><strong>Epigraphic Transliteration:</strong> <code>Etnam ix matam, cnticnth ceia hia, etnam ciz vacl trin velethre, cana, clevsinsl, thucte, vacl tnam in crapsti. Eiser sic seuc, unum mlach, nunthen, theta, vinum trau prucuna. Cisum pute tul thansur, hathrthi repinthic, sacnicleri cilthl spureri methlumeric enas.</code></p>
+  <p class="meta"><strong>English Gloss &amp; Context:</strong> Likewise as before, recite the sacred hymn; thrice offer the libation for the deity in Crapsti. Gods of light and darkness, receive the pleasing wine offering and libation vessel. Thrice pour the sacred drink in peace and goodwill, for the priesthood, the citadel, the city-state, and our league. (Liber Linteus Zagrabiensis, c. 250-100 BCE)</p>
+  <p class="meta"><strong>Articulatory Note:</strong> Late-period spirantized hypothesis matching the actual Hellenistic/Late Republican date of the Zagreb Linen Book.</p>
+  <audio controls preload="none" src="mp3/etr04_liber_linteus_hb_late_areal.mp3"></audio>
+</div><div class="card">
+  <div class="badge syn">ARTICULATORY-TYPOLOGICAL RECONSTRUCTION ONLY (EXTINCT NON-INDO-EUROPEAN TYRSENIAN ISOLATE; ZERO LIVING DESCENDANTS; NOT A HISTORICAL RECORDING)</div>
+  <h3>H_A: Archaic Tyrsenian Articulatory LoRA (is_is 40% + fi_fi 35% + hy_am 25%)</h3>
+  <p class="meta"><strong>Inscription:</strong> Lemnos Stele (IG XII 8, 1, c. 550 BCE — Aegean Tyrsenian Sister Language) | <strong>Length:</strong> 15.39s | <strong>F0:</strong> 166.67 Hz | <strong>Peak:</strong> -4.03 dBFS | <strong>Clipped:</strong> 0</p>
+  <p><strong>Epigraphic Transliteration:</strong> <code>Holaies naphoth ziazi, maraz mav, sialchveis aviz, evistho zeronaiith zivai. Aker tavarzio vanalasial, zeronai morinail. Holaiesi phokiasiale, zivai aviz sialchviz, marazm aviz aomai.</code></p>
+  <p class="meta"><strong>English Gloss &amp; Context:</strong> Of Holaie, grandson of Ziazi, having held the maraz magistracy at age sixty, having lived in Myrina. Aegean Tyrsenian cousin of Etruscan (compare Lemnian aviz sialchviz with Etruscan avils sealchls, &#x27;of sixty years&#x27;). (Lemnos Stele, c. 550 BCE)</p>
+  <p class="meta"><strong>Articulatory Note:</strong> Lemnian is the only well-attested close sister of Etruscan outside Italy; note archaic o/u preservation (zeronaiith, tavarzio) alongside exact cognate morphology (aviz sialchviz, -al, -si).</p>
+  <audio controls preload="none" src="mp3/etr05_lemnos_stele_ha_tyrsenian_sister.mp3"></audio>
+</div><div class="card">
+  <div class="badge syn">ARTICULATORY-TYPOLOGICAL RECONSTRUCTION ONLY (EXTINCT NON-INDO-EUROPEAN TYRSENIAN ISOLATE; ZERO LIVING DESCENDANTS; NOT A HISTORICAL RECORDING)</div>
+  <h3>H_A: Archaic Aspirate &amp; Initial-Stress Articulatory LoRA (is_is 40% + fi_fi 35% + hy_am 25%)</h3>
+  <p class="meta"><strong>Inscription:</strong> Etruscan Pantheon &amp; Syncopated Greek Mythic Names (Bronze Mirrors, c. 450-250 BCE) | <strong>Length:</strong> 11.945s | <strong>F0:</strong> 192.31 Hz | <strong>Peak:</strong> -8.34 dBFS | <strong>Clipped:</strong> 0</p>
+  <p><strong>Epigraphic Transliteration:</strong> <code>Tinia, Uni, Menrva, Turan, Nethuns, Fufluns, Sethlans. Aplu, Hercle, Achle, Menle, Elcsntre, Catmite, Clutmsta, Uthuze.</code></p>
+  <p class="meta"><strong>English Gloss &amp; Context:</strong> Core Etruscan deities (Tinia, Uni, Menrva, Turan, Nethuns, Fufluns, Sethlans) followed by Greek mythic names compressed by Etruscan initial stress and 4-vowel phonology: Apollon -&gt; Aplu, Herakles -&gt; Hercle, Achilleus -&gt; Achle, Menelawos -&gt; Menle, Alexandros -&gt; Elcsntre, Ganymedes -&gt; Catmite, Klytaimestra -&gt; Clutmsta, Odysseus -&gt; Uthuze.</p>
+  <p class="meta"><strong>Articulatory Note:</strong> Directly demonstrates how Etruscan 4-vowel phonology and heavy initial stress compressed familiar Greek names (Apollon -&gt; Aplu, Alexandros -&gt; Elcsntre, Odysseus -&gt; Uthuze).</p>
+  <audio controls preload="none" src="mp3/etr06_greek_loan_syncope_showcase_ha.mp3"></audio>
+</div><div class="card">
+  <div class="badge ctrl">STOCK ITALIAN TTS NEGATIVE CONTROL</div>
+  <h3>Baseline Control: Stock Qwen3-TTS (lora_scale=0.0, language=Italian) reading Pyrgi Etruscan</h3>
+  <p class="meta"><strong>Inscription:</strong> Pyrgi Gold Tablet A (Negative Control: Naive Italianization Trap) | <strong>Length:</strong> 19.25s | <strong>F0:</strong> 169.49 Hz | <strong>Peak:</strong> -3.51 dBFS | <strong>Clipped:</strong> 0</p>
+  <p><strong>Epigraphic Transliteration:</strong> <code>Ita tmia icac heramasva vatieche Unial-Astres themiasa mech thuta. Thefariei Velianas sal cluvenias turuce. Nac ci avil churvar, tesiameitale, ilacve alsase. Itanim heramve, avil eniaca pulumchva.</code></p>
+  <p class="meta"><strong>English Gloss &amp; Context:</strong> This temple and these sacred places have been dedicated to Uni-Astarte, built by the people. Thefarie Velianas gave them as a votive offering of the sanctuary. After three years... in the sacred festival month... And thus within the sanctuary, may the years be as many as the stars. (Pyrgi Gold Tablet A, c. 500 BCE)</p>
+  <p class="meta"><strong>Articulatory Note:</strong> Control exposing what naive modern Italian TTS gets wrong on non-Indo-European Etruscan: softening/voicing stops and applying Romance penultimate stress.</p>
+  <audio controls preload="none" src="mp3/etr07_stock_italian_trap_control.mp3"></audio>
+</div>
+</body></html>

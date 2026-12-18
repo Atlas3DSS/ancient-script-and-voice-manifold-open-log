@@ -1,0 +1,517 @@
+{
+  "certifies_zero_unknowns": false,
+  "corpora_o_vowel_rates": {
+    "etruscan_archaic": 0.0,
+    "etruscan_late": 0.0,
+    "greek_archaic": 0.09983,
+    "latin_archaic": 0.08707,
+    "lemnian": 0.08553,
+    "umbrian": 0.0
+  },
+  "created_utc": "2026-12-18T18:28:27Z",
+  "elapsed_s": 9.225,
+  "exp1a_blind_etruscan_morphology": {
+    "blind_alternating_stem_count": 22,
+    "inter_class_cosine_mean": 0.14727,
+    "intra_class_cosine_mean": 0.25007,
+    "n_active_sublexical_features": 830,
+    "n_permutations": 1000,
+    "n_posthoc_labeled_words": 114,
+    "n_unique_words": 241,
+    "null_margin_mean": 1e-05,
+    "null_margin_std": 0.01038,
+    "observed_margin": 0.10281,
+    "p_value": 0.001,
+    "posthoc_class_counts": {
+      "enclitic_or_loc": 17,
+      "genitive": 69,
+      "pertinentive_dative": 9,
+      "plural_nominal": 6,
+      "verbal_past": 13
+    },
+    "sample_alternating_stems": [
+      {
+        "stem": "thu",
+        "suffixes": [
+          "kte",
+          "nem",
+          "ta",
+          "vas"
+        ]
+      },
+      {
+        "stem": "tur",
+        "suffixes": [
+          "an",
+          "ke",
+          "uke"
+        ]
+      },
+      {
+        "stem": "afun",
+        "suffixes": [
+          "as",
+          "esh"
+        ]
+      },
+      {
+        "stem": "avi",
+        "suffixes": [
+          "le",
+          "les"
+        ]
+      },
+      {
+        "stem": "est",
+        "suffixes": [
+          "ak",
+          "la"
+        ]
+      },
+      {
+        "stem": "fle",
+        "suffixes": [
+          "re",
+          "res"
+        ]
+      },
+      {
+        "stem": "kilt",
+        "suffixes": [
+          "hl",
+          "hsh"
+        ]
+      },
+      {
+        "stem": "klen",
+        "suffixes": [
+          "shi",
+          "ths"
+        ]
+      },
+      {
+        "stem": "lar",
+        "suffixes": [
+          "an",
+          "is"
+        ]
+      },
+      {
+        "stem": "laris",
+        "suffixes": [
+          "al",
+          "als"
+        ]
+      },
+      {
+        "stem": "lart",
+        "suffixes": [
+          "hal",
+          "hia"
+        ]
+      },
+      {
+        "stem": "larth",
+        "suffixes": [
+          "al",
+          "ia"
+        ]
+      },
+      {
+        "stem": "mar",
+        "suffixes": [
+          "ihs",
+          "vas"
+        ]
+      },
+      {
+        "stem": "nethu",
+        "suffixes": [
+          "ns",
+          "nsl"
+        ]
+      },
+      {
+        "stem": "spur",
+        "suffixes": [
+          "al",
+          "eri"
+        ]
+      }
+    ],
+    "svd_top8_singular_values": [
+      2.8777,
+      2.3556,
+      2.1543,
+      2.1178,
+      2.0391,
+      2.0321,
+      2.004,
+      1.9645
+    ],
+    "verdict": "PASS_BLIND_MORPHOLOGY_RECOVERED",
+    "z_score": 9.902
+  },
+  "exp1b_archaic_vs_late_syncope": {
+    "archaic_summary": {
+      "frac_cluster_ge3": 0.0818,
+      "mean_max_consonant_cluster": 1.6091,
+      "mean_word_vowel_ratio": 0.46555,
+      "n_chars": 701,
+      "n_tokens": 110,
+      "vowel_ratio": 0.4622
+    },
+    "consonant_cluster_rise_archaic_to_late": 0.5039,
+    "consonant_cluster_rise_p_value": 0.001,
+    "etruscan_letter_o_rate": 0.0,
+    "late_summary": {
+      "frac_cluster_ge3": 0.322,
+      "mean_max_consonant_cluster": 2.113,
+      "mean_word_vowel_ratio": 0.36386,
+      "n_chars": 1069,
+      "n_tokens": 177,
+      "vowel_ratio": 0.35267
+    },
+    "verdict": "PASS_HISTORICAL_SYNCOPE_MEASURED",
+    "vowel_ratio_drop_archaic_to_late": 0.10169,
+    "vowel_ratio_drop_p_value": 0.001
+  },
+  "exp1c_tyrsenian_vs_ie_controls": {
+    "modes": {
+      "all_sublexical": {
+        "lemnian_ranked_neighbors": [
+          {
+            "corpus": "etruscan_archaic",
+            "cosine": 0.35083
+          },
+          {
+            "corpus": "greek_archaic",
+            "cosine": 0.34817
+          },
+          {
+            "corpus": "etruscan_late",
+            "cosine": 0.32385
+          },
+          {
+            "corpus": "latin_archaic",
+            "cosine": 0.26791
+          },
+          {
+            "corpus": "umbrian",
+            "cosine": 0.21502
+          }
+        ],
+        "lemnian_to_etruscan_mean": 0.33734,
+        "lemnian_to_ie_controls_mean": 0.27703,
+        "null_margin_mean": 0.00535,
+        "p_value": 0.00899,
+        "similarity_matrix": {
+          "etruscan_archaic": {
+            "etruscan_archaic": 1.0,
+            "etruscan_late": 0.61145,
+            "greek_archaic": 0.441,
+            "latin_archaic": 0.37174,
+            "lemnian": 0.35083,
+            "umbrian": 0.4034
+          },
+          "etruscan_late": {
+            "etruscan_archaic": 0.61145,
+            "etruscan_late": 1.0,
+            "greek_archaic": 0.43716,
+            "latin_archaic": 0.40094,
+            "lemnian": 0.32385,
+            "umbrian": 0.42328
+          },
+          "greek_archaic": {
+            "etruscan_archaic": 0.441,
+            "etruscan_late": 0.43716,
+            "greek_archaic": 1.0,
+            "latin_archaic": 0.47238,
+            "lemnian": 0.34817,
+            "umbrian": 0.28618
+          },
+          "latin_archaic": {
+            "etruscan_archaic": 0.37174,
+            "etruscan_late": 0.40094,
+            "greek_archaic": 0.47238,
+            "latin_archaic": 1.0,
+            "lemnian": 0.26791,
+            "umbrian": 0.35846
+          },
+          "lemnian": {
+            "etruscan_archaic": 0.35083,
+            "etruscan_late": 0.32385,
+            "greek_archaic": 0.34817,
+            "latin_archaic": 0.26791,
+            "lemnian": 1.0,
+            "umbrian": 0.21502
+          },
+          "umbrian": {
+            "etruscan_archaic": 0.4034,
+            "etruscan_late": 0.42328,
+            "greek_archaic": 0.28618,
+            "latin_archaic": 0.35846,
+            "lemnian": 0.21502,
+            "umbrian": 1.0
+          }
+        },
+        "top1_is_etruscan": true,
+        "tyrsenian_over_ie_margin": 0.06031
+      },
+      "char_23": {
+        "lemnian_ranked_neighbors": [
+          {
+            "corpus": "etruscan_archaic",
+            "cosine": 0.42371
+          },
+          {
+            "corpus": "greek_archaic",
+            "cosine": 0.37536
+          },
+          {
+            "corpus": "etruscan_late",
+            "cosine": 0.36627
+          },
+          {
+            "corpus": "latin_archaic",
+            "cosine": 0.2986
+          },
+          {
+            "corpus": "umbrian",
+            "cosine": 0.26132
+          }
+        ],
+        "lemnian_to_etruscan_mean": 0.39499,
+        "lemnian_to_ie_controls_mean": 0.31176,
+        "null_margin_mean": 0.00518,
+        "p_value": 0.001,
+        "similarity_matrix": {
+          "etruscan_archaic": {
+            "etruscan_archaic": 1.0,
+            "etruscan_late": 0.66195,
+            "greek_archaic": 0.47867,
+            "latin_archaic": 0.3978,
+            "lemnian": 0.42371,
+            "umbrian": 0.44484
+          },
+          "etruscan_late": {
+            "etruscan_archaic": 0.66195,
+            "etruscan_late": 1.0,
+            "greek_archaic": 0.47887,
+            "latin_archaic": 0.4268,
+            "lemnian": 0.36627,
+            "umbrian": 0.4854
+          },
+          "greek_archaic": {
+            "etruscan_archaic": 0.47867,
+            "etruscan_late": 0.47887,
+            "greek_archaic": 1.0,
+            "latin_archaic": 0.51926,
+            "lemnian": 0.37536,
+            "umbrian": 0.3384
+          },
+          "latin_archaic": {
+            "etruscan_archaic": 0.3978,
+            "etruscan_late": 0.4268,
+            "greek_archaic": 0.51926,
+            "latin_archaic": 1.0,
+            "lemnian": 0.2986,
+            "umbrian": 0.43198
+          },
+          "lemnian": {
+            "etruscan_archaic": 0.42371,
+            "etruscan_late": 0.36627,
+            "greek_archaic": 0.37536,
+            "latin_archaic": 0.2986,
+            "lemnian": 1.0,
+            "umbrian": 0.26132
+          },
+          "umbrian": {
+            "etruscan_archaic": 0.44484,
+            "etruscan_late": 0.4854,
+            "greek_archaic": 0.3384,
+            "latin_archaic": 0.43198,
+            "lemnian": 0.26132,
+            "umbrian": 1.0
+          }
+        },
+        "top1_is_etruscan": true,
+        "tyrsenian_over_ie_margin": 0.08323
+      },
+      "final_suffix": {
+        "lemnian_ranked_neighbors": [
+          {
+            "corpus": "greek_archaic",
+            "cosine": 0.29693
+          },
+          {
+            "corpus": "etruscan_late",
+            "cosine": 0.22531
+          },
+          {
+            "corpus": "latin_archaic",
+            "cosine": 0.20968
+          },
+          {
+            "corpus": "etruscan_archaic",
+            "cosine": 0.20152
+          },
+          {
+            "corpus": "umbrian",
+            "cosine": 0.13017
+          }
+        ],
+        "lemnian_to_etruscan_mean": 0.21342,
+        "lemnian_to_ie_controls_mean": 0.21226,
+        "null_margin_mean": 0.00595,
+        "p_value": 0.55445,
+        "similarity_matrix": {
+          "etruscan_archaic": {
+            "etruscan_archaic": 1.0,
+            "etruscan_late": 0.50383,
+            "greek_archaic": 0.37255,
+            "latin_archaic": 0.32462,
+            "lemnian": 0.20152,
+            "umbrian": 0.33162
+          },
+          "etruscan_late": {
+            "etruscan_archaic": 0.50383,
+            "etruscan_late": 1.0,
+            "greek_archaic": 0.35545,
+            "latin_archaic": 0.35203,
+            "lemnian": 0.22531,
+            "umbrian": 0.306
+          },
+          "greek_archaic": {
+            "etruscan_archaic": 0.37255,
+            "etruscan_late": 0.35545,
+            "greek_archaic": 1.0,
+            "latin_archaic": 0.39151,
+            "lemnian": 0.29693,
+            "umbrian": 0.1994
+          },
+          "latin_archaic": {
+            "etruscan_archaic": 0.32462,
+            "etruscan_late": 0.35203,
+            "greek_archaic": 0.39151,
+            "latin_archaic": 1.0,
+            "lemnian": 0.20968,
+            "umbrian": 0.23656
+          },
+          "lemnian": {
+            "etruscan_archaic": 0.20152,
+            "etruscan_late": 0.22531,
+            "greek_archaic": 0.29693,
+            "latin_archaic": 0.20968,
+            "lemnian": 1.0,
+            "umbrian": 0.13017
+          },
+          "umbrian": {
+            "etruscan_archaic": 0.33162,
+            "etruscan_late": 0.306,
+            "greek_archaic": 0.1994,
+            "latin_archaic": 0.23656,
+            "lemnian": 0.13017,
+            "umbrian": 1.0
+          }
+        },
+        "top1_is_etruscan": false,
+        "tyrsenian_over_ie_margin": 0.00116
+      },
+      "vowel_profile": {
+        "lemnian_ranked_neighbors": [
+          {
+            "corpus": "greek_archaic",
+            "cosine": 0.91239
+          },
+          {
+            "corpus": "etruscan_archaic",
+            "cosine": 0.87781
+          },
+          {
+            "corpus": "latin_archaic",
+            "cosine": 0.81637
+          },
+          {
+            "corpus": "etruscan_late",
+            "cosine": 0.79568
+          },
+          {
+            "corpus": "umbrian",
+            "cosine": 0.62126
+          }
+        ],
+        "lemnian_to_etruscan_mean": 0.83675,
+        "lemnian_to_ie_controls_mean": 0.78334,
+        "null_margin_mean": 0.0005,
+        "p_value": 0.02597,
+        "similarity_matrix": {
+          "etruscan_archaic": {
+            "etruscan_archaic": 1.0,
+            "etruscan_late": 0.97599,
+            "greek_archaic": 0.86347,
+            "latin_archaic": 0.85434,
+            "lemnian": 0.87781,
+            "umbrian": 0.8539
+          },
+          "etruscan_late": {
+            "etruscan_archaic": 0.97599,
+            "etruscan_late": 1.0,
+            "greek_archaic": 0.86832,
+            "latin_archaic": 0.88647,
+            "lemnian": 0.79568,
+            "umbrian": 0.924
+          },
+          "greek_archaic": {
+            "etruscan_archaic": 0.86347,
+            "etruscan_late": 0.86832,
+            "greek_archaic": 1.0,
+            "latin_archaic": 0.92439,
+            "lemnian": 0.91239,
+            "umbrian": 0.75229
+          },
+          "latin_archaic": {
+            "etruscan_archaic": 0.85434,
+            "etruscan_late": 0.88647,
+            "greek_archaic": 0.92439,
+            "latin_archaic": 1.0,
+            "lemnian": 0.81637,
+            "umbrian": 0.9044
+          },
+          "lemnian": {
+            "etruscan_archaic": 0.87781,
+            "etruscan_late": 0.79568,
+            "greek_archaic": 0.91239,
+            "latin_archaic": 0.81637,
+            "lemnian": 1.0,
+            "umbrian": 0.62126
+          },
+          "umbrian": {
+            "etruscan_archaic": 0.8539,
+            "etruscan_late": 0.924,
+            "greek_archaic": 0.75229,
+            "latin_archaic": 0.9044,
+            "lemnian": 0.62126,
+            "umbrian": 1.0
+          }
+        },
+        "top1_is_etruscan": false,
+        "tyrsenian_over_ie_margin": 0.05341
+      }
+    },
+    "token_counts": {
+      "etruscan_archaic": 110,
+      "etruscan_late": 177,
+      "greek_archaic": 108,
+      "latin_archaic": 131,
+      "lemnian": 45,
+      "umbrian": 120
+    }
+  },
+  "honesty_boundary": {
+    "family_status": "EXTINCT_NON_INDO_EUROPEAN_TYRSENIAN_FAMILY",
+    "script_status": "PHONETICALLY_READABLE_EUBOEAN_GREEK_ALPHABET_~95PCT_PHONOLOGY_KNOWN",
+    "statement": "Sublexical character/morpheme manifolds verify grammatical suffix structure, Archaic-to-Late syncope, and Etruscan-Lemnian affinity against Indo-European controls, but cannot supply lexical translation without bilingual anchors (Pyrgi Tablets) or recover living speech."
+  },
+  "schema_version": "track27_etruscan_sublexical_text_manifold_v1"
+}
