@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Track 08: Old English (Englisc, c. 650-1066 CE) Open Acoustic Verification Kit</title>
+<style>
+  body { font-family:system-ui,-apple-system,sans-serif; background:#0d1117; color:#e6edf3; max-width:960px; margin:0 auto; padding:24px 18px 60px; line-height:1.55; }
+  .banner { background:#2b2110; border-left:4px solid #d29922; padding:14px 16px; border-radius:6px; color:#f0d890; margin-bottom:18px; }
+  .card { background:#161b22; border:1px solid #30363d; border-radius:8px; padding:16px; margin-bottom:14px; }
+  .badge { display:inline-block; font-size:0.76rem; font-weight:700; padding:3px 8px; border-radius:4px; margin-bottom:8px; }
+  .badge.synth { background:#4a3310; color:#f5c26b; }
+  .badge.live { background:#173222; color:#56d364; }
+  table { width:100%; border-collapse:collapse; margin-bottom:18px; background:#161b22; }
+  th, td { border:1px solid #30363d; padding:8px 10px; text-align:left; font-size:0.88rem; }
+  th { background:#1f242c; }
+  .orig, .gloss { margin:6px 0; }
+  .note, .meta { font-size:0.85rem; color:#9da7b3; }
+  audio { width:100%; margin-top:8px; }
+  a { color:#58a6ff; }
+</style></head><body>
+  <p><a href="../index.html">&larr; Back to Ancient Script &amp; Voice Open Logbook</a></p>
+  <h1>Track 08: Old English (Englisc, c. 650 to 1066 CE) &amp; 1,300-Year Sound-Shift Bridge</h1>
+  <div class="banner"><strong>SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)</strong><br>
+  Old English has extensive surviving writing (<em>Caedmon's Hymn</em>, <em>Beowulf</em>, West Saxon Gospels) but zero historical audio recordings. Every historical clip below is an explicit, falsifiable acoustic hypothesis synthesized via a portable 2.598 MB regularized Old-Germanic dual-stream LoRA (Icelandic <code>is_is</code> + Dutch <code>nl_nl</code>, 18 clips, <code>language=Auto</code>, 10.97s train) so pre-Great-Vowel-Shift pure monophthongs, rolled /r/, dental fricatives, and velar [x] are not overwritten by modern English vowel drift.</div>
+
+  <h2>Stage 1: Held-Out Living Germanic Sister Calibration (7/7 improved, mean +5.84 deg)</h2>
+  <table><tr><th>Held-Out Living Sister</th><th>Sister Barycenter Dist</th><th>Out-Family Dist</th><th>Improvement</th></tr><tr><td>is_is</td><td>12.018 deg</td><td>19.684 deg</td><td><strong>+7.67 deg</strong></td></tr><tr><td>nl_nl</td><td>11.883 deg</td><td>18.096 deg</td><td><strong>+6.21 deg</strong></td></tr><tr><td>de_de</td><td>7.466 deg</td><td>16.643 deg</td><td><strong>+9.18 deg</strong></td></tr><tr><td>en_us</td><td>12.437 deg</td><td>16.625 deg</td><td><strong>+4.19 deg</strong></td></tr><tr><td>da_dk</td><td>10.527 deg</td><td>18.378 deg</td><td><strong>+7.85 deg</strong></td></tr><tr><td>nb_no</td><td>14.741 deg</td><td>16.021 deg</td><td><strong>+1.28 deg</strong></td></tr><tr><td>sv_se</td><td>12.436 deg</td><td>16.912 deg</td><td><strong>+4.48 deg</strong></td></tr></table>
+
+  <h2>Stage 2: Competing Old English, Middle English, and Modern English Clips</h2>
+  <div class="card"><div class="badge synth">SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)</div>
+  <h3>Caedmon&#x27;s Hymn (c. 658-680 CE, Early Northumbrian Old English)</h3>
+  <p><strong>H_A: Early Northumbrian Coastal Old Germanic (is_is + nl_nl anchor, pure monophthongs, velar [x])</strong></p>
+  <p class="orig">Original text: <code>Nu scylun hergan hefaenricaes uard, metudaes maecti end his modgidanc, uerc uuldurfadur, sue he uundra gihuaes, eci dryctin, or astelidae.</code></p>
+  <p class="gloss">Gloss: <em>Now must we praise the guardian of the heavenly kingdom, the might of the Creator and his mind-thought, the work of the glory-father, as he, eternal Lord, established the beginning of every wonder.</em></p>
+  <p class="note">Moore Manuscript (c. 737 CE, public domain). Exact front-rounded quality of &lt;y&gt; in scylun/dryctin and palatalization stage of Northumbrian &lt;c/g&gt; before front vowels remain actively debated.</p>
+  <p class="meta">Dur: 10.85s | F0: 116.28 Hz | F1/F2: 364.2/1431.2 Hz | Peak: -3.53 dBFS | Clipped: 0</p>
+  <audio controls preload="none" src="mp3/oe01_caedmon_northumbrian_ha.mp3"></audio>
+</div><div class="card"><div class="badge synth">SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)</div>
+  <h3>Beowulf (lines 1-5, West Saxon MS c. 1000 CE)</h3>
+  <p><strong>H_A: Classical West Saxon (Fulk/Klaeber monophthongs, voiceless hw-, trilled r, is_is + nl_nl + de_de)</strong></p>
+  <p class="orig">Original text: <code>Hwaet! We Gar-Dena in geardagum, theodcyninga, thrym gefrunon, hu tha aethelingas ellen fremedon.</code></p>
+  <p class="gloss">Gloss: <em>Listen! We have heard of the glory of the Spear-Danes in days of yore, of the folk-kings, how those princes performed deeds of valor.</em></p>
+  <p class="note">Nowell Codex (British Library Cotton Vitellius A XV, public domain). Exact diphthongs &lt;ea/eo&gt; (short vs long height-harmonic glides) and rhythmic harp/caesura timing are not recoverable from orthography alone.</p>
+  <p class="meta">Dur: 8.1s | F0: 106.38 Hz | F1/F2: 368.7/1259.1 Hz | Peak: -3.71 dBFS | Clipped: 0</p>
+  <audio controls preload="none" src="mp3/oe02_beowulf_west_saxon_ha.mp3"></audio>
+</div><div class="card"><div class="badge synth">SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)</div>
+  <h3>Beowulf (lines 1-5, West Saxon MS c. 1000 CE)</h3>
+  <p><strong>H_B: Danelaw / North-Germanic Contact Shift (is_is + nb_no + da_dk anchor)</strong></p>
+  <p class="orig">Original text: <code>Hwaet! We Gar-Dena in geardagum, theodcyninga, thrym gefrunon, hu tha aethelingas ellen fremedon.</code></p>
+  <p class="gloss">Gloss: <em>Competing acoustic hypothesis contrasting West-Germanic vs Norse-contact vowel and prosody geometry.</em></p>
+  <p class="note">Side-by-side falsification probe: tests whether shifting the living-sister manifold toward Old Norse descendants alters cadence and vowel timbre noticeably.</p>
+  <p class="meta">Dur: 8.395s | F0: 125.0 Hz | F1/F2: 396.1/1298.6 Hz | Peak: -3.59 dBFS | Clipped: 0</p>
+  <audio controls preload="none" src="mp3/oe03_beowulf_danelaw_hb.mp3"></audio>
+</div><div class="card"><div class="badge synth">SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)</div>
+  <h3>Faeder ure (West Saxon Gospels, c. 990 CE)</h3>
+  <p><strong>H_A: Late West Saxon Prose (is_is + nl_nl anchor, un-shifted long u:/i:/a:)</strong></p>
+  <p class="orig">Original text: <code>Faeder ure, thu the eart on heofonum, si thin nama gehalgod. Tobecume thin rice. Gewurthe thin willa on eorthan swa swa on heofonum.</code></p>
+  <p class="gloss">Gloss: <em>Our Father, who art in heaven, hallowed be thy name. Thy kingdom come. Thy will be done on earth as in heaven.</em></p>
+  <p class="note">Public domain West Saxon Gospels (c. 990 CE). Familiar semantic frame allows any modern English speaker to hear pre-Norman grammar and pre-Great-Vowel-Shift vowels directly.</p>
+  <p class="meta">Dur: 10.115s | F0: 97.56 Hz | F1/F2: 436.1/1277.5 Hz | Peak: -3.52 dBFS | Clipped: 0</p>
+  <audio controls preload="none" src="mp3/oe04_faeder_ure_west_saxon.mp3"></audio>
+</div><div class="card"><div class="badge synth">SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)</div>
+  <h3>Middle English Sound-Shift Bridge: Chaucer, General Prologue (lines 1-4, c. 1387 CE)</h3>
+  <p><strong>Middle English Pre-Great-Vowel-Shift Reading (en_us + nl_nl + is_is bridge, final -e sounded)</strong></p>
+  <p class="orig">Original text: <code>Whan that Aprille with his shoures soote, the droghte of March hath perced to the roote, and bathed every veyne in swich licour, of which vertu engendred is the flour.</code></p>
+  <p class="gloss">Gloss: <em>When April with its sweet showers has pierced the drought of March to the root, and bathed every vein in such moisture, from whose power the flower is engendered.</em></p>
+  <p class="note">Bridges Old English (c. 1000) and Modern English: pre-Great-Vowel-Shift continental long vowels (shuures, roote, fluur) and pronounced velar &lt;gh&gt; in druchte.</p>
+  <p class="meta">Dur: 10.355s | F0: 128.21 Hz | F1/F2: 363.3/1507.9 Hz | Peak: -4.25 dBFS | Clipped: 0</p>
+  <audio controls preload="none" src="mp3/oe05_chaucer_middle_english_bridge.mp3"></audio>
+</div><div class="card"><div class="badge live">MODERN ENGLISH LIVING CONTROL</div>
+  <h3>Modern English Control (Post-Great-Vowel-Shift Comparison)</h3>
+  <p><strong>Living Modern English Control (en_us anchor, lora_scale=0.0)</strong></p>
+  <p class="orig">Original text: <code>Listen! We have heard of the glory of the Spear-Danes in days of yore, of the folk-kings, how those princes performed deeds of valor.</code></p>
+  <p class="gloss">Gloss: <em>Modern English baseline for direct ear comparison against Old English Beowulf and Middle English Chaucer.</em></p>
+  <p class="note">Living modern baseline.</p>
+  <p class="meta">Dur: 7.995s | F0: 144.93 Hz | F1/F2: 450.4/1597.0 Hz | Peak: -10.22 dBFS | Clipped: 0</p>
+  <audio controls preload="none" src="mp3/oe06_modern_english_control.mp3"></audio>
+</div>
+</body></html>

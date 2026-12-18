@@ -1,0 +1,293 @@
+{
+  "certifies_zero_unknowns": false,
+  "clips": [
+    {
+      "audio_qa": {
+        "clipped_fraction": 0.0,
+        "clipped_samples": 0,
+        "dc_offset": -3.3e-05,
+        "duration_s": 10.85,
+        "estimated_snr_db": 29.97,
+        "peak_dbfs": -3.53,
+        "peak_linear": 0.66574,
+        "rms_dbfs": -21.74
+      },
+      "duration_s": 10.85,
+      "english_gloss": "Now must we praise the guardian of the heavenly kingdom, the might of the Creator and his mind-thought, the work of the glory-father, as he, eternal Lord, established the beginning of every wonder.",
+      "f0_median_hz": 116.28,
+      "f1_median_hz": 364.2,
+      "f2_median_hz": 1431.2,
+      "hypothesis": "H_A: Early Northumbrian Coastal Old Germanic (is_is + nl_nl anchor, pure monophthongs, velar [x])",
+      "id": "oe01_caedmon_northumbrian_ha",
+      "is_historical_synthetic": true,
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "mp3": "mp3/oe01_caedmon_northumbrian_ha.mp3",
+      "mp3_sha256": "5748aae2eabf6076f918ba03ff454c62f0946ba86e6170e9a422d7e16c71474f",
+      "original_text": "Nu scylun hergan hefaenricaes uard, metudaes maecti end his modgidanc, uerc uuldurfadur, sue he uundra gihuaes, eci dryctin, or astelidae.",
+      "passage": "Caedmon's Hymn (c. 658-680 CE, Early Northumbrian Old English)",
+      "spoken_text": "Nuu skulun hergan hevenriikes ward, metudes machti end his moodgidank, werk wuldurfadur, swee hee wundra gihwes, eechi druchtin, oor astelide.",
+      "uncertainty_note": "Moore Manuscript (c. 737 CE, public domain). Exact front-rounded quality of <y> in scylun/dryctin and palatalization stage of Northumbrian <c/g> before front vowels remain actively debated.",
+      "wav": "wav/oe01_caedmon_northumbrian_ha.wav",
+      "wav_sha256": "65cf8be05cae6dea6d9e47d3e1107f32537e111eeac97041ff7ceb8f041f7fba"
+    },
+    {
+      "audio_qa": {
+        "clipped_fraction": 0.0,
+        "clipped_samples": 0,
+        "dc_offset": -3.4e-05,
+        "duration_s": 8.1,
+        "estimated_snr_db": 39.8,
+        "peak_dbfs": -3.71,
+        "peak_linear": 0.65275,
+        "rms_dbfs": -21.7
+      },
+      "duration_s": 8.1,
+      "english_gloss": "Listen! We have heard of the glory of the Spear-Danes in days of yore, of the folk-kings, how those princes performed deeds of valor.",
+      "f0_median_hz": 106.38,
+      "f1_median_hz": 368.7,
+      "f2_median_hz": 1259.1,
+      "hypothesis": "H_A: Classical West Saxon (Fulk/Klaeber monophthongs, voiceless hw-, trilled r, is_is + nl_nl + de_de)",
+      "id": "oe02_beowulf_west_saxon_ha",
+      "is_historical_synthetic": true,
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "mp3": "mp3/oe02_beowulf_west_saxon_ha.mp3",
+      "mp3_sha256": "591aa1d9f1dc1aa0943bac41646b50df8a19e1fd714b2104a3b52756c94aaacc",
+      "original_text": "Hwaet! We Gar-Dena in geardagum, theodcyninga, thrym gefrunon, hu tha aethelingas ellen fremedon.",
+      "passage": "Beowulf (lines 1-5, West Saxon MS c. 1000 CE)",
+      "spoken_text": "Hwat! Wee Gaar-Dena in yaardagum, theodkuninga, thrum yefruunon, huu thaa athelingas ellen fremedon.",
+      "uncertainty_note": "Nowell Codex (British Library Cotton Vitellius A XV, public domain). Exact diphthongs <ea/eo> (short vs long height-harmonic glides) and rhythmic harp/caesura timing are not recoverable from orthography alone.",
+      "wav": "wav/oe02_beowulf_west_saxon_ha.wav",
+      "wav_sha256": "acf9ddb88a40a4480b0611b7faaae713b0ca3fa88726e0e0b99f167dc63cc6ef"
+    },
+    {
+      "audio_qa": {
+        "clipped_fraction": 0.0,
+        "clipped_samples": 0,
+        "dc_offset": -3.2e-05,
+        "duration_s": 8.395,
+        "estimated_snr_db": 43.87,
+        "peak_dbfs": -3.59,
+        "peak_linear": 0.66165,
+        "rms_dbfs": -21.8
+      },
+      "duration_s": 8.395,
+      "english_gloss": "Competing acoustic hypothesis contrasting West-Germanic vs Norse-contact vowel and prosody geometry.",
+      "f0_median_hz": 125.0,
+      "f1_median_hz": 396.1,
+      "f2_median_hz": 1298.6,
+      "hypothesis": "H_B: Danelaw / North-Germanic Contact Shift (is_is + nb_no + da_dk anchor)",
+      "id": "oe03_beowulf_danelaw_hb",
+      "is_historical_synthetic": true,
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "mp3": "mp3/oe03_beowulf_danelaw_hb.mp3",
+      "mp3_sha256": "1d8b9146652a3d180aaf0c5e4f64ca195782ee45f059061a0250b615ed18e661",
+      "original_text": "Hwaet! We Gar-Dena in geardagum, theodcyninga, thrym gefrunon, hu tha aethelingas ellen fremedon.",
+      "passage": "Beowulf (lines 1-5, West Saxon MS c. 1000 CE)",
+      "spoken_text": "Hwat! Wee Gaar-Dena in yaardagum, theodkuninga, thrum yefruunon, huu thaa athelingas ellen fremedon.",
+      "uncertainty_note": "Side-by-side falsification probe: tests whether shifting the living-sister manifold toward Old Norse descendants alters cadence and vowel timbre noticeably.",
+      "wav": "wav/oe03_beowulf_danelaw_hb.wav",
+      "wav_sha256": "e4ea4031d7fcbacb5c9ef8e301c0b20de675c2fc016b939ec1a2d983ef608025"
+    },
+    {
+      "audio_qa": {
+        "clipped_fraction": 0.0,
+        "clipped_samples": 0,
+        "dc_offset": -6.3e-05,
+        "duration_s": 10.115,
+        "estimated_snr_db": 33.7,
+        "peak_dbfs": -3.52,
+        "peak_linear": 0.66669,
+        "rms_dbfs": -21.54
+      },
+      "duration_s": 10.115,
+      "english_gloss": "Our Father, who art in heaven, hallowed be thy name. Thy kingdom come. Thy will be done on earth as in heaven.",
+      "f0_median_hz": 97.56,
+      "f1_median_hz": 436.1,
+      "f2_median_hz": 1277.5,
+      "hypothesis": "H_A: Late West Saxon Prose (is_is + nl_nl anchor, un-shifted long u:/i:/a:)",
+      "id": "oe04_faeder_ure_west_saxon",
+      "is_historical_synthetic": true,
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "mp3": "mp3/oe04_faeder_ure_west_saxon.mp3",
+      "mp3_sha256": "dfa6bac00110102d5365de5aa6c72bd86c85848b618cad7479302ecc934d3229",
+      "original_text": "Faeder ure, thu the eart on heofonum, si thin nama gehalgod. Tobecume thin rice. Gewurthe thin willa on eorthan swa swa on heofonum.",
+      "passage": "Faeder ure (West Saxon Gospels, c. 990 CE)",
+      "spoken_text": "Fader uure, thuu the art on heovonum, sii thiin nama yehalgod. Tobekume thiin riiche. Yewurthe thiin willa on eorthan swaa swaa on heovonum.",
+      "uncertainty_note": "Public domain West Saxon Gospels (c. 990 CE). Familiar semantic frame allows any modern English speaker to hear pre-Norman grammar and pre-Great-Vowel-Shift vowels directly.",
+      "wav": "wav/oe04_faeder_ure_west_saxon.wav",
+      "wav_sha256": "aa9b1c0b61afd7ccecf44118a20ed1d5fe821b7d92962c14c5c5afdfd70e97fa"
+    },
+    {
+      "audio_qa": {
+        "clipped_fraction": 0.0,
+        "clipped_samples": 0,
+        "dc_offset": 1e-06,
+        "duration_s": 10.355,
+        "estimated_snr_db": 27.95,
+        "peak_dbfs": -4.25,
+        "peak_linear": 0.61297,
+        "rms_dbfs": -22.04
+      },
+      "duration_s": 10.355,
+      "english_gloss": "When April with its sweet showers has pierced the drought of March to the root, and bathed every vein in such moisture, from whose power the flower is engendered.",
+      "f0_median_hz": 128.21,
+      "f1_median_hz": 363.3,
+      "f2_median_hz": 1507.9,
+      "hypothesis": "Middle English Pre-Great-Vowel-Shift Reading (en_us + nl_nl + is_is bridge, final -e sounded)",
+      "id": "oe05_chaucer_middle_english_bridge",
+      "is_historical_synthetic": true,
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "mp3": "mp3/oe05_chaucer_middle_english_bridge.mp3",
+      "mp3_sha256": "6d1b40ba711df9bfcc32eadafaac7cf397dfa3e9277cee5c6f4bb8e53158a699",
+      "original_text": "Whan that Aprille with his shoures soote, the droghte of March hath perced to the roote, and bathed every veyne in swich licour, of which vertu engendred is the flour.",
+      "passage": "Middle English Sound-Shift Bridge: Chaucer, General Prologue (lines 1-4, c. 1387 CE)",
+      "spoken_text": "Hwan that Aaprille with his shuures soote, the druchte of March hath persed to the roote, and baathed every veyne in swich likuur, of hwich vertuu enjendred is the fluur.",
+      "uncertainty_note": "Bridges Old English (c. 1000) and Modern English: pre-Great-Vowel-Shift continental long vowels (shuures, roote, fluur) and pronounced velar <gh> in druchte.",
+      "wav": "wav/oe05_chaucer_middle_english_bridge.wav",
+      "wav_sha256": "9d59c0e1792755ea561f9405861ba7946cafc91fd9a4ba85ad6c572245ce5e53"
+    },
+    {
+      "audio_qa": {
+        "clipped_fraction": 0.0,
+        "clipped_samples": 0,
+        "dc_offset": -0.0,
+        "duration_s": 7.995,
+        "estimated_snr_db": 24.75,
+        "peak_dbfs": -10.22,
+        "peak_linear": 0.30818,
+        "rms_dbfs": -26.21
+      },
+      "duration_s": 7.995,
+      "english_gloss": "Modern English baseline for direct ear comparison against Old English Beowulf and Middle English Chaucer.",
+      "f0_median_hz": 144.93,
+      "f1_median_hz": 450.4,
+      "f2_median_hz": 1597.0,
+      "hypothesis": "Living Modern English Control (en_us anchor, lora_scale=0.0)",
+      "id": "oe06_modern_english_control",
+      "is_historical_synthetic": false,
+      "mandatory_label": "LIVING_MODERN_CONTROL",
+      "mp3": "mp3/oe06_modern_english_control.mp3",
+      "mp3_sha256": "41a133237c326135a5fea1723dcb010f9654f7339e30e72c36a391720e66e8b6",
+      "original_text": "Listen! We have heard of the glory of the Spear-Danes in days of yore, of the folk-kings, how those princes performed deeds of valor.",
+      "passage": "Modern English Control (Post-Great-Vowel-Shift Comparison)",
+      "spoken_text": "Listen! We have heard of the glory of the Spear-Danes in days of yore, of the folk-kings, how those princes performed deeds of valor.",
+      "uncertainty_note": "Living modern baseline.",
+      "wav": "wav/oe06_modern_english_control.wav",
+      "wav_sha256": "a1ce3f73e4346d77b3a58a827450cee3356353435e46c7cbffee8efc315e3567"
+    }
+  ],
+  "created_utc": "2026-12-18T09:53:28Z",
+  "elapsed_s": 225.61,
+  "hygiene_flags": [
+    {
+      "config": "en_us",
+      "duration_s": 0.15,
+      "error": "duration_out_of_bounds",
+      "file": "10035998729701048400.wav",
+      "source": "google/fleurs"
+    }
+  ],
+  "living_sister_calibration": {
+    "leave_one_out_tests": [
+      {
+        "barycenter_geodesic_deg": 12.018,
+        "held_out": "is_is",
+        "improved": true,
+        "improvement_deg": 7.666,
+        "out_family_mean_deg": 19.684
+      },
+      {
+        "barycenter_geodesic_deg": 11.883,
+        "held_out": "nl_nl",
+        "improved": true,
+        "improvement_deg": 6.213,
+        "out_family_mean_deg": 18.096
+      },
+      {
+        "barycenter_geodesic_deg": 7.466,
+        "held_out": "de_de",
+        "improved": true,
+        "improvement_deg": 9.177,
+        "out_family_mean_deg": 16.643
+      },
+      {
+        "barycenter_geodesic_deg": 12.437,
+        "held_out": "en_us",
+        "improved": true,
+        "improvement_deg": 4.189,
+        "out_family_mean_deg": 16.625
+      },
+      {
+        "barycenter_geodesic_deg": 10.527,
+        "held_out": "da_dk",
+        "improved": true,
+        "improvement_deg": 7.851,
+        "out_family_mean_deg": 18.378
+      },
+      {
+        "barycenter_geodesic_deg": 14.741,
+        "held_out": "nb_no",
+        "improved": true,
+        "improvement_deg": 1.28,
+        "out_family_mean_deg": 16.021
+      },
+      {
+        "barycenter_geodesic_deg": 12.436,
+        "held_out": "sv_se",
+        "improved": true,
+        "improvement_deg": 4.477,
+        "out_family_mean_deg": 16.912
+      }
+    ],
+    "mean_improvement_deg": 5.836,
+    "n_improved": 7,
+    "n_total": 7
+  },
+  "model_revision": "fd4b254389122332181a7c3db7f27e918eec64e3",
+  "n_clips": 6,
+  "old_germanic_lora_bank": {
+    "alpha": 8.0,
+    "base_model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+    "created_utc": "2026-12-18T09:51:35Z",
+    "emotion_profiles_file": null,
+    "language": "Auto",
+    "lora_file": "voice_lora.safetensors",
+    "lora_sha256": "900472b74524fe01fea9b55559d429d61c7e68accffffc4d1ede063563772f48",
+    "lora_size_mb": 2.598,
+    "lr": 0.0001,
+    "mode": "full_voice_bank",
+    "n_clips": 18,
+    "n_lora_modules": 18,
+    "notice": "Open Voice Bank is free Apache-2.0 open-source software provided AS IS without warranty of any kind. It is not a medical device and makes no clinical, diagnostic, or therapeutic promises.",
+    "ovb_version": "0.1.0",
+    "pronunciation_rules_file": null,
+    "rank": 8,
+    "reference_clip_id": "clip_0017",
+    "reference_text": "Dokter Moll denkt dat sommige pati\u00ebnten de ziekte hebben opgelopen in het ziekenhuis, waaronder ook twee zorgmedewerkers uit het ziekenhuis.",
+    "schema_version": "open_voice_bank_v1",
+    "speaker_anchor_diag": {
+      "max_kept_deg": 13.171,
+      "mean_spread_deg": 11.153,
+      "n_input": 18,
+      "n_kept": 16,
+      "trimmed_indices": [
+        2,
+        11
+      ]
+    },
+    "speaker_anchor_file": "speaker_anchor.npy",
+    "speaker_anchor_sha256": "8c3e63227147377193ceb81eb09b98a7cbf585fb8195f1fc13d773ee99493fec",
+    "steps": 50,
+    "training_metrics": {
+      "elapsed_s": 10.97,
+      "loss_c0_end": 2.1386,
+      "loss_c0_start": 1.9194,
+      "loss_sub15_end": 10.3787,
+      "loss_sub15_start": 11.3144,
+      "loss_total_end": 7.3279,
+      "loss_total_start": 7.5766
+    },
+    "voice_name": "old_germanic_is_nl_anchor_v1"
+  },
+  "schema_version": "track08_old_english_sound_shift_v1"
+}
