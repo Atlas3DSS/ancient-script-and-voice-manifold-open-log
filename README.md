@@ -5,8 +5,7 @@
 
 ---
 
-## Plain Overview (Freakizoid)
-
+## Plain Overview 
 This repository tests two open questions using transparent, reproducible geometric projection tools:
 
 1. **Ancient Voice Hypothesis Clouds (`SYNTHETIC AND PLAUSIBLE ONLY`):**
@@ -24,7 +23,7 @@ This repository tests two open questions using transparent, reproducible geometr
 
 ---
 
-## Tracks & Current Ledger (Murp)
+## Tracks & Current Ledger 
 
 See [RUN_LEDGER.md](RUN_LEDGER.md) and [RUN_LEDGER.json](RUN_LEDGER.json) for the append-only record of every experiment, failure, artifact, and correction as it lands.
 
