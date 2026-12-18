@@ -12,6 +12,13 @@ a.btn { display: inline-block; background: #1e3a8a; color: #fff; padding: 8px 14
 Every historical voice clip in this repository is an explicit, untrained mathematical reconstruction hypothesis built for scholarly falsification, offline elder verification, and open criticism. Zero hype; passes, partials, artifacts, nulls, and NOT_KNOWABLE outcomes are logged verbatim.</div>
 
 <div class="card">
+  <h2>Track 06 v2 (NEW): Old &amp; Middle Dutch / Flemish Local Dual-Stream LoRA (Upgrading 3/10 Human-Audited v1)</h2>
+  <p>A native Dutch ear audit scored Track 06 v1 at <strong>3/10</strong> because stock Qwen3-TTS lacked a native Dutch frontend and bled short German stress timing instead of melodic Dutch prosody. Track 06 v2 trains a portable <strong>2.60 MB</strong> rank-8 full dual-stream (text + all 16 codebooks) LoRA directly on 16 native <code>google/fleurs nl_nl</code> utterances in 10.1s with <code>language=Auto</code> and zero German fallback. Includes <em>Van den vos Reynaerde</em> (c. 1260 CE, Waasland/East Flemish), <em>Hebban olla vogala</em> (c. 1100 CE), and a living Dutch/Flemish dialect continuum probe (<code>zeven</code> vs Kempen/NL <code>zeuven</code>; Standard Dutch <code>boterham</code> vs West-Flemish <code>stuutje</code>).</p>
+  <a class="btn" href="track06_v2_dutch_lora/index.html">Open Track 06 v2 (Local Dutch LoRA)</a>
+  <a class="btn" style="background:#57534e;margin-left:8px;" href="track06_medieval_dutch_v1/index.html">Compare Track 06 v1 (3/10 Baseline)</a>
+</div>
+
+<div class="card">
   <h2>Track 04: Sinitic &amp; Tang Middle Chinese (切韻 601 CE) Tribute to Mr. Liang Wenfeng (DeepSeek) + DeepSeek-V4.1 x Qwen3-TTS Bridge</h2>
   <p>Held-out living Sinitic/Sino-Xenic calibration improved <strong>5/5</strong> languages (mean <strong>+3.16 deg</strong>). Features Modern Mandarin &rarr; Guangdong Cantonese &rarr; competing Tang Middle Chinese (Zhengzhang Shangfang &amp; Baxter-Sagart) &rarr; exact return, plus Tang poetry rhyme-drift comparisons (Li Bai &amp; Wang Zhihuan). DeepSeek-V4.1 x Qwen3-TTS cross-architecture Mantel best layer <code>deepseek_v41_l10_hcpre_mean</code>: r=-0.32027 (p=0.97403) vs speech embeddings, r=0.11682 (p=0.1029) vs physical DSP.</p>
   <a class="btn" href="track04_liang_sinitic_v1/index.html">Open Bilingual 中文/English Player</a>

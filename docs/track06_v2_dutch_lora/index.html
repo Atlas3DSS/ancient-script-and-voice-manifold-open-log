@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Track 06 v2: Local Dutch/Flemish Dual-Stream Flat-Map LoRA</title>
+<style>
+  body { font-family:system-ui,-apple-system,sans-serif; background:#0d1117; color:#e6edf3; max-width:920px; margin:0 auto; padding:24px 18px 60px; line-height:1.55; }
+  .banner { background:#2b2110; border-left:4px solid #d29922; padding:12px 16px; border-radius:6px; color:#f0d890; margin-bottom:18px; }
+  .card { background:#161b22; border:1px solid #30363d; border-radius:8px; padding:16px; margin-bottom:14px; }
+  .badge { display:inline-block; font-size:0.76rem; font-weight:700; padding:3px 8px; border-radius:4px; margin-bottom:8px; }
+  .badge.synth { background:#4a3310; color:#f5c26b; }
+  .badge.live { background:#173222; color:#56d364; }
+  .txt { font-style:italic; color:#c9d1d9; }
+  .note, .meta { font-size:0.86rem; color:#9da7b3; }
+  audio { width:100%; margin-top:8px; }
+  a { color:#58a6ff; }
+</style>
+</head>
+<body>
+  <p><a href="../index.html">&larr; Back to Ancient Script &amp; Voice Open Logbook</a> | <a href="../track06_medieval_dutch_v1/index.html">Compare with Track 06 v1 (3/10 German-bled baseline)</a></p>
+  <h1>Track 06 v2: Local Dutch/Flemish Full Dual-Stream LoRA</h1>
+  <div class="banner"><strong>Falsification-Driven Upgrade:</strong> Track 06 v1 received a live native Dutch ear score of <strong>3/10</strong> because stock Qwen3-TTS lacked a native Dutch frontend and bled German stress timing. Track 06 v2 trains a portable rank-8 dual-stream text + 16-codebook LoRA (2.598 MB, 19 native <code>google/fleurs nl_nl</code> clips, loss 1.8611 -&gt; 1.6028, sub-talker 12.1105 -&gt; 9.9221) with <code>language=Auto</code> and zero German frontend fallback. All historical clips remain strictly <strong>SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)</strong>.</div>
+  <div class="card"><div class="badge synth">SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)</div>
+  <h3>Van den vos Reynaerde (lines 1-6, c. 1260 CE, Waasland / East Flemish Middle Dutch) — Local Dutch LoRA v2</h3>
+  <p class="txt">Willem, die Madocke maakte, daar hij dikken omme waakte, hem vernooide zo haarde, dat die avonture van Reynaerde in Dietsche ongemaket bleven.</p>
+  <p class="note">Re-render of the exact passage rated 3/10 on v1 (which bled German cadence). Rendered with language=Auto through the trained native nl_nl full dual-stream 16-codebook LoRA.</p>
+  <p class="meta">Duration: 8.48s | F0: 116.96 Hz | F1/F2: 384.0/1496.9 Hz | Peak: -3.58 dBFS | Clipped: 0</p>
+  <audio controls preload="none" src="mp3/t06v2_01_reynaerde_middle_dutch.mp3"></audio>
+</div><div class="card"><div class="badge live">SYNTHETIC DUTCH / FLEMISH PROBE (LOCAL NL_NL LORA V2)</div>
+  <h3>Van den vos Reynaerde (Modern Dutch Parallel Control) — Local Dutch LoRA v2</h3>
+  <p class="txt">Willem, die Madocke maakte, waar hij vaak voor wakker lag, ergerde zich er zo aan dat de avonturen van Reinaert in het Nederlands ongeschreven bleven.</p>
+  <p class="note">Modern Dutch control rendered through the exact same native nl_nl LoRA to isolate whether Dutch singing prosody replaced German stress clipping.</p>
+  <p class="meta">Duration: 8.15s | F0: 109.89 Hz | F1/F2: 428.4/1409.1 Hz | Peak: -4.04 dBFS | Clipped: 0</p>
+  <audio controls preload="none" src="mp3/t06v2_02_reynaerde_modern_dutch.mp3"></audio>
+</div><div class="card"><div class="badge synth">SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)</div>
+  <h3>Hebban olla vogala (c. 1100 CE, Old West Flemish / Old Dutch) — Local Dutch LoRA v2</h3>
+  <p class="txt">Hebban olla vogala nestas hagunnan, hinase hik enda thu, wat unbidan we nu?</p>
+  <p class="note">Old West Flemish probation pen-trial (Bodleian MS 340) rendered via Local Dutch LoRA v2 with language=Auto.</p>
+  <p class="meta">Duration: 6.025s | F0: 98.04 Hz | F1/F2: 399.5/1351.2 Hz | Peak: -3.65 dBFS | Clipped: 0</p>
+  <audio controls preload="none" src="mp3/t06v2_03_hebban_olla_vogala.mp3"></audio>
+</div><div class="card"><div class="badge live">SYNTHETIC DUTCH / FLEMISH PROBE (LOCAL NL_NL LORA V2)</div>
+  <h3>Living Dutch/Flemish Continuum Probe: zeven vs zeuven, boterham vs West-Flemish stuutje</h3>
+  <p class="txt">In Vlaanderen zeggen mensen zeven, maar in de Kempen en Nederland klinkt het vaak als zeuven. Een gewone boterham heet in West-Vlaanderen gewoon een stuutje, en toch verstaat iedereen elkaar.</p>
+  <p class="note">Synthetic Dutch/Flemish dialect continuum test inspired by an anonymized native Dutch reviewer&#x27;s notes on Waasland, Zeeland, Zeeuws-Vlaanderen, Antwerps, Gents, West-Vlaams, and Kempen variation.</p>
+  <p class="meta">Duration: 10.895s | F0: 123.46 Hz | F1/F2: 382.2/1553.3 Hz | Peak: -3.67 dBFS | Clipped: 0</p>
+  <audio controls preload="none" src="mp3/t06v2_04_zeven_vs_zeuven_boterham_vs_stuutje.mp3"></audio>
+</div>
+</body>
+</html>
