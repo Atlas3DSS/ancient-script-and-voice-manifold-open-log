@@ -86,6 +86,26 @@
       "utc": "2026-12-18T08:26:18Z"
     },
     {
+      "artifact_rel": "tracks/04_sinitic_tang_qieyun_and_deepseek_bridge/run_v1/manifest.json",
+      "run_id": "track04_sinitic_tang_liang_v1",
+      "status": "CALIBRATED_SINITIC_TANG_TRIBUTE_AND_DEEPSEEK_BRIDGE_COMPLETE",
+      "summary": {
+        "deepseek_x_qwen_best_layer": {
+          "bank": "deepseek_v41_l10_hcpre_mean",
+          "mantel_r_dsp": 0.11682,
+          "mantel_r_emb": -0.32027,
+          "p_dsp": 0.1029,
+          "p_emb": 0.97403
+        },
+        "full_flow_dur_s": 29.01,
+        "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+        "sinitic_loo_improved": "5/5",
+        "sinitic_mean_delta_deg": 3.164
+      },
+      "track": "04_sinitic_tang_qieyun_and_deepseek_bridge",
+      "utc": "2026-12-18T08:52:44Z"
+    },
+    {
       "artifact_rel": "tracks/05_japanese_diachronic_ryu_v100_tribute/run_v1/manifest.json",
       "run_id": "track05_japanese_ryu_v100_v1",
       "status": "SYNTHETIC_DIACHRONIC_FLOW_READY_FOR_PHILOLOGIST_AUDIT",

@@ -1,0 +1,623 @@
+{
+  "certifies_zero_unknowns": false,
+  "created_utc": "2026-12-18T08:52:44Z",
+  "cuda_cc": "SM70",
+  "deepseek_cross_architecture_bridge": {
+    "deepseek_model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "layers": {
+      "deepseek_v41_final_normed_last": {
+        "vs_physical_acoustic_dsp_biomarkers": {
+          "mantel_r": -0.06244,
+          "n_items": 24,
+          "n_perm": 1000,
+          "p_value": 0.72727
+        },
+        "vs_qwen3_tts_embedding_geodesic": {
+          "mantel_r": -0.24544,
+          "n_items": 24,
+          "n_perm": 1000,
+          "p_value": 0.94206
+        }
+      },
+      "deepseek_v41_final_normed_mean": {
+        "vs_physical_acoustic_dsp_biomarkers": {
+          "mantel_r": 0.08312,
+          "n_items": 24,
+          "n_perm": 1000,
+          "p_value": 0.18881
+        },
+        "vs_qwen3_tts_embedding_geodesic": {
+          "mantel_r": -0.29456,
+          "n_items": 24,
+          "n_perm": 1000,
+          "p_value": 0.97902
+        }
+      },
+      "deepseek_v41_l10_hcpre_last": {
+        "vs_physical_acoustic_dsp_biomarkers": {
+          "mantel_r": 0.05463,
+          "n_items": 24,
+          "n_perm": 1000,
+          "p_value": 0.21179
+        },
+        "vs_qwen3_tts_embedding_geodesic": {
+          "mantel_r": 0.16279,
+          "n_items": 24,
+          "n_perm": 1000,
+          "p_value": 0.09491
+        }
+      },
+      "deepseek_v41_l10_hcpre_mean": {
+        "vs_physical_acoustic_dsp_biomarkers": {
+          "mantel_r": 0.11682,
+          "n_items": 24,
+          "n_perm": 1000,
+          "p_value": 0.1029
+        },
+        "vs_qwen3_tts_embedding_geodesic": {
+          "mantel_r": -0.32027,
+          "n_items": 24,
+          "n_perm": 1000,
+          "p_value": 0.97403
+        }
+      },
+      "deepseek_v41_l20_hcpre_last": {
+        "vs_physical_acoustic_dsp_biomarkers": {
+          "mantel_r": 0.09764,
+          "n_items": 24,
+          "n_perm": 1000,
+          "p_value": 0.11189
+        },
+        "vs_qwen3_tts_embedding_geodesic": {
+          "mantel_r": 0.1704,
+          "n_items": 24,
+          "n_perm": 1000,
+          "p_value": 0.11289
+        }
+      },
+      "deepseek_v41_l20_hcpre_mean": {
+        "vs_physical_acoustic_dsp_biomarkers": {
+          "mantel_r": 0.19559,
+          "n_items": 24,
+          "n_perm": 1000,
+          "p_value": 0.01299
+        },
+        "vs_qwen3_tts_embedding_geodesic": {
+          "mantel_r": -0.02769,
+          "n_items": 24,
+          "n_perm": 1000,
+          "p_value": 0.55844
+        }
+      },
+      "deepseek_v41_l24_hcpre_last": {
+        "vs_physical_acoustic_dsp_biomarkers": {
+          "mantel_r": 0.1688,
+          "n_items": 24,
+          "n_perm": 1000,
+          "p_value": 0.02098
+        },
+        "vs_qwen3_tts_embedding_geodesic": {
+          "mantel_r": 0.24624,
+          "n_items": 24,
+          "n_perm": 1000,
+          "p_value": 0.05495
+        }
+      },
+      "deepseek_v41_l24_hcpre_mean": {
+        "vs_physical_acoustic_dsp_biomarkers": {
+          "mantel_r": 0.10942,
+          "n_items": 24,
+          "n_perm": 1000,
+          "p_value": 0.10789
+        },
+        "vs_qwen3_tts_embedding_geodesic": {
+          "mantel_r": -0.20013,
+          "n_items": 24,
+          "n_perm": 1000,
+          "p_value": 0.87113
+        }
+      },
+      "deepseek_v41_l30_hcpre_last": {
+        "vs_physical_acoustic_dsp_biomarkers": {
+          "mantel_r": 0.15787,
+          "n_items": 24,
+          "n_perm": 1000,
+          "p_value": 0.02597
+        },
+        "vs_qwen3_tts_embedding_geodesic": {
+          "mantel_r": 0.23944,
+          "n_items": 24,
+          "n_perm": 1000,
+          "p_value": 0.06793
+        }
+      },
+      "deepseek_v41_l30_hcpre_mean": {
+        "vs_physical_acoustic_dsp_biomarkers": {
+          "mantel_r": -0.00395,
+          "n_items": 24,
+          "n_perm": 1000,
+          "p_value": 0.42358
+        },
+        "vs_qwen3_tts_embedding_geodesic": {
+          "mantel_r": 0.07213,
+          "n_items": 24,
+          "n_perm": 1000,
+          "p_value": 0.13287
+        }
+      }
+    },
+    "n_matched_utterances": 24,
+    "qwen_model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+    "status": "OK"
+  },
+  "elapsed_s": 359.72,
+  "gpu_name": "Tesla V100-PCIE-32GB",
+  "hygiene_flags": [],
+  "liang_tribute_acts": [
+    {
+      "anchor_mix": [
+        [
+          "cmn_hans_cn",
+          1.0
+        ]
+      ],
+      "citation": "Modern Standard Mandarin (Putonghua); living google/fleurs cmn_hans_cn anchor.",
+      "duration_s": 7.01,
+      "english_gloss": "To Mr. Liang Wenfeng of DeepSeek: You reminded me of the spirit I must uphold; my eternal gratitude.",
+      "era_label": "Act 1: Modern Mandarin (cmn_hans_cn living anchor)",
+      "f0_median_hz": 144.93,
+      "f1_median_hz": 391.2,
+      "f2_median_hz": 1970.7,
+      "id": "act1_modern_mandarin",
+      "is_historical_synthetic": false,
+      "language": "Chinese",
+      "mandatory_notice": "LIVING_DIALECT_ANCHOR",
+      "mp3_ok": true,
+      "mp3_rel": "audio_mp3/liang_act1_modern_mandarin.mp3",
+      "mp3_sha256": "b38c981ed85610b91926d27c02dd3994c35f44f219809c293ec378f322683e2a",
+      "orth_frobenius_err": 0.0,
+      "peak_dbfs": -3.2,
+      "rms_dbfs": -21.04,
+      "spoken_text": "\u81f4 DeepSeek \u7684\u6881\u6587\u950b\u5148\u751f\uff1a\u60a8\u63d0\u9192\u4e86\u6211\u5fc5\u987b\u79c9\u6301\u7684\u7cbe\u795e\uff0c\u81f4\u4ee5\u6211\u6c38\u6052\u7684\u611f\u8c22\u3002",
+      "text_display": "\u81f4 DeepSeek \u7684\u6881\u6587\u950b\u5148\u751f\uff1a\u60a8\u63d0\u9192\u4e86\u6211\u5fc5\u987b\u79c9\u6301\u7684\u7cbe\u795e\uff0c\u81f4\u4ee5\u6211\u6c38\u6052\u7684\u611f\u8c22\u3002",
+      "wav_rel": "audio_wav/liang_act1_modern_mandarin.wav",
+      "wav_sha256": "e221f34981e7286beedd099076d9c54e25e29507bbcfabc8055cb2bb97feef0a"
+    },
+    {
+      "anchor_mix": [
+        [
+          "yue_hant_hk",
+          0.85
+        ],
+        [
+          "cmn_hans_cn",
+          0.15
+        ]
+      ],
+      "citation": "Living Yue/Cantonese google/fleurs yue_hant_hk anchor via rigid SO(2048) rotation.",
+      "duration_s": 7.09,
+      "english_gloss": "Guangdong/Yue acoustic geodesic transfer (preserves Tang entering-tone codas -p/-t/-k that Mandarin merged; note stock Qwen3-TTS text frontend is Mandarin-biased, demonstrating why native Yue/Wu/Min flat maps are needed).",
+      "era_label": "Act 2: Guangdong Cantonese (yue_hant_hk geodesic transfer, Liang Wenfeng & Shenzhen region)",
+      "f0_median_hz": 169.49,
+      "f1_median_hz": 385.3,
+      "f2_median_hz": 1998.4,
+      "id": "act2_guangdong_cantonese",
+      "is_historical_synthetic": false,
+      "language": "Chinese",
+      "mandatory_notice": "LIVING_DIALECT_ANCHOR",
+      "mp3_ok": true,
+      "mp3_rel": "audio_mp3/liang_act2_guangdong_cantonese.mp3",
+      "mp3_sha256": "f586066921baef2238c35ccacd0690698667d0761b77b8bc5a792a03d74330e3",
+      "orth_frobenius_err": 1.996151846561729e-14,
+      "peak_dbfs": -3.2,
+      "rms_dbfs": -20.03,
+      "spoken_text": "\u81f4 DeepSeek \u7684\u6881\u6587\u950b\u5148\u751f\uff0c\u4f60\u63d0\u9192\u4e86\u6211\u5fc5\u987b\u79c9\u6301\u7684\u7cbe\u795e\uff0c\u81f4\u4ee5\u6211\u6c38\u6052\u7684\u611f\u8c22\u3002",
+      "text_display": "\u81f4 DeepSeek \u5605\u6881\u6587\u92d2\u5148\u751f\uff1a\u4f60\u63d0\u9192\u5497\u6211\u5fc5\u9808\u79c9\u6301\u5605\u7cbe\u795e\uff0c\u81f4\u4ee5\u6211\u6c38\u6046\u5605\u611f\u8b1d\u3002",
+      "wav_rel": "audio_wav/liang_act2_guangdong_cantonese.wav",
+      "wav_sha256": "5ba8a43f1f501eca16afe5ad2950cdd77d4bfe29e36e5ecc5f1a9d2b406836d8"
+    },
+    {
+      "anchor_mix": [
+        [
+          "yue_hant_hk",
+          0.4
+        ],
+        [
+          "cmn_hans_cn",
+          0.25
+        ],
+        [
+          "vi_vn",
+          0.15
+        ],
+        [
+          "ko_kr",
+          0.1
+        ],
+        [
+          "ja_jp",
+          0.1
+        ]
+      ],
+      "citation": "Qieyun (601 CE) / Guangyun (1008 CE); Zhengzhang Shangfang (\u912d\u5f35\u5c1a\u82b3, Shanggu Yinxi) & Pan Wuyun (\u6f58\u609f\u96f2) Middle Chinese phonological tradition.",
+      "duration_s": 7.42,
+      "english_gloss": "Respectfully to Master Liang Wenfeng: receiving your reminder of the resolve one must uphold, gratitude engraved without bound.",
+      "era_label": "Act 3A: Tang Middle Chinese Literary Parallel (Qieyun 601 CE \u2014 Zhengzhang Shangfang reconstruction)",
+      "f0_median_hz": 175.44,
+      "f1_median_hz": 362.0,
+      "f2_median_hz": 2188.4,
+      "id": "act3a_tang_middle_chinese_zhengzhang",
+      "is_historical_synthetic": true,
+      "language": "English",
+      "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "mp3_ok": true,
+      "mp3_rel": "audio_mp3/liang_act3a_tang_middle_chinese_zhengzhang.mp3",
+      "mp3_sha256": "c158a79f87e4af283c3feebff9be25b813a49d399451e3cce9831e14ddfd56f8",
+      "orth_frobenius_err": 1.9476060378777507e-14,
+      "peak_dbfs": -3.2,
+      "rms_dbfs": -18.39,
+      "spoken_text": "Kieng khei liang kung miun piong; zhieng kiun zhi yi shou dhi tji tji, mieng kam mio gik.",
+      "text_display": "\u656c\u555f\u6881\u516c\u6587\u92d2\uff1a\u627f\u541b\u793a\u4ee5\u5b88\u6301\u4e4b\u5fd7\uff0c\u9298\u611f\u7121\u6975\u3002(Zhengzhang Shangfang \u912d\u5f35\u5c1a\u82b3 Middle Chinese phonetic proxy)",
+      "wav_rel": "audio_wav/liang_act3a_tang_middle_chinese_zhengzhang.wav",
+      "wav_sha256": "c0b279c5e0821276b2a171089bc5abcc0d54fac0e390edc5184362abd1cd08e5"
+    },
+    {
+      "anchor_mix": [
+        [
+          "yue_hant_hk",
+          0.35
+        ],
+        [
+          "vi_vn",
+          0.2
+        ],
+        [
+          "ko_kr",
+          0.15
+        ],
+        [
+          "ja_jp",
+          0.15
+        ],
+        [
+          "cmn_hans_cn",
+          0.15
+        ]
+      ],
+      "citation": "Baxter (1992) Handbook of Old Chinese Phonology; Baxter & Sagart (2014) Old Chinese: A New Reconstruction.",
+      "duration_s": 7.08,
+      "english_gloss": "Competing scholarly phonetic reading (Baxter-Sagart notation) on the exact same Sinitic + Sino-Xenic barycenter so scholars can hear divergence directly.",
+      "era_label": "Act 3B: Tang Middle Chinese Literary Parallel (Qieyun 601 CE \u2014 Baxter-Sagart competing reconstruction)",
+      "f0_median_hz": 151.52,
+      "f1_median_hz": 323.7,
+      "f2_median_hz": 1681.9,
+      "id": "act3b_tang_middle_chinese_baxter_sagart",
+      "is_historical_synthetic": true,
+      "language": "English",
+      "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "mp3_ok": true,
+      "mp3_rel": "audio_mp3/liang_act3b_tang_middle_chinese_baxter_sagart.mp3",
+      "mp3_sha256": "ebbd25cf673c1c64e2096ea5a2868cf6e8860ee45cd81792982b1806c36553e0",
+      "orth_frobenius_err": 1.983048397835761e-14,
+      "peak_dbfs": -3.2,
+      "rms_dbfs": -18.1,
+      "spoken_text": "Kjaeng khej ljang kuwng mjun phjowng; dzying kjun dzyij yi syuw dri tsyi tsyij, meng kom mju gik.",
+      "text_display": "\u656c\u555f\u6881\u516c\u6587\u92d2\uff1a\u627f\u541b\u793a\u4ee5\u5b88\u6301\u4e4b\u5fd7\uff0c\u9298\u611f\u7121\u6975\u3002(Baxter & Sagart 2014 competing Middle Chinese proxy)",
+      "wav_rel": "audio_wav/liang_act3b_tang_middle_chinese_baxter_sagart.wav",
+      "wav_sha256": "5c100f2f02fca20ece65c9738244f0a9f449082b424062f86a6b3f78beb5ead4"
+    },
+    {
+      "anchor_mix": [
+        [
+          "cmn_hans_cn",
+          1.0
+        ]
+      ],
+      "citation": "Exact SO(2048) inverse return (||R^T R - I||_F < 1e-12) to initial cmn_hans_cn speaker coordinate.",
+      "duration_s": 6.23,
+      "english_gloss": "This does not counterfeit history; it uses open mathematics and living dialects to honor the spirit of open inquiry.",
+      "era_label": "Act 4: Exact Inverse Return (R^T R = I) to Modern Mandarin",
+      "f0_median_hz": 142.86,
+      "f1_median_hz": 428.0,
+      "f2_median_hz": 1844.3,
+      "id": "act4_return_modern_mandarin",
+      "is_historical_synthetic": false,
+      "language": "Chinese",
+      "mandatory_notice": "LIVING_DIALECT_ANCHOR",
+      "mp3_ok": true,
+      "mp3_rel": "audio_mp3/liang_act4_return_modern_mandarin.mp3",
+      "mp3_sha256": "961bf7710e6ee81ce629e8f0058e14b4b6566d02068d345c18548ce19cee2aa0",
+      "orth_frobenius_err": 0.0,
+      "peak_dbfs": -3.2,
+      "rms_dbfs": -21.64,
+      "spoken_text": "\u8fd9\u5e76\u975e\u4f2a\u9020\u5386\u53f2\uff0c\u800c\u662f\u7528\u516c\u5f00\u6570\u5b66\u4e0e\u6d3b\u6001\u65b9\u8a00\uff0c\u81f4\u656c\u5f00\u653e\u63a2\u7d22\u7684\u7cbe\u795e\u3002",
+      "text_display": "\u8fd9\u5e76\u975e\u4f2a\u9020\u5386\u53f2\uff0c\u800c\u662f\u7528\u516c\u5f00\u6570\u5b66\u4e0e\u6d3b\u6001\u65b9\u8a00\uff0c\u81f4\u656c\u5f00\u653e\u63a2\u7d22\u7684\u7cbe\u795e\u3002",
+      "wav_rel": "audio_wav/liang_act4_return_modern_mandarin.wav",
+      "wav_sha256": "c56f8bcbe3f8ea73b9da727aa5b220812891e74bbd1c6f6b40cc8531a5901ec6"
+    }
+  ],
+  "liang_tribute_full_flow": {
+    "duration_s": 29.01,
+    "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+    "mp3_ok": true,
+    "mp3_rel": "audio_mp3/tribute_liang_wenfeng_full_flow.mp3",
+    "mp3_sha256": "50f540d036b71e2a0a75eb40ec0520338ab960ea5218e253d52b1c12d41eeb53",
+    "peak_dbfs": -3.2,
+    "rms_dbfs": -23.76,
+    "wav_rel": "audio_wav/tribute_liang_wenfeng_full_flow.wav",
+    "wav_sha256": "44b216e695a51dc9c250798de5e625d344c012b1341ea66c1bc3972137bcd51f"
+  },
+  "living_sister_calibration": {
+    "dataset": "google/fleurs (CC-BY-4.0)",
+    "leave_one_out_tests": [
+      {
+        "barycenter_cosine": 0.9849,
+        "barycenter_geodesic_deg": 9.969,
+        "held_out": "cmn_hans_cn",
+        "improvement_deg": 4.106,
+        "out_family_mean_deg": 14.076,
+        "predictors": [
+          "yue_hant_hk",
+          "vi_vn",
+          "ko_kr",
+          "ja_jp"
+        ]
+      },
+      {
+        "barycenter_cosine": 0.98111,
+        "barycenter_geodesic_deg": 11.155,
+        "held_out": "yue_hant_hk",
+        "improvement_deg": 3.082,
+        "out_family_mean_deg": 14.237,
+        "predictors": [
+          "cmn_hans_cn",
+          "vi_vn",
+          "ko_kr",
+          "ja_jp"
+        ]
+      },
+      {
+        "barycenter_cosine": 0.98815,
+        "barycenter_geodesic_deg": 8.829,
+        "held_out": "vi_vn",
+        "improvement_deg": 4.63,
+        "out_family_mean_deg": 13.46,
+        "predictors": [
+          "cmn_hans_cn",
+          "yue_hant_hk",
+          "ko_kr",
+          "ja_jp"
+        ]
+      },
+      {
+        "barycenter_cosine": 0.97759,
+        "barycenter_geodesic_deg": 12.152,
+        "held_out": "ko_kr",
+        "improvement_deg": 0.239,
+        "out_family_mean_deg": 12.391,
+        "predictors": [
+          "cmn_hans_cn",
+          "yue_hant_hk",
+          "vi_vn",
+          "ja_jp"
+        ]
+      },
+      {
+        "barycenter_cosine": 0.95346,
+        "barycenter_geodesic_deg": 17.55,
+        "held_out": "ja_jp",
+        "improvement_deg": 3.764,
+        "out_family_mean_deg": 21.314,
+        "predictors": [
+          "cmn_hans_cn",
+          "yue_hant_hk",
+          "vi_vn",
+          "ko_kr"
+        ]
+      }
+    ],
+    "mean_improvement_deg": 3.164,
+    "n_improved_over_out_family": 5,
+    "n_loo_tests": 5
+  },
+  "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+  "model_repo_id": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+  "model_revision": "fd4b254389122332181a7c3db7f27e918eec64e3",
+  "schema_version": "ancient_voice_track04_sinitic_tang_liang_v1",
+  "tang_poetry_comparisons": [
+    {
+      "chinese_text": "\u767d\u65e5\u4f9d\u5c71\u76e1\uff0c\u9ec3\u6cb3\u5165\u6d77\u6d41\u3002\u6b32\u7aae\u5343\u91cc\u76ee\uff0c\u66f4\u4e0a\u4e00\u5c64\u6a13\u3002",
+      "id": "poem01_wang_zhihuan_guangquelou",
+      "rhyme_note": "In Modern Mandarin, entering-tone words \u767d (bai), \u65e5 (ri), \u5165 (ru), \u6b32 (yu), \u76ee (mu) lost their -k/-t/-p stop codas; in Cantonese, Min, Hakka, and Qieyun Middle Chinese, all entering-tone stops remain crisp.",
+      "title": "Wang Zhihuan (\u738b\u4e4b\u6e19, 688-742 CE): Climbing Stork Tower (\u767b\u9e1b\u96c0\u6a13)",
+      "versions": [
+        {
+          "anchor_mix": [
+            [
+              "cmn_hans_cn",
+              1.0
+            ]
+          ],
+          "duration_s": 6.6,
+          "f0_median_hz": 151.52,
+          "f1_median_hz": 407.3,
+          "f2_median_hz": 1888.5,
+          "id": "v1_modern_mandarin",
+          "is_historical_synthetic": false,
+          "label": "Stock Modern Mandarin (cmn_hans_cn)",
+          "language": "Chinese",
+          "mandatory_notice": "MODERN_MANDARIN_CONTROL",
+          "mp3_ok": true,
+          "mp3_rel": "audio_mp3/poem01_wang_zhihuan_guangquelou__v1_modern_mandarin.mp3",
+          "mp3_sha256": "4a663b0ce5219f5103a8b508d42083bd110c91ac20fe2e76d02404afbf9d30f2",
+          "orth_frobenius_err": 0.0,
+          "peak_dbfs": -3.2,
+          "rms_dbfs": -21.42,
+          "spoken_text": "\u767d\u65e5\u4f9d\u5c71\u5c3d\uff0c\u9ec4\u6cb3\u5165\u6d77\u6d41\u3002\u6b32\u7a77\u5343\u91cc\u76ee\uff0c\u66f4\u4e0a\u4e00\u5c42\u697c\u3002",
+          "wav_rel": "audio_wav/poem01_wang_zhihuan_guangquelou__v1_modern_mandarin.wav",
+          "wav_sha256": "364601cb071c3f5e92428af20522fd21e747591939412797ddcb3eb3826e283b"
+        },
+        {
+          "anchor_mix": [
+            [
+              "yue_hant_hk",
+              0.4
+            ],
+            [
+              "cmn_hans_cn",
+              0.2
+            ],
+            [
+              "vi_vn",
+              0.15
+            ],
+            [
+              "ko_kr",
+              0.15
+            ],
+            [
+              "ja_jp",
+              0.1
+            ]
+          ],
+          "duration_s": 7.24,
+          "f0_median_hz": 142.86,
+          "f1_median_hz": 390.7,
+          "f2_median_hz": 1912.8,
+          "id": "v2_tang_qieyun_zhengzhang_barycenter",
+          "is_historical_synthetic": true,
+          "label": "Tang Middle Chinese (Zhengzhang / Pan Qieyun proxy on Sinitic + Sino-Xenic barycenter)",
+          "language": "English",
+          "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+          "mp3_ok": true,
+          "mp3_rel": "audio_mp3/poem01_wang_zhihuan_guangquelou__v2_tang_qieyun_zhengzhang_barycenter.mp3",
+          "mp3_sha256": "a8674358301538d67288aff14e90b04c6ec4032e1ff5823bfb374e5c75c9821e",
+          "orth_frobenius_err": 1.9566668592801542e-14,
+          "peak_dbfs": -3.2,
+          "rms_dbfs": -21.91,
+          "spoken_text": "Baek nyit i shan dzin, hwang ha nyip hai liu; yiok giung tsen li miuk, keng zhiang yit dzeng leu.",
+          "wav_rel": "audio_wav/poem01_wang_zhihuan_guangquelou__v2_tang_qieyun_zhengzhang_barycenter.wav",
+          "wav_sha256": "3b2ad8d37f97586729d6f069c472e337c6801d113e777fe28835da2b1e970630"
+        },
+        {
+          "anchor_mix": [
+            [
+              "yue_hant_hk",
+              0.35
+            ],
+            [
+              "vi_vn",
+              0.2
+            ],
+            [
+              "ko_kr",
+              0.15
+            ],
+            [
+              "ja_jp",
+              0.15
+            ],
+            [
+              "cmn_hans_cn",
+              0.15
+            ]
+          ],
+          "duration_s": 9.32,
+          "f0_median_hz": 163.93,
+          "f1_median_hz": 337.7,
+          "f2_median_hz": 1951.8,
+          "id": "v3_tang_qieyun_baxter_sagart",
+          "is_historical_synthetic": true,
+          "label": "Tang Middle Chinese (Baxter-Sagart competing Qieyun proxy)",
+          "language": "English",
+          "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+          "mp3_ok": true,
+          "mp3_rel": "audio_mp3/poem01_wang_zhihuan_guangquelou__v3_tang_qieyun_baxter_sagart.mp3",
+          "mp3_sha256": "859d4f1ffff131a009cf283fe31198e37b9efe69424af485af271c7cfd1a62fb",
+          "orth_frobenius_err": 1.983048397835761e-14,
+          "peak_dbfs": -3.2,
+          "rms_dbfs": -21.25,
+          "spoken_text": "Baek nyit jiy sraen dzin, hwang ha nyip xoj ljuw; jowk gjuwng tshen li mjuwk, kaeng dzyang jit dzong luw.",
+          "wav_rel": "audio_wav/poem01_wang_zhihuan_guangquelou__v3_tang_qieyun_baxter_sagart.wav",
+          "wav_sha256": "bc8de1816afb96bbbfaa69d37610aa9f1e4ced634a528037e3103950df94d22b"
+        }
+      ]
+    },
+    {
+      "chinese_text": "\u5e8a\u524d\u660e\u6708\u5149\uff0c\u7591\u662f\u5730\u4e0a\u971c\u3002\u8209\u982d\u671b\u660e\u6708\uff0c\u4f4e\u982d\u601d\u6545\u9109\u3002",
+      "id": "poem02_li_bai_jingyesi",
+      "rhyme_note": "Rhyme words \u5149/\u971c/\u9109 (*kwang/*srjang/*xjang) plus entering-tone \u6708 (*ngjwot) preserve crisp Tang syllable closure in Middle Chinese & Yue/Hakka/Min.",
+      "title": "Li Bai (\u674e\u767d, 701-762 CE): Quiet Night Thought (\u975c\u591c\u601d)",
+      "versions": [
+        {
+          "anchor_mix": [
+            [
+              "cmn_hans_cn",
+              1.0
+            ]
+          ],
+          "duration_s": 5.9,
+          "f0_median_hz": 129.87,
+          "f1_median_hz": 413.7,
+          "f2_median_hz": 1720.8,
+          "id": "v1_modern_mandarin",
+          "is_historical_synthetic": false,
+          "label": "Stock Modern Mandarin (cmn_hans_cn)",
+          "language": "Chinese",
+          "mandatory_notice": "MODERN_MANDARIN_CONTROL",
+          "mp3_ok": true,
+          "mp3_rel": "audio_mp3/poem02_li_bai_jingyesi__v1_modern_mandarin.mp3",
+          "mp3_sha256": "37ba9388edc9be08a1507e7d36c94e58125cc99a37497bf14d8f51a40147147f",
+          "orth_frobenius_err": 0.0,
+          "peak_dbfs": -3.2,
+          "rms_dbfs": -22.77,
+          "spoken_text": "\u5e8a\u524d\u660e\u6708\u5149\uff0c\u7591\u662f\u5730\u4e0a\u971c\u3002\u4e3e\u5934\u671b\u660e\u6708\uff0c\u4f4e\u5934\u601d\u6545\u4e61\u3002",
+          "wav_rel": "audio_wav/poem02_li_bai_jingyesi__v1_modern_mandarin.wav",
+          "wav_sha256": "bb5f11713e6994740167328ada170c876ae8ebbfe7a0ef059d7e7e498541d9eb"
+        },
+        {
+          "anchor_mix": [
+            [
+              "yue_hant_hk",
+              0.4
+            ],
+            [
+              "cmn_hans_cn",
+              0.2
+            ],
+            [
+              "vi_vn",
+              0.15
+            ],
+            [
+              "ko_kr",
+              0.15
+            ],
+            [
+              "ja_jp",
+              0.1
+            ]
+          ],
+          "duration_s": 8.94,
+          "f0_median_hz": 147.06,
+          "f1_median_hz": 363.4,
+          "f2_median_hz": 1910.0,
+          "id": "v2_tang_qieyun_zhengzhang_barycenter",
+          "is_historical_synthetic": true,
+          "label": "Tang Middle Chinese (Zhengzhang / Pan Qieyun proxy on Sinitic + Sino-Xenic barycenter)",
+          "language": "English",
+          "mandatory_notice": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+          "mp3_ok": true,
+          "mp3_rel": "audio_mp3/poem02_li_bai_jingyesi__v2_tang_qieyun_zhengzhang_barycenter.mp3",
+          "mp3_sha256": "253155b359afc53cdeb6a7e22a810a508f44ab01b8f7aaabff0c5e0fe9442a55",
+          "orth_frobenius_err": 1.9566668592801542e-14,
+          "peak_dbfs": -3.2,
+          "rms_dbfs": -19.8,
+          "spoken_text": "Dzriang dzen mieng ngiwat kwang, ngi zhi di zhiang shriang; kio deu miang mieng ngiwat, tei deu si ku hiang.",
+          "wav_rel": "audio_wav/poem02_li_bai_jingyesi__v2_tang_qieyun_zhengzhang_barycenter.wav",
+          "wav_sha256": "8511393bdbb427420dd5b5e8faedbcdb39027564b7daa8d904a7c21d2d65ee88"
+        }
+      ]
+    }
+  ]
+}
