@@ -11,7 +11,95 @@
 
 ---
 
-## Plain Overview
+## Plain-English Overview (Freakazoid)
+
+- **Who:** Published by **Atlas3DSS** for domain experts (Egyptologists, Coptologists, Semiticists, Classicists, Indologists, Sinitic/Japanese/Germanic/Celtic/Dravidian/Slavic/Iranian/Turkic/Caucasian/Southeast Asian/Uralic/Baltic/Bantu/Romance/Alpine Lombard/Etruscan/Eastern Indo-Aryan philologists, Aegean epigraphers, and living oral-tradition custodians) to listen, audit, and falsify.
+- **What:** An append-only open falsification logbook and static artifact archive (`165` WAV, `178` MP3, `11` MP4, `32` HTML players, `35` JSON manifests/evidence logs, `2` CSV rating templates) covering:
+  1. **Synthetic Ancient Voice Hypothesis Clouds:** `24` active spoken voice runs pairing competing scholarly reconstructions side by side, calibrated via held-out living-sister geodesics (`google/fleurs`, CC BY 4.0) using zero-shot `SO(d)` barycenter projections (Tracks `01`–`06 v1`) and portable `2.60 MB` rank-8 dual-stream local LoRAs (Tracks `06 v2`, `08`–`22`, `26`–`27`, `29`).
+  2. **Blind Structural Script Probes:** Label-free distributional morphology and sublexical geometry calibrated on deciphered controls (Linear B, Cypriot Syllabary) and an extinct isolate (Etruscan/Lemnos Stele) before projecting undeciphered Linear A (Tracks `03` and `27`).
+  3. **Zero-Internet Offline USB Verification Kit:** Plain HTML + WAV + IPA + citations for Ancient Egyptian and Bohairic/Sahidic Coptic ([offline_kits/egyptian_coptic_v1/](offline_kits/egyptian_coptic_v1/)).
+- **Where:** Hosted at [Atlas3DSS/ancient-script-and-voice-manifold-open-log](https://github.com/Atlas3DSS/ancient-script-and-voice-manifold-open-log) with GitHub Pages players at [docs/index.html](docs/index.html). Companion training/inference code lives in [Plato's Phonograph Guide & Code](https://atlas3dss.github.io/platos-phonograph/); license-isolated `CC BY-NC 4.0` sung reconstructions live in [`Atlas3DSS/ancient-fable-songs-and-yue2-ledger-rft`](https://github.com/Atlas3DSS/ancient-fable-songs-and-yue2-ledger-rft).
+- **When:** Frozen track specifications and logged runs dated `2026-12-18` (UTC), with Track `23` governance withdrawal and Track `24` license cleanup recorded `2026-12-18`; append-only records live in [RUN_LEDGER.md](RUN_LEDGER.md) and [RUN_LEDGER.json](RUN_LEDGER.json).
+- **Why:** Single-point historical voice demos hide scholarly disagreement and failure modes. Logging every pass, negative human audit (`3/10` on Track `06 v1`), null bridge (`r = -0.32027` in Track `04`), missing corpus (`HTTP 404` on Indus), and `NOT_KNOWABLE` boundary in one SHA-256-verified archive lets experts isolate exact errors.
+- **What-Not (Hard Limits):**
+  - **Not a historical recording:** Every historical audio clip is strictly labeled `SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)`.
+  - **Not a decipherment of Linear A or Indus:** Linear A phonetics are explicitly `NOT_KNOWABLE_FROM_DISTRIBUTIONAL_MANIFOLD_ALONE`; Indus corpus fetch returned `HTTP 404` (`FETCH_UNAVAILABLE_NOT_FABRICATED`).
+  - **Not unilateral Indigenous heritage synthesis:** Governed by CARE, OCAP, AIATSIS/ICIP, and Te Mana Raraunga ([ETHICS_AND_DATA_SOVEREIGNTY.md](ETHICS_AND_DATA_SOVEREIGNTY.md)). Track `23` (Te Reo Maori) audio was voluntarily withdrawn pending formal community signoff.
+  - **Zero `CC BY-NC 4.0` audio stored here:** Legacy `YuE2-3B` Track `24` MP3s were removed and redirected to the isolated `CC BY-NC 4.0` showcase repo; this repository remains Apache-2.0 (with Axiom-0 / MITNC-1.0 Section 2 exclusion + Appendix A; see [`LICENSE`](./LICENSE)).
+
+---
+
+## Engineering Specification & Reproducibility (Vik)
+
+### Target System & Hardware
+
+- **Local Verification & Playback (This Repository):**
+  - Repository contents: Static artifacts only (`0` Python source files, `0` compiled binaries, `0` unit test suites).
+  - Minimum host prerequisites: Any Linux, macOS, or Windows machine with `git`, GNU `sha256sum` (or `shasum -a 256`), and any modern web browser.
+  - Optional tooling: `python3 >= 3.10` (standard library only) for local static preview (`python3 -m http.server`) and JSON syntax verification.
+  - Offline USB target: `offline_kits/egyptian_coptic_v1/` has zero external CDNs, zero network calls, and zero login requirements.
+- **Upstream Run Hardware & Synthesis Stack (Recorded in Track Manifests):**
+  - Compute GPU: NVIDIA `Tesla V100-PCIE-32GB` (`CUDA CC SM70`).
+  - Base TTS model (Tracks `06 v2`, `08`–`22`, `26`–`27`, `29`): `Qwen/Qwen3-TTS-12Hz-1.7B-Base` with portable `2.598 MB` rank-8 (`alpha = 8.0`, `18` LoRA modules, `lr = 1e-4`, `48`–`55` steps, `language = Auto`) dual-stream LoRAs (`schema_version: open_voice_bank_v1`, `ovb_version: 0.1.0`).
+  - Zero-shot runs (Tracks `01`–`06 v1`): `SO(d)` spherical barycenter projection over living-sister acoustic embeddings.
+  - Lip-sync video renders (Track `04`, `11` MP4s): `MiniMax-H3 Ref2VA`.
+
+### Data Provenance & Known Limitations
+
+- **Living Acoustic Anchors:** Cached utterances from `google/fleurs` (`CC BY 4.0`). Audio-hygiene rejections are recorded verbatim in manifests (for example, two `ha_ng` duration-out-of-bounds clips in [docs/egyptian_coptic_v1/manifest.json](docs/egyptian_coptic_v1/manifest.json)).
+- **Text & Epigraphic Corpora:** Public-domain ancient transliterations, inscriptions, and published dialect records:
+  - Middle/Late Egyptian (Thesaurus Linguae Aegyptiae open exports), Amarna cuneiform vowel transcriptions (~1350 BCE), and Bohairic/Sahidic Coptic (Track `01`).
+  - Public-domain historical texts across Aramaic, Vedic Sanskrit, Classical Latin, Attic Greek, Akkadian, Tang Middle Chinese (*Qieyun* 601 CE), Nara/Heian/Muromachi Japanese, Old/Middle Dutch, Old English, Old Javanese (Kawi) & 683 CE Old Malay, Old Norse, Old Irish/Welsh, Sangam Old Tamil, Classical Ge'ez, Old Church Slavonic, Old Persian/Avestan, Old Turkic, Old Georgian/Armenian, Old Khmer/Old Thai, Old Hungarian/Finnic, Archaic Baltic, Classical Swahili (*Kingozi*), Old Occitan, Livignasco (*DELT* Mambretti & Bracchi), Etruscan/Lemnian (Pyrgi, *Liber Linteus*, Lemnos Stele), and Old Bengali (*Charyapada*).
+  - Blind script corpora: GORILA / Younger Linear A Hagia Triada (HT) & Libation Formula sequences (`357` tokens, `106` words, `44` active signs), Linear B, and Cypriot Syllabary (Track `03`); Etruscan/Lemnian sublexical text (`241` unique words, `830` active sublexical features in Track `27`).
+- **Measured Limitations, Failures & Confounds:**
+  - **No historical ground-truth audio:** Leave-one-out (LOO) geodesic deltas measure improvement on held-out living sisters, not acoustic fidelity to extinct speakers.
+  - **Track `03` script probe limits:** Linear A phonetic meaning is `NOT_KNOWABLE_FROM_DISTRIBUTIONAL_MANIFOLD_ALONE`; Cypriot Syllabary Kober C-rate was `0.0` (vowel lift `0.02228`, `p = 0.02298`); Indus corpus download failed (`HTTP 404`, logged as `FETCH_UNAVAILABLE_NOT_FABRICATED`).
+  - **Track `04` cross-architecture bridge null:** DeepSeek-V4.1 x Qwen3-TTS Mantel test at `deepseek_v41_l10_hcpre_mean` measured `r_emb = -0.32027` (`p = 0.97403`) and `r_dsp = 0.11682` (`p = 0.1029`).
+  - **Track `06 v1` human-audit failure:** Scored `3/10` by a native Dutch listener due to German frontend bleed from stock `Qwen3-TTS` ([HUMAN_AUDIT_LOG.md](docs/track06_medieval_dutch_v1/HUMAN_AUDIT_LOG.md)); Track `06 v2` introduces a native `nl_nl` LoRA pending follow-up blind human review.
+  - **Track `27` Etruscan isolate & Lemnian confound:** Tyrsenian has zero living descendants (genetic interpolation disallowed); Lemnos Stele final-suffix matching failed (`p = 0.554`) due to Lemnian Greek `o` (`0.08553` vs Etruscan `0.0000`).
+  - **Governance & license withdrawals:** Track `23` synthetic audio withdrawn (`2026-12-18`) pending CARE/OCAP/Te Mana Raraunga authority signoff; Track `24` `YuE2-3B` audio quarantined to the `CC BY-NC 4.0` showcase repository.
+
+### Step-by-Step How to Install & Reproduce
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/Atlas3DSS/ancient-script-and-voice-manifold-open-log.git
+   cd ancient-script-and-voice-manifold-open-log
+   ```
+2. **Verify cryptographic integrity across all tracked files (root + all 32 subdirectory checksum manifests):**
+   ```bash
+   sha256sum -c SHA256SUMS.txt
+   for f in $(find . -mindepth 2 -name SHA256SUMS.txt | sort); do
+     (cd "$(dirname "$f")" && sha256sum -c SHA256SUMS.txt >/dev/null) || echo "FAIL: $f"
+   done
+   ```
+3. **Validate all 35 JSON ledgers, manifests, and blind-probe evidence files (`python3 >= 3.10` stdlib only):**
+   ```bash
+   python3 -c '
+   import glob, json
+   files = sorted(glob.glob("**/*.json", recursive=True))
+   for p in files:
+       with open(p, encoding="utf-8") as fh:
+           json.load(fh)
+   print(f"Verified {len(files)} JSON files cleanly.")
+   '
+   ```
+4. **Open the offline USB Egyptian/Coptic verification kit (zero internet required):**
+   - Open `offline_kits/egyptian_coptic_v1/index.html` directly in any browser, or copy `offline_kits/egyptian_coptic_v1/` to a USB drive.
+5. **Serve the full interactive listening portal locally:**
+   ```bash
+   python3 -m http.server 8000 --directory docs
+   # Visit http://127.0.0.1:8000/index.html
+   ```
+6. **Reproduce upstream LoRA training or audio synthesis (CUDA GPU required):**
+   - Use the companion synthesis codebase at [Plato's Phonograph Guide & Code](https://atlas3dss.github.io/platos-phonograph/) with `Qwen/Qwen3-TTS-12Hz-1.7B-Base`, cached `google/fleurs` (`CC BY 4.0`), and the exact hyperparameters recorded in each track's `manifest.json`.
+
+---
+
+## Detailed Reference, Track Tables & Technical Archive (Murp)
+
+<details>
+<summary><strong>Full Plain Overview &amp; Opt-In Integration Hooks (Preserved Verbatim)</strong></summary>
 
 This Apache-2.0 repository publishes transparent spoken geometric voice reconstructions, portable native-family and typological LoRA probes, lip-synced regalia videos, blind script probes, and binding ethics/license-isolation records so domain experts can listen, verify locally, and falsify errors directly. Zero `CC BY-NC 4.0` `YuE2-3B` audio files are stored here.
 
@@ -43,18 +131,17 @@ This Apache-2.0 repository publishes transparent spoken geometric voice reconstr
 
 All published artifacts are plain HTML, WAV, MP3, MP4, JSON, CSV, and SHA-256 text files that run standalone in any browser or shell with zero vendor lock-in:
 
-- **Standalone local verification:** Run `sha256sum -c SHA256SUMS.txt` (`435` files) or parse [RUN_LEDGER.json](RUN_LEDGER.json) and per-track `manifest.json` files directly with standard Python or shell tools.
+- **Standalone local verification:** Run `sha256sum -c SHA256SUMS.txt` (`468` tracked non-root-checksum files) or parse [RUN_LEDGER.json](RUN_LEDGER.json) and per-track `manifest.json` files directly with standard Python or shell tools.
 - **Optional local inference (`atlas-ingine`):** Users running local speech or multimodal serving workflows can pair these Apache-2.0 artifacts with [`Atlas3DSS/atlas-ingine`](https://github.com/Atlas3DSS/atlas-ingine) (Apache-2.0 native C++/CUDA server with `Plato's Key` adapters and `Verified Ledger` collars); optional and not required here.
 - **Optional omni-modal decision and verification tools (`omni`):** Users building local multimodal audit or custody pipelines can inspect [`Atlas3DSS/atlas-decision-966`](https://github.com/Atlas3DSS/atlas-decision-966) (omni-modal local decision cartridge and audio/text verifiers) and [`Atlas3DSS/atlas-omni-wallet`](https://github.com/Atlas3DSS/atlas-omni-wallet) (stateful hash-based authorization verification suite); standalone and opt-in with zero forced workflow.
 - **Companion Repositories:** [`Atlas3DSS/ancient-fable-songs-and-yue2-ledger-rft`](https://github.com/Atlas3DSS/ancient-fable-songs-and-yue2-ledger-rft) (strictly isolated `CC BY-NC 4.0` full albums, Track `25` Vedic/Sangam hymns, H3 cinema, YuE2 RFT pilot), [`Atlas3DSS/platos-flashlight-audio-manifold-demos`](https://github.com/Atlas3DSS/platos-flashlight-audio-manifold-demos) (speech pathology workbench), and [Plato's Phonograph Guide & Code](https://atlas3dss.github.io/platos-phonograph/).
 
----
+</details>
 
-## Tracks, Measured Outputs & Reproducible Verification
+<details>
+<summary><strong>Core Tracks (`01` to `06 v2`, `08`, `09`) — Measured S=0 Outputs</strong></summary>
 
 Append-only ledger: [RUN_LEDGER.md](RUN_LEDGER.md) and [RUN_LEDGER.json](RUN_LEDGER.json) (`schema: atlas_ancient_manifold_open_ledger/v1`, `certifies_zero_unknowns: false`). Tracks `06 v2`, `08` to `24`, `26`, `27`, and `29` publish manifests and checksums under `docs/` (Tracks `07` and `28` are not spoken folders here; Track `25` Vedic & Sangam hymns and Track `28` sung archive live in the isolated `CC BY-NC 4.0` showcase `Atlas3DSS/ancient-fable-songs-and-yue2-ledger-rft`).
-
-### Core Tracks (`01` to `06 v2`, `08`, `09`)
 
 | Track | Artifacts | Method & Measured S=0 Outputs | Status |
 |---|---|---|---|
@@ -68,7 +155,10 @@ Append-only ledger: [RUN_LEDGER.md](RUN_LEDGER.md) and [RUN_LEDGER.json](RUN_LED
 | 08: Old English & Sound-Shift Bridge | [Player](docs/track08_old_english/index.html), [Manifest](docs/track08_old_english/manifest.json) | Trained rank-8 dual-stream LoRA (`old_germanic_is_nl_anchor_v1`, `50` steps); Germanic LOO `7/7` (`+5.836 deg`); `6` WAV + `6` MP3 | Published (`track08_old_english_sound_shift_v1`) |
 | 09: Old Javanese (Kawi) & 683 CE Old Malay | [Player](docs/track09_kawi_old_malay/index.html), [Manifest](docs/track09_kawi_old_malay/manifest.json) | Trained rank-8 dual-stream LoRA (`nusantara_jv_ms_id_anchor_v1`, `50` steps); Austronesian LOO `5/5` (`+7.725 deg`); `6` WAV + `6` MP3 | Published (`track09_kawi_old_malay_v1`) |
 
-### Deep Global Language-Family Maps (`10` to `22`), Governance/Isolation Notices (`23`, `24`), & Dialect/Isolate/Eastern IA Probes (`26`, `27`, `29`)
+</details>
+
+<details>
+<summary><strong>Deep Global Language-Family Maps (`10` to `22`), Notices (`23`, `24`), &amp; Probes (`26`, `27`, `29`)</strong></summary>
 
 Tracks `10` to `22` each ship `4` WAV + `4` MP3 clips with portable `2.60 MB` regularized native-family dual-stream LoRAs (`language=Auto`, `0` clipped) calibrated via held-out living-sister LOO on `google/fleurs` (CC-BY-4.0):
 
@@ -93,9 +183,12 @@ Tracks `10` to `22` each ship `4` WAV + `4` MP3 clips with portable `2.60 MB` re
 | 27: Etruscan (Tyrsenian Non-IE Isolate) & Lemnos Stele | Extinct isolate (zero living descendants): blind sublexical text manifold + articulatory-typological LoRAs (`H_A` Archaic Aspirate `is+fi+hy` vs `H_B` Late Areal `el+hu+it`) vs Stock Italian trap control (`7` MP3s, `0` clipped) | Blind morphology `Z=9.902` (`p=0.001`); syncope vowel drop `-0.1017` (`p=0.001`, letter `o` `0.0000`); Lemnian internal 2..3-grams `+0.0832` (`p=0.001`, final-suffix confound `p=0.554`); typological cluster calibration `10/10` (`+4.749 deg`) | [Player](docs/track27_etruscan_tyrsenian/index.html), [Manifest](docs/track27_etruscan_tyrsenian/manifest.json), [Text Manifold](docs/track27_etruscan_tyrsenian/track27_etruscan_text_manifold.json) |
 | 29: Old Bengali (*Charyapada*) & Eastern Indo-Aryan | Spoken Eastern IA probe (*Charyapada 01* Luipa, *Gita Govinda*, *Chandi Path*, Ramprasad Sen, Modern Bengali living control; `5` WAV + `5` MP3, `0` clipped) | Eastern IA LOO `5/5` (`+5.361 deg` mean across `bn_in`, `as_in`, `or_in`, `hi_in`, `ne_np`, `elapsed_s: 554.72`) | [Player](docs/track29_old_bengali_charyapada/index.html), [Manifest](docs/track29_old_bengali_charyapada/manifest.json) |
 
-### Reproducible Integrity Verification
+</details>
 
-Verify all `435` published files from the repository root (`32` per-track `SHA256SUMS.txt` manifests also pass inside their directories):
+<details>
+<summary><strong>Governance, Integrity Checksums &amp; License Links</strong></summary>
+
+Verify all `468` tracked files (excluding root `SHA256SUMS.txt` itself; `32` per-track `SHA256SUMS.txt` manifests also pass inside their directories):
 
 ```sh
 sha256sum -c SHA256SUMS.txt
@@ -103,5 +196,8 @@ sha256sum -c SHA256SUMS.txt
 
 - **Ethics, Data Sovereignty & License Isolation:** [ETHICS_AND_DATA_SOVEREIGNTY.md](ETHICS_AND_DATA_SOVEREIGNTY.md)
 - **Protocol & Challenge Process:** [EXPERT_REVIEW_AND_FALSIFICATION_PROTOCOL.md](EXPERT_REVIEW_AND_FALSIFICATION_PROTOCOL.md)
+- **Append-Only Ledger:** [RUN_LEDGER.md](RUN_LEDGER.md) | [RUN_LEDGER.json](RUN_LEDGER.json)
 - **Root Checksums:** [SHA256SUMS.txt](SHA256SUMS.txt)
 - **License:** [LICENSE](LICENSE) (Apache-2.0 with Axiom-0 / MITNC-1.0 Section 2 exclusion + Appendix A)
+
+</details>
