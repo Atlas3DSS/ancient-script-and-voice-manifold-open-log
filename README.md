@@ -15,7 +15,7 @@
 
 - **Who:** Published by **Atlas3DSS** for domain experts (Egyptologists, Coptologists, Semiticists, Classicists, Indologists, Sinitic/Japanese/Germanic/Celtic/Dravidian/Slavic/Iranian/Turkic/Caucasian/Southeast Asian/Uralic/Baltic/Bantu/Romance/Alpine Lombard/Etruscan/Eastern Indo-Aryan philologists, Aegean epigraphers, and living oral-tradition custodians) to listen, audit, and falsify.
 - **What:** An append-only open falsification logbook and static artifact archive (`165` WAV, `178` MP3, `11` MP4, `32` HTML players, `35` JSON manifests/evidence logs, `2` CSV rating templates) covering:
-  1. **Synthetic Ancient Voice Hypothesis Clouds:** `24` active spoken voice runs pairing competing scholarly reconstructions side by side, calibrated via held-out living-sister geodesics (`google/fleurs`, CC BY 4.0) using zero-shot `SO(d)` barycenter projections (Tracks `01`–`06 v1`) and portable `2.60 MB` rank-8 dual-stream local LoRAs (Tracks `06 v2`, `08`–`22`, `26`–`27`, `29`).
+  1. **Synthetic Ancient Voice Hypothesis Clouds:** `24` active spoken voice runs pairing competing scholarly reconstructions side by side, calibrated via held-out living-sister geodesics (`google/fleurs`, CC BY 4.0) using zero-shot `SO(d)` barycenter projections (Tracks `01` to `06 v1`) and portable `2.60 MB` rank-8 dual-stream local LoRAs (Tracks `06 v2`, `08` to `22`, `26` to `27`, `29`).
   2. **Blind Structural Script Probes:** Label-free distributional morphology and sublexical geometry calibrated on deciphered controls (Linear B, Cypriot Syllabary) and an extinct isolate (Etruscan/Lemnos Stele) before projecting undeciphered Linear A (Tracks `03` and `27`).
   3. **Zero-Internet Offline USB Verification Kit:** Plain HTML + WAV + IPA + citations for Ancient Egyptian and Bohairic/Sahidic Coptic ([offline_kits/egyptian_coptic_v1/](offline_kits/egyptian_coptic_v1/)).
 - **Where:** Hosted at [Atlas3DSS/ancient-script-and-voice-manifold-open-log](https://github.com/Atlas3DSS/ancient-script-and-voice-manifold-open-log) with GitHub Pages players at [docs/index.html](docs/index.html). Companion training/inference code lives in [Plato's Phonograph Guide & Code](https://atlas3dss.github.io/platos-phonograph/); license-isolated `CC BY-NC 4.0` sung reconstructions live in [`Atlas3DSS/ancient-fable-songs-and-yue2-ledger-rft`](https://github.com/Atlas3DSS/ancient-fable-songs-and-yue2-ledger-rft).
@@ -40,8 +40,8 @@
   - Offline USB target: `offline_kits/egyptian_coptic_v1/` has zero external CDNs, zero network calls, and zero login requirements.
 - **Upstream Run Hardware & Synthesis Stack (Recorded in Track Manifests):**
   - Compute GPU: NVIDIA `Tesla V100-PCIE-32GB` (`CUDA CC SM70`).
-  - Base TTS model (Tracks `06 v2`, `08`–`22`, `26`–`27`, `29`): `Qwen/Qwen3-TTS-12Hz-1.7B-Base` with portable `2.598 MB` rank-8 (`alpha = 8.0`, `18` LoRA modules, `lr = 1e-4`, `48`–`55` steps, `language = Auto`) dual-stream LoRAs (`schema_version: open_voice_bank_v1`, `ovb_version: 0.1.0`).
-  - Zero-shot runs (Tracks `01`–`06 v1`): `SO(d)` spherical barycenter projection over living-sister acoustic embeddings.
+  - Base TTS model (Tracks `06 v2`, `08` to `22`, `26` to `27`, `29`): `Qwen/Qwen3-TTS-12Hz-1.7B-Base` with portable `2.598 MB` rank-8 (`alpha = 8.0`, `18` LoRA modules, `lr = 1e-4`, `48` to `55` steps, `language = Auto`) dual-stream LoRAs (`schema_version: open_voice_bank_v1`, `ovb_version: 0.1.0`).
+  - Zero-shot runs (Tracks `01` to `06 v1`): `SO(d)` spherical barycenter projection over living-sister acoustic embeddings.
   - Lip-sync video renders (Track `04`, `11` MP4s): `MiniMax-H3 Ref2VA`.
 
 ### Data Provenance & Known Limitations
@@ -139,7 +139,7 @@ All published artifacts are plain HTML, WAV, MP3, MP4, JSON, CSV, and SHA-256 te
 </details>
 
 <details>
-<summary><strong>Core Tracks (`01` to `06 v2`, `08`, `09`) — Measured S=0 Outputs</strong></summary>
+<summary><strong>Core Tracks (`01` to `06 v2`, `08`, `09`): Measured S=0 Outputs</strong></summary>
 
 Append-only ledger: [RUN_LEDGER.md](RUN_LEDGER.md) and [RUN_LEDGER.json](RUN_LEDGER.json) (`schema: atlas_ancient_manifold_open_ledger/v1`, `certifies_zero_unknowns: false`). Tracks `06 v2`, `08` to `24`, `26`, `27`, and `29` publish manifests and checksums under `docs/` (Tracks `07` and `28` are not spoken folders here; Track `25` Vedic & Sangam hymns and Track `28` sung archive live in the isolated `CC BY-NC 4.0` showcase `Atlas3DSS/ancient-fable-songs-and-yue2-ledger-rft`).
 
