@@ -11,7 +11,7 @@
 
 ---
 
-## Plain-English Overview (Freakazoid)
+## Plain-English Overview
 
 - **Who:** Published by **Atlas3DSS** for domain experts (Egyptologists, Coptologists, Semiticists, Classicists, Indologists, Sinitic/Japanese/Germanic/Celtic/Dravidian/Slavic/Iranian/Turkic/Caucasian/Southeast Asian/Uralic/Baltic/Bantu/Romance/Alpine Lombard/Etruscan/Eastern Indo-Aryan philologists, Aegean epigraphers, and living oral-tradition custodians) to listen, audit, and falsify.
 - **What:** An append-only open falsification logbook and static artifact archive (`165` WAV, `178` MP3, `11` MP4, `32` HTML players, `35` JSON manifests/evidence logs, `2` CSV rating templates) covering:
@@ -29,7 +29,7 @@
 
 ---
 
-## Engineering Specification & Reproducibility (Vik)
+## Engineering Specification & Reproducibility
 
 ### Target System & Hardware
 
@@ -96,7 +96,7 @@
 
 ---
 
-## Detailed Reference, Track Tables & Technical Archive (Murp)
+## Detailed Reference, Track Tables & Technical Archive
 
 <details>
 <summary><strong>Full Plain Overview &amp; Opt-In Integration Hooks (Preserved Verbatim)</strong></summary>
