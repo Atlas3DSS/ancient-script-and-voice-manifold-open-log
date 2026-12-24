@@ -1,0 +1,74 @@
+{
+  "schema": "atlas_phase2_substrate_decomposition/v1",
+  "repo": "ancient-script-and-voice-manifold-open-log",
+  "phase": "phase2_atomic_substrate_decomposition",
+  "transition": "t1->t2",
+  "t1_commit_sha": "06498ed",
+  "status": "ALREADY_MINIMAL_ATOMIC",
+  "note": "Pure static evidence, audio/video listening portal, and append-only falsification logbook (0 Python source files, 0 compiled binaries, 0 runtime neural weights). Already at its minimal atomic floor (T0 cryptographic SHA-256 manifests and JSON ledgers + T1 static HTML players and CSV rating sheets + T2 pre-rendered WAV/MP3/MP4 artifacts).",
+  "certifies_zero_unknowns": false,
+  "hardware_and_runtime": {
+    "os": "Linux/macOS/Windows",
+    "python": "optional python3 stdlib only for JSON syntax check or local http.server preview",
+    "dependencies": [
+      "sha256sum (GNU coreutils)"
+    ],
+    "gpu_required": false
+  },
+  "tier_summary": {
+    "T0_VL_EXACT": [
+      "SHA256SUMS.txt",
+      "RUN_LEDGER.json",
+      "RUN_LEDGER.md",
+      "docs/*/SHA256SUMS.txt (27 per-track manifests)",
+      "tracks/*/run_v1/SHA256SUMS.txt (4 run manifests)",
+      "offline_kits/egyptian_coptic_v1/SHA256SUMS.txt",
+      "docs/*/manifest.json & evidence JSON ledgers (34 JSON files)"
+    ],
+    "T1_NGRAM_LUT": [
+      "docs/index.html & 31 per-track/offline-kit static HTML viewers (32 HTML files)",
+      "Markdown documentation & protocol files (11 MD files)",
+      "Expert rating templates (2 CSV files)"
+    ],
+    "T2_LOW_LEVEL_KERNEL": [
+      "Pre-rendered static audio/video evidence payloads (178 MP3, 165 WAV, 11 MP4)"
+    ],
+    "T3_MINIMAL_NEURAL_RESIDUAL": []
+  },
+  "modules": [
+    {
+      "path": "SHA256SUMS.txt",
+      "tier": "T0_VL_EXACT",
+      "substrate": "Root cryptographic integrity manifest covering all tracked artifacts",
+      "functions": []
+    },
+    {
+      "path": "RUN_LEDGER.json",
+      "tier": "T0_VL_EXACT",
+      "substrate": "Append-only structured run ledger (zero executable code)",
+      "functions": []
+    },
+    {
+      "path": "docs/",
+      "tier": "T1_NGRAM_LUT",
+      "substrate": "Zero-dependency static HTML/CSS/JS players, JSON manifests, and pre-rendered audio/video evidence across 27 track slots",
+      "functions": []
+    },
+    {
+      "path": "offline_kits/egyptian_coptic_v1/",
+      "tier": "T1_NGRAM_LUT",
+      "substrate": "Zero-internet USB static HTML + WAV + IPA + SHA256SUMS verification kit",
+      "functions": []
+    },
+    {
+      "path": "tracks/",
+      "tier": "T0_VL_EXACT",
+      "substrate": "Frozen per-track run manifests, blind script probes, and pre-rendered media",
+      "functions": []
+    }
+  ],
+  "limitations_and_unknowns": [
+    "Contains zero executable source modules (py_files=0, raw_loc=0); no code-level substrate pushdown is applicable without inventing synthetic code.",
+    "Upstream synthesis scripts and neural TTS/LoRA models (Qwen3-TTS-12Hz-1.7B-Base, MiniMax-H3 Ref2VA) reside outside this static evidence repository."
+  ]
+}
